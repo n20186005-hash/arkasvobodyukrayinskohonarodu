@@ -32,9 +32,9 @@ export default async function PlacePage({params}:{params:Params}) {
      <a className="inline-block mt-4 underline" href={details.website}>{website}</a>
    </section>
  )}
- {['european-square', 'khreshchatyi-park', 'kyiv-puppet-theatre', 'kyiv-water-museum', 'ukrainian-house'].includes(slug) && (
+ {['european-square', 'khreshchatyi-park', 'kyiv-puppet-theatre', 'kyiv-water-museum', 'ukrainian-house', 'khreshchatyk-street', 'bessarabskyi-market'].includes(slug) && (
    <nav aria-label={labels.index} className="flex flex-wrap gap-4">
-     {['national-philharmonic', 'kyiv-puppet-theatre', 'kyiv-water-museum', 'ukrainian-house'].filter(venue => venue !== slug).map(venue => (
+     {['national-philharmonic', 'kyiv-puppet-theatre', 'kyiv-water-museum', 'ukrainian-house', 'bessarabskyi-market'].filter(venue => venue !== slug).map(venue => (
        <a className="underline" key={venue} href={`/${locale}/places/${venue}`}>{getPlace(venue)?.text[locale].name}</a>
      ))}
    </nav>
