@@ -14,6 +14,26 @@ export const visitLabels = {
 } as const;
 
 export const visitDetails: Record<string, VisitDetails | undefined> = {
+  'national-philharmonic': {
+    address: '2 Volodymyrskyi Descent, Kyiv',
+    website: 'https://philarmonia.com.ua/en/contact-information-3/',
+    text: {
+      uk: ['Національна філармонія України', 'Ідіть Хрещатиком від Майдану до Європейської площі.', 'Виберіть концерт в афіші. Каса працює щодня 12:00–19:30, перерва 15:00–15:30.'],
+      ru: ['Национальная филармония Украины', 'Идите по Крещатику от Майдана к Европейской площади.', 'Выберите концерт в афише. Касса открыта ежедневно 12:00–19:30, перерыв 15:00–15:30.'],
+      en: ['National Philharmonic of Ukraine', 'Follow Khreshchatyk from Independence Square to European Square.', 'Choose a concert from the programme. The box office opens daily 12:00–19:30, with a break from 15:00 to 15:30.'],
+      zh: ['乌克兰国家爱乐乐团', '从独立广场沿赫雷夏蒂克大街步行到欧洲广场。', '先在演出日历选场次。售票处每天 12:00–19:30 开放，15:00–15:30 休息。'],
+    },
+  },
+  'kyiv-puppet-theatre': {
+    address: '1A Hrushevskoho St., Kyiv',
+    website: 'https://guide.kyivcity.gov.ua/en/places/teatralno-vydovyshchnyy-zaklad-kultury-kyyivskyy-akademichnyy-teatr-lyalok',
+    text: {
+      uk: ['Київський академічний театр ляльок', 'Від Європейської площі йдіть до входу в Хрещатий парк з боку вул. Грушевського.', 'Для відвідування вистави виберіть сеанс в афіші театру.'],
+      ru: ['Киевский академический театр кукол', 'От Европейской площади идите к входу в Крещатый парк со стороны улицы Грушевского.', 'Для посещения спектакля выберите сеанс в афише театра.'],
+      en: ['Kyiv Academic Puppet Theatre', 'From European Square, walk to the Khreshchatyi Park entrance off Hrushevskoho Street.', 'Choose a performance from the theatre programme.'],
+      zh: ['基辅学术木偶剧院', '从欧洲广场走向赫鲁舍夫斯基街一侧的赫雷夏蒂公园入口。', '看木偶戏请按剧院演出日历选择场次。'],
+    },
+  },
   'national-opera': {
     address: '50 Volodymyrska St., Kyiv',
     website: 'https://www.opera.com.ua/node/2',
