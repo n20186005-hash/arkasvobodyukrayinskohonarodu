@@ -1,9 +1,71 @@
 export const placeLocales = ['uk', 'ru', 'en', 'zh'] as const;
 export type PlaceLocale = (typeof placeLocales)[number];
 type Text = { name: string; description: string; history: string; visit: string; faq: [string, string][] };
-export type Place = { slug: string; photo: string; photoSource: string; photographer: string; source: string; extraSource?: string; map: string; text: Record<PlaceLocale, Text> };
+export type Place = { slug: string; photo: string; photoSource: string; photoLicense?: string; photographer: string; source: string; extraSource?: string; map: string; text: Record<PlaceLocale, Text> };
 
 export const places: Place[] = [{
+  slug: 'european-square',
+  photo: '/places/european-square.jpg',
+  photoSource: 'https://commons.wikimedia.org/wiki/File:European_Square_Kyiv.jpg',
+  photoLicense: 'https://creativecommons.org/licenses/by/4.0/',
+  photographer: 'Київська міська рада / kmr.gov.ua',
+  source: 'https://guide.kyivcity.gov.ua/en/trips/turystychnyy-marshrut-kyyiv-podiyevyy',
+  map: 'https://www.google.com/maps/search/?api=1&query=Yevropeiska+Square+Kyiv',
+  text: {
+    uk: {
+      name: 'Європейська площа',
+      description: 'Площа між Хрещатиком, філармонією та парковим маршрутом до Арки Свободи.',
+      history: 'На площу виходять Український дім і Національна філармонія України. Філармонія займає колишній будинок Купецького зібрання, відкритий 1882 року.',
+      visit: 'Від Майдану Незалежності пройдіть Хрещатиком до Українського дому. Перейдіть до будівлі філармонії на Володимирському узвозі, 2, і продовжіть прогулянку Хрещатим парком до Арки Свободи.',
+      faq: [
+        ['Чи потрібен квиток на площу?', 'Площа є громадським простором. На концерти філармонії квитки купують окремо.'],
+        ['Де шукати Український дім?', 'На Хрещатику, 2, біля площі.'],
+        ['Що сфотографувати?', 'З тротуару зніміть фасад колишнього Купецького зібрання з боку Володимирського узвозу.'],
+        ['Звідки почати прогулянку?', 'З Майдану Незалежності йдіть Хрещатиком у бік Українського дому.'],
+        ['Куди йти після площі?', 'Продовжіть через Хрещатий парк до оглядового майданчика біля Арки Свободи.'],
+      ],
+    },
+    ru: {
+      name: 'Европейская площадь',
+      description: 'Площадь между Крещатиком, филармонией и парковой дорогой к Арке Свободы.',
+      history: 'На площадь выходят Украинский дом и Национальная филармония Украины. Филармония занимает здание бывшего Купеческого собрания, открытое в 1882 году.',
+      visit: 'От Майдана Незалежности пройдите по Крещатику до Украинского дома. Перейдите к зданию филармонии на Владимирском спуске, 2, и продолжите прогулку через Крещатый парк к Арке Свободы.',
+      faq: [
+        ['Нужен ли билет на площадь?', 'Площадь — общественное пространство. Билеты на концерты филармонии покупают отдельно.'],
+        ['Где находится Украинский дом?', 'На Крещатике, 2, у площади.'],
+        ['Что сфотографировать?', 'С тротуара снимите фасад бывшего Купеческого собрания со стороны Владимирского спуска.'],
+        ['Откуда начать прогулку?', 'От Майдана Незалежности идите по Крещатику к Украинскому дому.'],
+        ['Куда идти дальше?', 'Через Крещатый парк к смотровой площадке у Арки Свободы.'],
+      ],
+    },
+    en: {
+      name: 'European Square',
+      description: 'The square linking Khreshchatyk, the Philharmonic and the park path to the Arch of Freedom.',
+      history: 'Ukrainian House and the National Philharmonic of Ukraine face the square. The Philharmonic occupies the former Merchants’ Assembly building, which opened in 1882.',
+      visit: 'Walk along Khreshchatyk from Independence Square to Ukrainian House. Cross to the Philharmonic at 2 Volodymyrskyi Descent, then continue through Khreshchatyi Park toward the Arch of Freedom.',
+      faq: [
+        ['Do I need a ticket for the square?', 'The square is a public space. Buy Philharmonic concert tickets separately.'],
+        ['Where is Ukrainian House?', 'It stands beside the square at 2 Khreshchatyk Street.'],
+        ['What can I photograph?', 'Frame the former Merchants’ Assembly façade from the pavement on Volodymyrskyi Descent.'],
+        ['Where should I start the walk?', 'Start at Independence Square and follow Khreshchatyk toward Ukrainian House.'],
+        ['Where should I go next?', 'Walk through Khreshchatyi Park to the viewpoint by the Arch of Freedom.'],
+      ],
+    },
+    zh: {
+      name: '欧洲广场',
+      description: '从赫雷夏蒂克大街走到乌克兰国家爱乐乐团，再沿公园步道前往自由拱门。',
+      history: '乌克兰之家和乌克兰国家爱乐乐团的建筑都面向广场。爱乐乐团使用的是 1882 年启用的原商人集会大楼。',
+      visit: '从独立广场沿赫雷夏蒂克大街走到乌克兰之家。过街到弗拉基米尔坡道 2 号的爱乐乐团，再穿过赫雷夏蒂公园前往自由拱门。',
+      faq: [
+        ['逛广场需要买票吗？', '广场是公共空间。爱乐乐团的音乐会需另行购票。'],
+        ['乌克兰之家在哪里？', '就在广场旁，地址是赫雷夏蒂克大街 2 号。'],
+        ['广场上哪里适合拍照？', '站在弗拉基米尔坡道一侧的人行道上，拍下原商人集会大楼的正立面。'],
+        ['从哪里开始步行？', '从独立广场沿赫雷夏蒂克大街往乌克兰之家走。'],
+        ['逛完广场接着去哪里？', '穿过赫雷夏蒂公园，去自由拱门旁的观景台。'],
+      ],
+    },
+  },
+}, {
   slug: 'mariinskyi-palace',
   photo: '/places/mariinskyi-palace.jpg',
   photoSource: 'https://www.pexels.com/photo/the-facade-of-the-mariinskyi-palace-11536302/',
