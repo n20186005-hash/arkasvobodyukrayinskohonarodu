@@ -14,6 +14,16 @@ export const visitLabels = {
 } as const;
 
 export const visitDetails: Record<string, VisitDetails | undefined> = {
+  'pharmacy-museum': {
+    address: '7 Prytysko-Mykilska St., Kyiv',
+    website: 'https://apteka-museum.com/contact/',
+    text: {
+      zh: ['基辅市属药房博物馆', '从契约广场地铁站步行至普里蒂斯科-米基尔斯卡街 7 号。', '周一至周五 10:00–18:00，周末 10:30–19:00。导览安排可致电 +380 44 425 24 37。'],
+      en: ['Kyiv municipal Pharmacy Museum', 'Walk from Kontraktova Ploshcha metro station to 7 Prytysko-Mykilska Street.', 'Weekdays 10:00–18:00, weekends 10:30–19:00. Call +380 44 425 24 37 for tours.'],
+      uk: ['Комунальний заклад «Аптека-музей»', 'Від метро «Контрактова площа» йдіть до вул. Притисько-Микільської, 7.', 'Будні 10:00–18:00, вихідні 10:30–19:00. Екскурсії: +380 44 425 24 37.'],
+      ru: ['Киевское муниципальное учреждение «Аптека-музей»', 'От метро «Контрактовая площадь» пройдите до Притисско-Никольской, 7.', 'Будни 10:00–18:00, выходные 10:30–19:00. Экскурсии: +380 44 425 24 37.'],
+    },
+  },
   'national-history-museum': {
     address: '2 Volodymyrska St., Kyiv',
     website: 'https://nmiu.org/en/planvisit',

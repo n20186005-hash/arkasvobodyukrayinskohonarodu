@@ -2,6 +2,69 @@ import type { Place } from './places';
 
 export const podilWalk: Place[] = [
   {
+    slug: 'pharmacy-museum',
+    photo: '/places/pharmacy-museum.jpg',
+    photoSource: 'https://visitkyiv.com/activities-and-leisure/pharmacy-museum/',
+    photographer: 'Visit Kyiv',
+    source: 'https://apteka-museum.com/contact/',
+    extraSource: 'https://visitkyiv.com/activities-and-leisure/pharmacy-museum/',
+    map: 'https://www.google.com/maps/search/?api=1&query=Pharmacy+Museum+7+Prytysko-Mykilska+Kyiv',
+    text: {
+      zh: {
+        name: '波迪尔药房博物馆',
+        description: '在契约广场旁走进老药房，看处方簿、配药天平和成排的玻璃药瓶。',
+        history: '这座老药房的历史始于 1728 年。馆内重现了十八至十九世纪药房的柜台和陈设，陈列家具、药瓶、药典与旧收银机。地下砖窖用不同场景介绍草药师和炼金术的历史。',
+        visit: '从契约广场步行到普里蒂斯科-米基尔斯卡街 7 号。进馆先看柜台陈设，再找小天平和处方簿，最后随导览去地下展区。想继续逛波迪尔，可沿街折回契约广场，再往一条街博物馆走。',
+        faq: [
+          ['从哪站下车？', '在契约广场地铁站下车，步行到普里蒂斯科-米基尔斯卡街 7 号。'],
+          ['门票多少钱？', 'Visit Kyiv 列出的成人票为 200 格里夫纳，儿童票为 100 格里夫纳。团体导览另外收费。'],
+          ['馆内先看什么？', '先看柜台，再把旧处方簿、配药天平和药瓶对照着看。'],
+          ['有英语导览吗？', '馆内提供英语和乌克兰语语音导览。'],
+          ['导览需要多久？', '参加导览可留约 1.5 至 2 小时。'],
+        ],
+      },
+      en: {
+        name: 'Podil Pharmacy Museum',
+        description: 'Step inside the old pharmacy near Kontraktova Square to see prescription books, scales and rows of glass bottles.',
+        history: 'The pharmacy dates to 1728. The museum recreates an eighteenth- and nineteenth-century dispensary with period furniture, bottles, pharmacopoeias and an old cash register. Brick cellars house displays on herbal medicine and alchemy.',
+        visit: 'Walk from Kontraktova Square to 7 Prytysko-Mykilska Street. Begin at the counter, look for the scales and prescription books, then continue to the cellar exhibits with the tour. For the next stop in Podil, return through Kontraktova Square and follow the streets to One Street Museum.',
+        faq: [
+          ['Which metro station should I use?', 'Get off at Kontraktova Ploshcha and walk to 7 Prytysko-Mykilska Street.'],
+          ['How much is admission?', 'Visit Kyiv lists UAH 200 for adults and UAH 100 for children. Group tours cost extra.'],
+          ['What should I look at first?', 'Start at the counter and compare the prescription books, scales and bottles.'],
+          ['Is there an English audio guide?', 'Audio is available in English and Ukrainian.'],
+          ['How much time should I allow?', 'Allow about 1.5 to 2 hours for a guided visit.'],
+        ],
+      },
+      uk: {
+        name: 'Аптека-музей на Подолі',
+        description: 'Стара аптека біля Контрактової площі з рецептурними книгами, терезами й рядами скляних пляшечок.',
+        history: 'Історія аптеки почалася 1728 року. У музеї відтворено аптеку XVIII–XIX століть із меблями, пляшечками, фармакопеями й старою касою. У цегляних підвалах облаштовано експозиції про лікування травами та алхімію.',
+        visit: 'Від Контрактової площі йдіть до Притисько-Микільської, 7. Почніть із прилавка, знайдіть терези й рецептурні книги, а потім спустіться з екскурсією до підвальних експозицій. Далі поверніться через Контрактову площу до Музею однієї вулиці.',
+        faq: [
+          ['На якій станції вийти?', 'На станції «Контрактова площа», далі пішки до Притисько-Микільської, 7.'],
+          ['Скільки коштує квиток?', 'Visit Kyiv вказує 200 грн для дорослих і 100 грн для дітей. Групова екскурсія оплачується окремо.'],
+          ['Що подивитися спочатку?', 'Почніть із прилавка й роздивіться рецептурні книги, терези та пляшечки.'],
+          ['Чи є аудіогід англійською?', 'Є аудіогід українською та англійською.'],
+          ['Скільки часу закласти?', 'На екскурсію закладіть приблизно півтори-дві години.'],
+        ],
+      },
+      ru: {
+        name: 'Аптека-музей на Подоле',
+        description: 'Старая аптека у Контрактовой площади с рецептурными книгами, весами и рядами стеклянных флаконов.',
+        history: 'История аптеки началась в 1728 году. В музее воссоздана аптека XVIII–XIX веков с мебелью, флаконами, фармакопеями и старой кассой. В кирпичных подвалах разместили экспозиции о лечении травами и алхимии.',
+        visit: 'От Контрактовой площади идите на Притисско-Никольскую, 7. Начните с прилавка, найдите весы и рецептурные книги, затем спуститесь с экскурсией к подземным экспозициям. Дальше вернитесь через Контрактовую площадь к Музею одной улицы.',
+        faq: [
+          ['На какой станции выйти?', 'На станции «Контрактовая площадь», затем пешком до Притисско-Никольской, 7.'],
+          ['Сколько стоит билет?', 'Visit Kyiv указывает 200 грн для взрослых и 100 грн для детей. Групповая экскурсия оплачивается отдельно.'],
+          ['Что посмотреть сначала?', 'Начните с прилавка и рассмотрите рецептурные книги, весы и флаконы.'],
+          ['Есть ли аудиогид на английском?', 'Аудиогид доступен на украинском и английском.'],
+          ['Сколько времени выделить?', 'На экскурсию выделите около полутора-двух часов.'],
+        ],
+      },
+    },
+  },
+  {
     slug: 'national-history-museum',
     photo: '/places/national-history-museum.jpg',
     photoSource: 'https://commons.wikimedia.org/wiki/File:National_Museum_of_the_History_of_Ukraine.jpg',
@@ -132,8 +195,9 @@ export const podilWalkLinks: Record<string, string[]> = {
   'landscape-alley': ['national-history-museum', 'andriivskyi-descent'],
   'national-history-museum': ['landscape-alley', 'andriivskyi-descent'],
   'andriivskyi-descent': ['national-history-museum', 'one-street-museum', 'poshtova-square'],
-  'one-street-museum': ['andriivskyi-descent', 'kontraktova-square', 'poshtova-square'],
-  'kontraktova-square': ['one-street-museum', 'poshtova-square'],
+  'one-street-museum': ['andriivskyi-descent', 'kontraktova-square', 'pharmacy-museum', 'poshtova-square'],
+  'kontraktova-square': ['pharmacy-museum', 'one-street-museum', 'poshtova-square'],
+  'pharmacy-museum': ['kontraktova-square', 'one-street-museum'],
   'kyiv-funicular': ['poshtova-square', 'national-history-museum'],
   'poshtova-square': ['kyiv-funicular', 'kontraktova-square'],
 };
