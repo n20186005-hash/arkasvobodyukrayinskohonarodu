@@ -71,6 +71,24 @@ export const nearbyOperators: Record<string, { names: Record<PlaceLocale, string
       "ru": "Национальный ботанический сад имени Н. Н. Гришко НАН Украины"
     },
     "source": "https://nbg.kyiv.ua/ua/grafik-roboti.html"
+  },
+  "florivskyi-monastery": {
+    "names": {
+      "zh": "圣升天弗洛里夫斯基女修道院",
+      "en": "Holy Ascension Florivskyi Convent",
+      "uk": "Свято-Вознесенський Флорівський жіночий монастир",
+      "ru": "Свято-Вознесенский Флоровский женский монастырь"
+    },
+    "source": "https://guide.kyivcity.gov.ua/en/places/florivskyy-monastyr"
+  },
+  "chocolate-house": {
+    "names": {
+      "zh": "基辅国立画廊",
+      "en": "Kyiv National Picture Gallery",
+      "uk": "Національний музей «Київська картинна галерея»",
+      "ru": "Национальный музей «Киевская картинная галерея»"
+    },
+    "source": "https://visitkyiv.com/sights-and-landmarks/chocolate-house/"
   }
 };
 

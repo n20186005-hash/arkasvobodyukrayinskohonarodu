@@ -535,28 +535,28 @@
         "history": "博物馆纪念 1932 至 1933 年大饥荒的受害者，以档案、证言和纪念设施保存这段历史。",
         "arrival": "从兵工厂站往永恒荣光公园方向走，经过公园后找入口的两座天使像。",
         "focus": "从室外纪念区走向记忆烛塔，再按现场指引进入纪念厅。参观时保持安静。",
-        "admission": "馆内开放、票务及无障碍安排见馆方参观页。"
+        "admission": "馆内展厅周三至周日 10:00–18:00 开放。票务及无障碍安排见馆方参观页。"
       },
       "en": {
         "name": "National Museum of the Holodomor-Genocide",
         "history": "The museum commemorates victims of the 1932–1933 Holodomor through records, testimony and memorial works.",
         "arrival": "Walk from Arsenalna toward the Park of Eternal Glory, then look for the two angels at the museum entrance.",
         "focus": "Start in the outdoor memorial area, then follow signs toward the Candle and Hall of Remembrance. Keep voices low.",
-        "admission": "Use the museum’s visit page for gallery hours, admission and accessibility arrangements."
+        "admission": "Museum galleries open Wednesday–Sunday, 10:00–18:00. See the museum’s visit page for admission and accessibility."
       },
       "uk": {
         "name": "Національний музей Голодомору-геноциду",
         "history": "Музей вшановує жертв Голодомору 1932–1933 років через документи, свідчення та меморіальні об’єкти.",
         "arrival": "Від «Арсенальної» ідіть до парку Вічної Слави, за ним знайдіть двох ангелів біля входу до музею.",
         "focus": "Почніть із відкритої меморіальної зони, далі йдіть до Свічі пам’яті та Зали пам’яті за вказівниками. Зберігайте тишу.",
-        "admission": "Години експозиції, квитки й умови доступності дивіться на сторінці відвідування музею."
+        "admission": "Музей відкритий із середи до неділі з 10:00 до 18:00. Квитки й умови доступності є на сторінці відвідування."
       },
       "ru": {
         "name": "Национальный музей Голодомора-геноцида",
         "history": "Музей чтит память жертв Голодомора 1932–1933 годов с помощью документов, свидетельств и мемориальных объектов.",
         "arrival": "От «Арсенальной» идите к парку Вечной Славы, за ним найдите двух ангелов у входа в музей.",
         "focus": "Начните с открытой мемориальной зоны, затем следуйте к Свече памяти и Залу памяти. Соблюдайте тишину.",
-        "admission": "Часы экспозиции, билеты и условия доступности смотрите на странице посещения музея."
+        "admission": "Музей открыт со среды по воскресенье с 10:00 до 18:00. Билеты и условия доступности указаны на странице посещения."
       }
     }
   }

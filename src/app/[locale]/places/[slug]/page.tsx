@@ -28,12 +28,19 @@ export default async function PlacePage({params}:{params:Params}) {
  const guide = nearbyGuides[slug]?.[locale];
  const review = venueReviews[slug];
  const extras = review?.text[locale];
- const questions = [...t.faq, ...(extras?.[2] ?? [])];
  const access = nearbyAccess[slug];
  const accessText = access?.text[locale];
  const details = visitDetails[slug];
  const photoTip = expandedNearbyPhoto(slug, locale);
  const expandedLabels = expandedNearbyLabels[locale];
+ const nearbyNames = (podilWalkLinks[slug] ?? []).slice(0, 2).map(stop => getPlace(stop)?.text[locale].name).filter((name): name is string => Boolean(name));
+ const questions = [...t.faq, ...(extras?.[2] ?? [])];
+ if (photoTip && nearbyNames.length && !t.faq.some(([question]) => /下一站|还能看|然后|next|nearby|далі|поруч|дальше|рядом/i.test(question))) {
+   questions.push([
+     { zh: '看完可以接哪一站？', en: 'What can I visit next?', uk: 'Куди піти далі після огляду?', ru: 'Куда пойти дальше после осмотра?' }[locale],
+     new Intl.ListFormat(locale).format(nearbyNames),
+   ]);
+ }
  const siteOperator = nearbyOperators[slug];
  const manager = siteOperator?.names[locale] ?? details?.text[locale][0];
  const mapLabel = photoTip ? `${expandedLabels.map} ${t.name}` : labels.map;
