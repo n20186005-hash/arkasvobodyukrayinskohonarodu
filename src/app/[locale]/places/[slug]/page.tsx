@@ -6,6 +6,7 @@ import { getPlace, places, type PlaceLocale } from '@/lib/places';
 import { aboutTitle, nearbyAbout } from '@/lib/nearby-about';
 import { itineraryLabels, nearbyItineraries } from '@/lib/nearby-itineraries';
 import { guideLabels, nearbyGuides, venueReviews } from '@/lib/nearby-guide-details';
+import { nearbyAccess } from '@/lib/nearby-access';
 import { visitDetails, visitLabels } from '@/lib/place-visit';
 import { pageMetadata, ui } from '@/lib/place-ui';
 
@@ -26,6 +27,8 @@ export default async function PlacePage({params}:{params:Params}) {
  const review = venueReviews[slug];
  const extras = review?.text[locale];
  const questions = [...t.faq, ...(extras?.[2] ?? [])];
+ const access = nearbyAccess[slug];
+ const accessText = access?.text[locale];
  const details = visitDetails[slug];
  const [information, address, operator, arrival, tickets, website] = visitLabels[locale];
  const faq={'@context':'https://schema.org','@type':'FAQPage',mainEntity:questions.map(([q,a])=>({'@type':'Question',name:q,acceptedAnswer:{'@type':'Answer',text:a}}))};
@@ -37,7 +40,19 @@ export default async function PlacePage({params}:{params:Params}) {
      <p className="leading-relaxed">{about}</p>
    </section>
  )}
- {details && (
+ {access && accessText && (
+   <section>
+     <h2 className="font-display text-2xl font-semibold mb-4">{information}</h2>
+     <dl className="grid gap-4">
+       <div><dt className="font-semibold">{address}</dt><dd>{accessText[0]}</dd></div>
+       <div><dt className="font-semibold">{hoursLabel}</dt><dd>{accessText[1]}</dd></div>
+       <div><dt className="font-semibold">{priceLabel}</dt><dd>{accessText[2]}</dd></div>
+       <div><dt className="font-semibold">{arrival}</dt><dd><a className="underline" href={p.map}>{labels.map}</a></dd></div>
+     </dl>
+     <a className="inline-block mt-4 underline" href={access.url}>{website}</a>
+   </section>
+ )}
+ {details && !access && (
    <section>
      <h2 className="font-display text-2xl font-semibold mb-4">{information}</h2>
      <dl className="grid gap-4">
