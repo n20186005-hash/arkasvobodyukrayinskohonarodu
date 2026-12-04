@@ -1,9 +1,12 @@
 import { useTranslations, useMessages, useLocale } from 'next-intl';
+import { places, type PlaceLocale } from '@/lib/places';
+import { nearbyAbout } from '@/lib/nearby-about';
 import RichText from './RichText';
 
 export default function NearbySection() {
   const t = useTranslations('nearby');
-  const locale = useLocale();
+  const locale = useLocale() as PlaceLocale;
+  const expandedPlaces = places.filter(({ slug }) => nearbyAbout[slug]);
   const messages = useMessages() as any;
   const items: Array<{ name: string; desc: string }> = messages?.nearby?.items || [];
 
@@ -26,6 +29,16 @@ export default function NearbySection() {
         <a href={`/${locale}/places`} className="inline-block mb-8 underline" style={{ color: 'var(--accent)' }}>
           {locale === 'uk' ? 'Переглянути місця поруч' : locale === 'ru' ? 'Посмотреть места рядом' : locale === 'zh' ? '查看周边景点' : 'Explore nearby places'}
         </a>
+
+        <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-8">
+          {expandedPlaces.map(({ slug, text }) => (
+            <li key={slug}>
+              <a className="underline" style={{ color: 'var(--accent)' }} href={`/${locale}/places/${slug}`}>
+                {text[locale].name}
+              </a>
+            </li>
+          ))}
+        </ul>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
           {items.map((item, i) => (

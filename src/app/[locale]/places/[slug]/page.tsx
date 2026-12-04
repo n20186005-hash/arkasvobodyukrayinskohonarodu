@@ -3,6 +3,7 @@ import { setRequestLocale } from 'next-intl/server';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import { getPlace, places, type PlaceLocale } from '@/lib/places';
+import { aboutTitle, nearbyAbout } from '@/lib/nearby-about';
 import { visitDetails, visitLabels } from '@/lib/place-visit';
 import { pageMetadata, ui } from '@/lib/place-ui';
 
@@ -15,11 +16,18 @@ export async function generateMetadata({params}:{params:Params}) {
 export default async function PlacePage({params}:{params:Params}) {
  const {locale,slug}=await params; const p=getPlace(slug); if(!p) notFound(); setRequestLocale(locale);
  const t=p.text[locale], labels=ui[locale];
+ const about = nearbyAbout[slug]?.[locale];
  const details = visitDetails[slug];
  const [information, address, operator, arrival, tickets, website] = visitLabels[locale];
  const faq={'@context':'https://schema.org','@type':'FAQPage',mainEntity:t.faq.map(([q,a])=>({'@type':'Question',name:q,acceptedAnswer:{'@type':'Answer',text:a}}))};
- return <><Header/><main><div className="relative min-h-[420px] flex items-end px-6 pb-14 pt-28 text-white" style={{background:'#24313e'}}><img src={p.photo} alt={t.name} className="absolute inset-0 w-full h-full object-cover opacity-50" style={{objectFit:['kyiv-founders-monument','berestove-church','shevchenko-park','national-opera'].includes(p.slug) ? 'contain' : 'cover',objectPosition:p.slug === 'volodymyrska-hill' ? 'center 40%' : p.slug === 'kyiv-funicular' ? 'center 53%' : ['sophia-square','trinity-gate-church'].includes(p.slug) ? 'center 30%' : p.slug === 'trukhaniv-island' ? 'center 40%' : ['motherland-monument','sophia-bell-tower'].includes(p.slug) ? 'center 25%' : ['golden-gate','volodymyr-monument'].includes(p.slug) ? 'center 0%' : 'center 72%'}}/><div className="relative max-w-5xl w-full mx-auto"><p className="mb-3"><a href={`/${locale}`}>{labels.home}</a> › <a href={`/${locale}/places`}>{labels.index}</a></p><h1 className="font-display text-4xl sm:text-5xl font-semibold [overflow-wrap:anywhere]">{t.name}</h1><p className="mt-4 max-w-2xl">{t.description}</p></div></div>
+ return <><Header/><main><div className="relative min-h-[420px] flex items-end px-6 pb-14 pt-28 text-white" style={{background:'#24313e'}}><img src={p.photo} alt={t.name} className="absolute inset-0 w-full h-full object-cover opacity-50" style={{objectFit:['kyiv-founders-monument','berestove-church','shevchenko-park','national-opera'].includes(p.slug) ? 'contain' : 'cover',objectPosition:p.slug === 'volodymyrska-hill' ? 'center 40%' : p.slug === 'kyiv-funicular' ? 'center 53%' : ['sophia-square','trinity-gate-church'].includes(p.slug) ? 'center 30%' : p.slug === 'trukhaniv-island' ? 'center 40%' : ['motherland-monument','sophia-bell-tower'].includes(p.slug) ? 'center 25%' : ['golden-gate','volodymyr-monument'].includes(p.slug) ? 'center 0%' : 'center 72%'}}/><div className="relative max-w-5xl w-full mx-auto"><p className="mb-3"><a href={`/${locale}`}>{labels.home}</a> › <a href={`/${locale}/places`}>{labels.index}</a></p><h1 className="font-display text-4xl sm:text-5xl font-semibold [overflow-wrap:anywhere]">{t.name}</h1><p className="mt-4 max-w-2xl">{t.description}</p><a href={p.map} className="inline-block mt-4 underline" target="_blank" rel="noopener noreferrer">{labels.map}</a></div></div>
  <article className="section-padding"><div className="max-w-4xl mx-auto space-y-10">
+ {about && (
+   <section className="rounded-xl p-6" style={{ background: 'var(--bg-secondary)' }}>
+     <h2 className="font-display text-2xl font-semibold mb-4">{aboutTitle[locale]}</h2>
+     <p className="leading-relaxed">{about}</p>
+   </section>
+ )}
  {details && (
    <section>
      <h2 className="font-display text-2xl font-semibold mb-4">{information}</h2>
