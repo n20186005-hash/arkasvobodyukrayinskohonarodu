@@ -14,6 +14,26 @@ export const visitLabels = {
 } as const;
 
 export const visitDetails: Record<string, VisitDetails | undefined> = {
+  'national-history-museum': {
+    address: '2 Volodymyrska St., Kyiv',
+    website: 'https://nmiu.org/en/planvisit',
+    text: {
+      uk: ['Національний музей історії України', 'Від Михайлівської площі йдіть до вул. Володимирської, 2.', 'Перед поїздкою звірте статус відкриття й умови продажу квитків у музею.'],
+      ru: ['Национальный музей истории Украины', 'От Михайловской площади идите к дому 2 по Владимирской улице.', 'Перед поездкой проверьте у музея, открыт ли главный корпус и как купить билет.'],
+      en: ['National Museum of the History of Ukraine', 'Walk from Mykhailivska Square to 2 Volodymyrska Street.', 'Check the museum’s current opening status and ticket arrangements before setting out.'],
+      zh: ['乌克兰国家历史博物馆', '从圣米迦勒广场步行至弗拉基米尔街 2 号。', '出发前查看馆方公布的主馆开放状态与售票安排。'],
+    },
+  },
+  'poshtova-square': {
+    address: '2 Naberezhne Highway, Kyiv',
+    website: 'https://guide.kyivcity.gov.ua/en/places/poshtova-ploshcha',
+    text: {
+      uk: [null, 'Метро «Поштова площа» або пішки вулицею Петра Сагайдачного від Контрактової площі.', 'Відкрита міська площа, вхід вільний.'],
+      ru: [null, 'Метро «Почтовая площадь» или пешком по улице Петра Сагайдачного от Контрактовой площади.', 'Открытая городская площадь, вход свободный.'],
+      en: [null, 'Take the metro to Poshtova Ploshcha or walk along Petro Sahaidachnyi Street from Kontraktova Square.', 'The outdoor public square is free to enter.'],
+      zh: [null, '乘地铁在邮政广场站下车，或从契约广场沿彼得罗·萨海达奇内街步行。', '露天公共广场，免费进入。'],
+    },
+  },
   'landscape-alley': {
     address: '2 Volodymyrska St., Kyiv',
     website: 'https://visitkyiv.com/activities-and-leisure/landscape-alley/',
