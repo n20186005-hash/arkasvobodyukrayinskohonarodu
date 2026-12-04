@@ -2,6 +2,68 @@ import type { Place } from './places';
 
 export const podilWalk: Place[] = [
   {
+    slug: 'st-nicholas-on-water',
+    photo: '/places/st-nicholas-on-water.jpg',
+    photoSource: 'https://travels.in.ua/en-us/object/1194/nicholas-the-wonderworker-church-church-on-the-water',
+    photographer: 'Travels in Ukraine',
+    source: 'https://travels.in.ua/en-us/object/1194/nicholas-the-wonderworker-church-church-on-the-water',
+    map: 'https://www.google.com/maps/search/?api=1&query=50.46619%2C30.52528',
+    text: {
+      zh: {
+        name: '水上圣尼古拉教堂',
+        description: '沿第聂伯河岸走，看一座由短桥接上波迪尔堤岸的水上教堂。',
+        history: '教堂建于 2003 至 2004 年，2004 年奉献给圣尼古拉。建筑立于河中，短桥把教堂入口和堤岸连在一起。',
+        visit: '从邮政广场走向河运码头，再沿堤岸往北走到滨河赫雷夏蒂茨卡街 8A 号。先从岸边斜看教堂与短桥，再走近看入口。礼拜期间轻声经过，入内和拍摄按现场安排。',
+        faq: [
+          ['地图上怎么找？', '导航至滨河赫雷夏蒂茨卡街 8A 号，或打开本页的专属地图。'],
+          ['从哪站开始走？', '在邮政广场站下车，从河运码头沿河岸向北走。'],
+          ['看外观要买票吗？', '从公共堤岸看外观免费。'],
+          ['哪里适合拍照？', '站在岸边斜拍，把短桥、教堂和河面放进同一画面。'],
+          ['下一站怎么走？', '可原路回邮政广场，或从河岸转进波迪尔街区，再走向契约广场。'],
+        ],
+      },
+      en: {
+        name: 'St Nicholas Church on the Water',
+        description: 'Follow the Dnipro embankment to a church joined to the Podil waterfront by a short footbridge.',
+        history: 'The church was built in 2003–2004 and consecrated to St Nicholas in 2004. The building stands in the river, with a short bridge linking its entrance to the embankment.',
+        visit: 'From Poshtova Square, head to the river terminal and follow the embankment north to 8A Naberezhno-Khreshchatytska Street. Look at the church and footbridge at an angle from the bank before approaching the entrance. Keep voices low during worship and follow the church’s directions for entry and photography.',
+        faq: [
+          ['Where is the church on the map?', 'Use 8A Naberezhno-Khreshchatytska Street or open the map on this page.'],
+          ['Which metro stop should I start from?', 'Use Poshtova Ploshcha, then walk north along the river from the terminal.'],
+          ['Do I need a ticket to see the exterior?', 'Viewing the exterior from the public embankment is free.'],
+          ['Where should I take a photo?', 'Frame the footbridge, the church and the water together from an angle on the embankment.'],
+          ['Where can I walk next?', 'Retrace the waterfront to Poshtova Square or turn into Podil toward Kontraktova Square.'],
+        ],
+      },
+      uk: {
+        name: 'Церква Миколи Чудотворця на воді',
+        description: 'Пройдіть набережною Дніпра до храму, з’єднаного з Подолом коротким містком.',
+        history: 'Церкву збудували у 2003–2004 роках і освятили на честь святого Миколая у 2004 році. Будівля стоїть у річці, а короткий місток з’єднує вхід із набережною.',
+        visit: 'Від Поштової площі йдіть до річкового вокзалу, а потім на північ уздовж набережної до Набережно-Хрещатицької, 8А. Спершу подивіться на храм і місток під кутом із берега, потім підійдіть до входу. Під час служби поводьтеся тихо й дотримуйтеся правил входу та зйомки.',
+        faq: [
+          ['Де шукати храм на карті?', 'Набережно-Хрещатицька, 8А, або скористайтеся картою на цій сторінці.'],
+          ['Від якого метро йти?', 'Від «Поштової площі» пройдіть до річкового вокзалу, потім ідіть на північ уздовж Дніпра.'],
+          ['Чи потрібен квиток для огляду фасаду?', 'З громадської набережної фасад можна оглянути безкоштовно.'],
+          ['Звідки фотографувати?', 'Зніміть місток, храм і воду разом під кутом із набережної.'],
+          ['Куди йти далі?', 'Поверніться набережною до Поштової площі або зверніть углиб Подолу до Контрактової площі.'],
+        ],
+      },
+      ru: {
+        name: 'Церковь Николая Чудотворца на воде',
+        description: 'Пройдите по набережной Днепра к храму, соединённому с Подолом коротким мостиком.',
+        history: 'Церковь построили в 2003–2004 годах и освятили в честь святого Николая в 2004 году. Здание стоит в реке, а короткий мостик соединяет вход с набережной.',
+        visit: 'От Почтовой площади идите к речному вокзалу, затем на север вдоль набережной до Набережно-Крещатицкой, 8А. Сначала посмотрите на храм и мостик под углом с берега, затем подойдите ко входу. Во время службы соблюдайте тишину и правила входа и съёмки.',
+        faq: [
+          ['Где искать храм на карте?', 'Набережно-Крещатицкая, 8А, или воспользуйтесь картой на этой странице.'],
+          ['От какого метро идти?', 'От «Почтовой площади» дойдите до речного вокзала, затем идите на север вдоль Днепра.'],
+          ['Нужен ли билет для осмотра фасада?', 'С общественной набережной фасад можно осмотреть бесплатно.'],
+          ['Откуда фотографировать?', 'Снимите с набережной под углом, чтобы в кадр попали мостик, храм и вода.'],
+          ['Куда идти дальше?', 'Вернитесь по набережной на Почтовую площадь или сверните вглубь Подола к Контрактовой площади.'],
+        ],
+      },
+    },
+  },
+  {
     slug: 'podil-intercession-church',
     photo: '/places/podil-intercession-church.jpg',
     photoSource: 'https://guide.kyivcity.gov.ua/en/places/pokrovska-tserkva',
@@ -452,5 +514,6 @@ export const podilWalkLinks: Record<string, string[]> = {
   'hetmanship-museum': ['kontraktova-square', 'pharmacy-museum', 'poshtova-square'],
   'pyrohoshcha-church': ['kontraktova-square', 'pharmacy-museum', 'andriivskyi-descent'],
   'kyiv-funicular': ['poshtova-square', 'national-history-museum'],
-  'poshtova-square': ['kyiv-funicular', 'kontraktova-square'],
+  'poshtova-square': ['st-nicholas-on-water', 'kyiv-funicular', 'kontraktova-square'],
+  'st-nicholas-on-water': ['poshtova-square', 'kontraktova-square'],
 };

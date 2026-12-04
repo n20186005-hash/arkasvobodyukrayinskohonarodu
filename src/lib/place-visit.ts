@@ -14,6 +14,16 @@ export const visitLabels = {
 } as const;
 
 export const visitDetails: Record<string, VisitDetails | undefined> = {
+  'st-nicholas-on-water': {
+    address: '8A Naberezhno-Khreshchatytska St., Kyiv',
+    website: 'https://travels.in.ua/en-us/object/1194/nicholas-the-wonderworker-church-church-on-the-water',
+    text: {
+      zh: [null, '从邮政广场地铁站步行至河运码头，再沿河岸向北。', '从公共堤岸看外观免费。入内按教堂现场安排。'],
+      en: [null, 'Walk from Poshtova Ploshcha metro to the river terminal, then north along the embankment.', 'The exterior is free to view from the embankment. Follow the church’s directions for entry.'],
+      uk: [null, 'Від метро «Поштова площа» дійдіть до річкового вокзалу, потім ідіть на північ набережною.', 'Огляд із набережної вільний. Вхід — за правилами церкви.'],
+      ru: [null, 'От метро «Почтовая площадь» дойдите до речного вокзала, затем идите на север по набережной.', 'Осмотр с набережной бесплатный. Вход — по правилам церкви.'],
+    },
+  },
   'podil-intercession-church': {
     address: '7 Pokrovska St., Kyiv',
     website: 'https://guide.kyivcity.gov.ua/en/places/pokrovska-tserkva',
