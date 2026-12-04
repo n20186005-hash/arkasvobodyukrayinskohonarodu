@@ -14,6 +14,16 @@ export const visitLabels = {
 } as const;
 
 export const visitDetails: Record<string, VisitDetails | undefined> = {
+  'hetmanship-museum': {
+    address: '16B Spaska St., Kyiv',
+    website: 'https://kyivcity.gov.ua/kultura_sport__dozvillia/muzei/muzei_hetmanstva/',
+    text: {
+      zh: ['盖特曼博物馆', '从契约广场地铁站沿斯帕斯卡街步行至 16B 号。', '10:00–17:00，周五闭馆。票价和导览可致电 +380 44 425 55 49。'],
+      en: ['Hetmanship Museum', 'Follow Spaska Street from Kontraktova Ploshcha metro to No. 16B.', '10:00–17:00, closed Fridays. Call +380 44 425 55 49 for ticket prices and tours.'],
+      uk: ['Музей гетьманства', 'Від метро «Контрактова площа» йдіть Спаською до 16Б.', '10:00–17:00, п’ятниця — вихідний. Квитки й екскурсії: +380 44 425 55 49.'],
+      ru: ['Музей гетманства', 'От метро «Контрактовая площадь» идите по Спасской до дома 16Б.', '10:00–17:00, пятница — выходной. Билеты и экскурсии: +380 44 425 55 49.'],
+    },
+  },
   'bulgakov-museum': {
     address: '13A Andriivskyi Descent, Kyiv',
     website: 'https://kyivhistorymuseum.org.ua/en/branch/literary-and-memorial-museum-of-m-bulgakov/',
