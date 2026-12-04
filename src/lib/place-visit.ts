@@ -14,6 +14,16 @@ export const visitLabels = {
 } as const;
 
 export const visitDetails: Record<string, VisitDetails | undefined> = {
+  'podil-old-contract-house': {
+    address: '4 Pokrovska St., Kyiv',
+    website: 'https://guide.kyivcity.gov.ua/en/places/staryy-kontraktovyy-budynok',
+    text: {
+      zh: ['波迪尔第 100 中学', '从契约广场地铁站步行到波克罗夫斯卡街 4 号。', '从公共人行道看外观免费。'],
+      en: ['Podil Lyceum No. 100', 'Walk from Kontraktova Ploshcha metro to 4 Pokrovska Street.', 'Viewing the façade from the public pavement is free.'],
+      uk: ['Ліцей № 100 «Поділ»', 'Від метро «Контрактова площа» пройдіть до Покровської, 4.', 'Огляд фасаду з громадського тротуару безкоштовний.'],
+      ru: ['Лицей № 100 «Подол»', 'От метро «Контрактовая площадь» пройдите на Покровскую, 4.', 'Осмотр фасада с общественного тротуара бесплатный.'],
+    },
+  },
   'mohyla-old-academic-building': {
     address: '2 Hryhoriia Skovorody St., Kyiv',
     website: 'https://vm.ukma.edu.ua/en/architecture/old-academy-building/',
