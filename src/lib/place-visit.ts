@@ -14,6 +14,16 @@ export const visitLabels = {
 } as const;
 
 export const visitDetails: Record<string, VisitDetails | undefined> = {
+  'podil-contract-house': {
+    address: '1 Mezhyhirska St., Kyiv',
+    website: 'https://app.visit.kyiv.ua/en/locations/the-contract-house/',
+    text: {
+      zh: [null, '从契约广场地铁站步行至梅日希尔斯卡街 1 号。', '从公共广场看外观免费。'],
+      en: [null, 'Walk from Kontraktova Ploshcha metro to 1 Mezhyhirska Street.', 'Viewing the façade from the public square is free.'],
+      uk: [null, 'Від метро «Контрактова площа» пройдіть до Межигірської, 1.', 'Огляд фасаду з громадської площі безкоштовний.'],
+      ru: [null, 'От метро «Контрактовая площадь» пройдите до Межигорской, 1.', 'Осмотр фасада с общественной площади бесплатный.'],
+    },
+  },
   'samson-fountain': {
     address: '1 Kontraktova Square, Kyiv',
     website: 'https://visitkyiv.com/sights-and-landmarks/samson-fountain/',
