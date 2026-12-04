@@ -3,7 +3,7 @@ import type { PlaceLocale } from './places';
 type VisitDetails = {
   address: string;
   website: string;
-  text: Record<PlaceLocale, [manager: string, arrival: string, tickets: string]>;
+  text: Record<PlaceLocale, [manager: string | null, arrival: string, tickets: string]>;
 };
 
 export const visitLabels = {
@@ -14,6 +14,26 @@ export const visitLabels = {
 } as const;
 
 export const visitDetails: Record<string, VisitDetails | undefined> = {
+  'landscape-alley': {
+    address: '2 Volodymyrska St., Kyiv',
+    website: 'https://visitkyiv.com/activities-and-leisure/landscape-alley/',
+    text: {
+      uk: [null, 'Від Михайлівської площі йдіть до початку Володимирської вулиці.', 'Вхід на алею вільний.'],
+      ru: [null, 'От Михайловской площади идите к началу Владимирской улицы.', 'Вход на аллею свободный.'],
+      en: [null, 'Walk from Mykhailivska Square to the north end of Volodymyrska Street.', 'The outdoor path is free to enter.'],
+      zh: [null, '从圣米迦勒广场步行到弗拉基米尔街北端。', '露天步道免费进入。'],
+    },
+  },
+  'one-street-museum': {
+    address: '2B Andriivskyi Descent, Kyiv',
+    website: 'https://onestreet.kiev.ua/',
+    text: {
+      uk: ['Музей однієї вулиці', 'Від метро «Контрактова площа» йдіть до нижньої частини Андріївського узвозу.', 'Звірте години роботи перед поїздкою. Для квитка візьміть готівку.'],
+      ru: ['Музей одной улицы', 'От метро «Контрактовая площадь» идите к нижней части Андреевского спуска.', 'Посмотрите часы работы перед поездкой. Для билета возьмите наличные.'],
+      en: ['One Street Museum', 'From Kontraktova Ploshcha metro station, walk to the lower end of Andriivskyi Descent.', 'Check opening hours before heading over and bring cash for the ticket.'],
+      zh: ['一条街博物馆', '从契约广场地铁站步行到安德烈坡道下段。', '出发前查看开放时间，购票请带现金。'],
+    },
+  },
   'national-philharmonic': {
     address: '2 Volodymyrskyi Descent, Kyiv',
     website: 'https://philarmonia.com.ua/en/contact-information-3/',

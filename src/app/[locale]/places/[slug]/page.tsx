@@ -47,7 +47,11 @@ export default async function PlacePage({params}:{params:Params}) {
        <div><dt className="font-semibold">{address}</dt><dd>{accessText[0]}</dd></div>
        <div><dt className="font-semibold">{hoursLabel}</dt><dd>{accessText[1]}</dd></div>
        <div><dt className="font-semibold">{priceLabel}</dt><dd>{accessText[2]}</dd></div>
-       <div><dt className="font-semibold">{arrival}</dt><dd><a className="underline" href={p.map}>{labels.map}</a></dd></div>
+       {details?.text[locale][0] && <div><dt className="font-semibold">{operator}</dt><dd>{details.text[locale][0]}</dd></div>}
+       <div>
+         <dt className="font-semibold">{arrival}</dt>
+         <dd>{details && <p>{details.text[locale][1]}</p>}<a className="underline" href={p.map}>{labels.map}</a></dd>
+       </div>
      </dl>
      <a className="inline-block mt-4 underline" href={access.url}>{website}</a>
    </section>
@@ -57,7 +61,7 @@ export default async function PlacePage({params}:{params:Params}) {
      <h2 className="font-display text-2xl font-semibold mb-4">{information}</h2>
      <dl className="grid gap-4">
        <div><dt className="font-semibold">{address}</dt><dd>{details.address}</dd></div>
-       <div><dt className="font-semibold">{operator}</dt><dd>{details.text[locale][0]}</dd></div>
+       {details.text[locale][0] && <div><dt className="font-semibold">{operator}</dt><dd>{details.text[locale][0]}</dd></div>}
        <div><dt className="font-semibold">{arrival}</dt><dd>{details.text[locale][1]}</dd></div>
        <div><dt className="font-semibold">{tickets}</dt><dd>{details.text[locale][2]}</dd></div>
      </dl>
@@ -81,6 +85,14 @@ export default async function PlacePage({params}:{params:Params}) {
      </ol>
      <h3 className="font-semibold">{cameraLabel}</h3>
      <p>{guide[2]}</p>
+   </section>
+ )}
+ {!review && (
+   <section className="space-y-4" id="visitor-reviews">
+     <h2 className="font-display text-2xl font-semibold">{reviewsLabel}</h2>
+     <a className="underline" href={p.map} target="_blank" rel="noopener noreferrer">
+       {{ uk: 'Відгуки на Google Maps', ru: 'Отзывы на Google Maps', en: 'Reviews on Google Maps', zh: '在 Google 地图查看游客评价' }[locale]}
+     </a>
    </section>
  )}
  {review && extras && (
@@ -120,5 +132,5 @@ export default async function PlacePage({params}:{params:Params}) {
      </section>
    </>
  )}
- <section><h2 className="font-display text-2xl font-semibold mb-4">{labels.history}</h2><p className="leading-relaxed">{t.history}</p></section><section><h2 className="font-display text-2xl font-semibold mb-4">{labels.visit}</h2><p className="leading-relaxed">{t.visit}</p><a className="inline-block mt-4 underline" href={p.map} target="_blank" rel="noopener noreferrer">{labels.map}</a></section><section><h2 className="font-display text-2xl font-semibold mb-4">{labels.faq}</h2><div className="space-y-4">{questions.map(([q,a])=><div key={q}><h3 className="font-semibold">{q}</h3><p>{a}</p></div>)}</div></section><section className="text-sm"><p><a className="underline" href={p.source} target="_blank" rel="noopener noreferrer">{labels.sources}: {(p.source.includes('philarmonia.com.ua') || p.source.includes('pinchukartcentre.org')) ? t.name : p.source.includes('/trips/') ? 'Kyiv city route' : p.source.includes('visitkyiv.com') ? 'Visit Kyiv' : p.source.includes('unesco.org') ? 'UNESCO' : p.source.includes('kplavra.kyiv.ua') ? 'Kyiv-Pechersk Lavra National Preserve' : p.source.includes('knuba.edu.ua') ? 'Kyiv National University of Construction and Architecture' : 'Kyiv city guide'}</a>{p.extraSource && <> · <a className="underline" href={p.extraSource} target="_blank" rel="noopener noreferrer">{p.extraSource.includes('khanenko.museum') ? 'Khanenko Museum' : p.extraSource.includes('opera.com.ua') ? 'National Opera of Ukraine' : p.extraSource.includes('warmuseum.kyiv.ua') ? 'National Museum of the History of Ukraine in the Second World War' : p.extraSource.includes('/trips/') ? 'Kyiv city route' : 'Kyiv city guide'}</a></>}{!p.photoLicense && <> · {labels.checked}: 2026-11-27</>}</p><p className="mt-2">{labels.photo}: <a className="underline" href={p.photoSource} target="_blank" rel="noopener noreferrer">{p.photographer}</a>{p.slug !== 'pinchuk-art-centre' && <> · {!p.photoLicense && <>{labels.edited} · </>}<a className="underline" href={p.photoLicense ?? (p.photoSource.includes("unsplash.com") ? "https://unsplash.com/license" : "https://www.pexels.com/license/")}>{p.photoLicense ? (p.photoLicense.includes("/by-sa/") ? (p.photoLicense.includes("/3.0/") ? "CC BY-SA 3.0" : "CC BY-SA 4.0") : "CC BY 4.0") : p.photoSource.includes("unsplash.com") ? "Unsplash License" : "Pexels License"}</a></>}</p></section></div></article></main><Footer/><script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(faq).replace(/</g,'\\u003c')}}/></>;
+ <section><h2 className="font-display text-2xl font-semibold mb-4">{labels.history}</h2><p className="leading-relaxed">{t.history}</p></section><section><h2 className="font-display text-2xl font-semibold mb-4">{labels.visit}</h2><p className="leading-relaxed">{t.visit}</p><a className="inline-block mt-4 underline" href={p.map} target="_blank" rel="noopener noreferrer">{labels.map}</a></section><section><h2 className="font-display text-2xl font-semibold mb-4">{labels.faq}</h2><div className="space-y-4">{questions.map(([q,a])=><div key={q}><h3 className="font-semibold">{q}</h3><p>{a}</p></div>)}</div></section><section className="text-sm"><p><a className="underline" href={p.source} target="_blank" rel="noopener noreferrer">{labels.sources}: {(p.source.includes('philarmonia.com.ua') || p.source.includes('pinchukartcentre.org')) ? t.name : p.source.includes('/trips/') ? 'Kyiv city route' : p.source.includes('onestreet.kiev.ua') ? t.name : p.source.includes('visitkyiv.com') ? 'Visit Kyiv' : p.source.includes('unesco.org') ? 'UNESCO' : p.source.includes('kplavra.kyiv.ua') ? 'Kyiv-Pechersk Lavra National Preserve' : p.source.includes('knuba.edu.ua') ? 'Kyiv National University of Construction and Architecture' : 'Kyiv city guide'}</a>{p.extraSource && <> · <a className="underline" href={p.extraSource} target="_blank" rel="noopener noreferrer">{p.extraSource.includes('visitkyiv.com') ? 'Visit Kyiv' : p.extraSource.includes('khanenko.museum') ? 'Khanenko Museum' : p.extraSource.includes('opera.com.ua') ? 'National Opera of Ukraine' : p.extraSource.includes('warmuseum.kyiv.ua') ? 'National Museum of the History of Ukraine in the Second World War' : p.extraSource.includes('/trips/') ? 'Kyiv city route' : 'Kyiv city guide'}</a></>}</p><p className="mt-2">{labels.photo}: <a className="underline" href={p.photoSource} target="_blank" rel="noopener noreferrer">{p.photographer}</a>{p.slug !== 'pinchuk-art-centre' && p.photographer !== 'Visit Kyiv' && <> · {!p.photoLicense && <>{labels.edited} · </>}<a className="underline" href={p.photoLicense ?? (p.photoSource.includes("unsplash.com") ? "https://unsplash.com/license" : "https://www.pexels.com/license/")}>{p.photoLicense ? (p.photoLicense.includes("/by-sa/") ? (p.photoLicense.includes("/3.0/") ? "CC BY-SA 3.0" : "CC BY-SA 4.0") : "CC BY 4.0") : p.photoSource.includes("unsplash.com") ? "Unsplash License" : "Pexels License"}</a></>}</p></section></div></article></main><Footer/><script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(faq).replace(/</g,'\\u003c')}}/></>;
 }

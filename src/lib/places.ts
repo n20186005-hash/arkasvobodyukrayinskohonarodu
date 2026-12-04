@@ -1,3 +1,4 @@
+import { podilGuides } from './podil-guides';
 import { europeanSquareVenues } from './european-square-venues';
 
 export const placeLocales = ['uk', 'ru', 'en', 'zh'] as const;
@@ -5,7 +6,7 @@ export type PlaceLocale = (typeof placeLocales)[number];
 type Text = { name: string; description: string; history: string; visit: string; faq: [string, string][] };
 export type Place = { slug: string; photo: string; photoSource: string; photoLicense?: string; photographer: string; source: string; extraSource?: string; map: string; text: Record<PlaceLocale, Text> };
 
-export const places: Place[] = [...europeanSquareVenues, {
+export const places: Place[] = [...podilGuides, ...europeanSquareVenues, {
   slug: 'european-square',
   photo: '/places/european-square.jpg',
   photoSource: 'https://commons.wikimedia.org/wiki/File:European_Square_Kyiv.jpg',
