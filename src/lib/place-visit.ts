@@ -14,6 +14,16 @@ export const visitLabels = {
 } as const;
 
 export const visitDetails: Record<string, VisitDetails | undefined> = {
+  'samson-fountain': {
+    address: '1 Kontraktova Square, Kyiv',
+    website: 'https://visitkyiv.com/sights-and-landmarks/samson-fountain/',
+    text: {
+      zh: [null, '从契约广场地铁站步行至广场上的圆亭。', '位于露天公共广场，外观免费。'],
+      en: [null, 'Walk from Kontraktova Ploshcha metro to the rotunda on the square.', 'The fountain is outdoors on a public square and free to view.'],
+      uk: [null, 'Від метро «Контрактова площа» йдіть до ротонди на площі.', 'Фонтан просто неба на громадській площі, огляд вільний.'],
+      ru: [null, 'От метро «Контрактовая площадь» пройдите к ротонде на площади.', 'Фонтан под открытым небом на общественной площади, осмотр бесплатный.'],
+    },
+  },
   'st-nicholas-dobryi-bell-tower': {
     address: '6 Pokrovska St., Kyiv',
     website: 'https://app.visit.kyiv.ua/en/locations/bell-tower-of-the-church-of-st-nicholas-dobryi/',
