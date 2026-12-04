@@ -14,6 +14,16 @@ export const visitLabels = {
 } as const;
 
 export const visitDetails: Record<string, VisitDetails | undefined> = {
+  'mohyla-old-academic-building': {
+    address: '2 Hryhoriia Skovorody St., Kyiv',
+    website: 'https://vm.ukma.edu.ua/en/architecture/old-academy-building/',
+    text: {
+      zh: ['基辅莫希拉学院国立大学', '从契约广场地铁站步行至斯科沃罗达街 2 号。', '进校参观按大学现场安排。虚拟博物馆可在线浏览。'],
+      en: ['National University of Kyiv-Mohyla Academy', 'Walk from Kontraktova Ploshcha metro to 2 Skovorody Street.', 'Campus access follows university instructions. The virtual museum is available online.'],
+      uk: ['Національний університет «Києво-Могилянська академія»', 'Від метро «Контрактова площа» пройдіть до вул. Сковороди, 2.', 'Доступ до кампусу — за правилами університету. Віртуальний музей доступний онлайн.'],
+      ru: ['Национальный университет «Киево-Могилянская академия»', 'От метро «Контрактовая площадь» пройдите на улицу Сковороды, 2.', 'Вход в кампус — по правилам университета. Виртуальный музей доступен онлайн.'],
+    },
+  },
   'podil-contract-house': {
     address: '1 Mezhyhirska St., Kyiv',
     website: 'https://app.visit.kyiv.ua/en/locations/the-contract-house/',
