@@ -236,4 +236,42 @@ export const europeanSquareVenues: Place[] = [
       },
     },
   },
+  {
+    slug: 'pinchuk-art-centre',
+    photo: '/places/pinchuk-art-centre.jpg',
+    photoSource: 'https://pinchukartcentre.org/en/plan-your-visit',
+    photographer: 'PinchukArtCentre',
+    source: 'https://pinchukartcentre.org/en/plan-your-visit',
+    map: 'https://www.google.com/maps/search/?api=1&query=PinchukArtCentre+Velyka+Vasylkivska+Baseyna+Kyiv',
+    text: {
+      uk: {
+        name: 'PinchukArtCentre',
+        description: 'Виставки українського та міжнародного сучасного мистецтва біля Бессарабської площі.',
+        history: 'Центр відкрився 2006 року у відновленому Бессарабському кварталі. Тут проходять тимчасові виставки, екскурсії та освітні події.',
+        visit: 'Від Бессарабського ринку пройдіть до рогу Великої Васильківської та Басейної. Знайдіть вхід до артцентру за адресою 1/3–2. Вхід вільний, середа–неділя 12:00–21:00, останній вхід о 20:30.',
+        faq: [['Де починаються екскурсії?', 'На рецепції другого поверху.'], ['Скільки коштує вхід?', 'Вхід до артцентру безкоштовний.'], ['Коли приходити?', 'Із середи до неділі до 20:30.'], ['Що врахувати з дітьми?', 'Перегляньте вікові обмеження окремих залів і сімейні програми.'], ['Яка зупинка поруч?', 'Бессарабський ринок стоїть біля артцентру.']],
+      },
+      ru: {
+        name: 'ПинчукАртЦентр',
+        description: 'Выставки украинского и международного современного искусства у Бессарабской площади.',
+        history: 'Центр открылся в 2006 году в восстановленном Бессарабском квартале. Здесь проходят временные выставки, экскурсии и образовательные события.',
+        visit: 'От Бессарабского рынка идите к углу Большой Васильковской и Бассейной. Вход находится по адресу 1/3–2. Вход свободный, среда–воскресенье 12:00–21:00, последний вход в 20:30.',
+        faq: [['Где начинаются экскурсии?', 'У стойки на втором этаже.'], ['Сколько стоит вход?', 'Вход в арт-центр бесплатный.'], ['Когда приходить?', 'Со среды по воскресенье до 20:30.'], ['Что учесть с детьми?', 'Посмотрите возрастные ограничения отдельных залов и семейные программы.'], ['Что посетить рядом?', 'Бессарабский рынок находится рядом с арт-центром.']],
+      },
+      en: {
+        name: 'PinchukArtCentre',
+        description: 'Ukrainian and international contemporary art by Bessarabska Square.',
+        history: 'The centre opened in 2006 in the restored Bessarabian quarter. It hosts temporary exhibitions, guided tours and educational events.',
+        visit: 'From Bessarabskyi Market, walk to the corner of Velyka Vasylkivska and Baseyna streets. Find the entrance at 1/3–2. Admission is free, Wednesday to Sunday 12:00–21:00, with last entry at 20:30.',
+        faq: [['Where do tours start?', 'At second-floor reception.'], ['How much is admission?', 'Admission to the art centre is free.'], ['When should I arrive?', 'Before 20:30, Wednesday to Sunday.'], ['What should families check?', 'Check age restrictions for individual galleries and look for family programmes.'], ['What is nearby?', 'Bessarabskyi Market stands beside the centre.']],
+      },
+      zh: {
+        name: '平丘克艺术中心',
+        description: '在比萨拉比亚广场旁看乌克兰和国际当代艺术展。',
+        history: '艺术中心于 2006 年在修复后的比萨拉比亚街区开放，举办临时展览、导览和艺术教育活动。',
+        visit: '从比萨拉比亚市场走到大瓦西里基夫街与巴塞纳街交会处，入口地址为 1/3–2 号。周三至周日 12:00–21:00 免费开放，20:30 停止入场。',
+        faq: [['导览从哪里出发？', '到二楼接待处集合。'], ['参观收费吗？', '艺术中心免费入场。'], ['最晚几点能进？', '周三至周日最后入场时间为 20:30。'], ['带孩子要提前看什么？', '先看个别展厅的年龄限制，也可以找亲子活动。'], ['附近还能去哪？', '艺术中心旁就是比萨拉比亚市场。']],
+      },
+    },
+  },
 ];
