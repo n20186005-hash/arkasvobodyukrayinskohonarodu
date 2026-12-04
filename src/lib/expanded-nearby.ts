@@ -1,0 +1,79 @@
+import type { PlaceLocale } from './places';
+import tips from './nearby-photo-tips.json';
+
+const photoTips: Record<string, Record<PlaceLocale, string> | undefined> = tips;
+export const expandedNearbySlugs = new Set(Object.keys(tips));
+
+export const expandedNearbyLabels = {
+  "zh": {
+    "heading": "周边游览",
+    "about": "关于",
+    "management": "管理或使用单位",
+    "visiting": "参观安排",
+    "map": "地图导航至"
+  },
+  "en": {
+    "heading": "Explore nearby",
+    "about": "About",
+    "management": "Operator or site occupant",
+    "visiting": "Visitor access",
+    "map": "Directions to"
+  },
+  "uk": {
+    "heading": "Що відвідати поруч",
+    "about": "Про місце",
+    "management": "Установа або користувач",
+    "visiting": "Умови відвідування",
+    "map": "Маршрут до місця"
+  },
+  "ru": {
+    "heading": "Что посетить рядом",
+    "about": "Об объекте",
+    "management": "Организация или пользователь",
+    "visiting": "Условия посещения",
+    "map": "Маршрут к объекту"
+  }
+} satisfies Record<PlaceLocale, Record<string, string>>;
+
+export const nearbyOperators: Record<string, { names: Record<PlaceLocale, string>; source: string } | undefined> = {
+  "eternal-glory-park": {
+    "names": {
+      "zh": "基辅佩切尔斯克区市政绿化养护企业",
+      "en": "Pechersk District Municipal Green Space Maintenance Enterprise",
+      "uk": "КП з утримання зелених насаджень Печерського району",
+      "ru": "Коммунальное предприятие по содержанию зелёных насаждений Печерского района"
+    },
+    "source": "https://pechersk.kyivzelenbud.com/place/"
+  },
+  "askolds-grave": {
+    "names": {
+      "zh": "基辅佩切尔斯克区市政绿化养护企业",
+      "en": "Pechersk District Municipal Green Space Maintenance Enterprise",
+      "uk": "КП з утримання зелених насаджень Печерського району",
+      "ru": "Коммунальное предприятие по содержанию зелёных насаждений Печерского района"
+    },
+    "source": "https://pechersk.kyivzelenbud.com/place/"
+  },
+  "kyiv-hydropark": {
+    "names": {
+      "zh": "基辅市水上文化休闲公园管理机构",
+      "en": "Kyiv municipal institution Hydropark Culture and Recreation Park",
+      "uk": "Комунальний заклад «Парк культури та відпочинку «Гідропарк»",
+      "ru": "Киевское коммунальное учреждение «Парк культуры и отдыха „Гидропарк“»"
+    },
+    "source": "https://dk.kyivcity.gov.ua/parky-kultury-ta-vidpochynku/komunalnyi-zaklad-park-kultury-ta-vidpochynku-hidropark"
+  },
+  "hryshko-botanical-garden": {
+    "names": {
+      "zh": "乌克兰国家科学院赫里什科国家植物园",
+      "en": "Hryshko National Botanical Garden of the National Academy of Sciences of Ukraine",
+      "uk": "Національний ботанічний сад імені М. М. Гришка НАН України",
+      "ru": "Национальный ботанический сад имени Н. Н. Гришко НАН Украины"
+    },
+    "source": "https://nbg.kyiv.ua/ua/grafik-roboti.html"
+  }
+};
+
+export function expandedNearbyPhoto(slug: string, locale: PlaceLocale) {
+  return photoTips[slug]?.[locale];
+}

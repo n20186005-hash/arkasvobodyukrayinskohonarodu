@@ -1,0 +1,182 @@
+{
+  "landscape-alley": {
+    "zh": "沿马赛克猫墙斜拍。",
+    "en": "Frame the mosaic cat wall at an angle.",
+    "uk": "Зніміть мозаїчного кота під кутом.",
+    "ru": "Снимите мозаичного кота под углом."
+  },
+  "one-street-museum": {
+    "zh": "从坡道对侧拍入口和门牌。",
+    "en": "Frame the entrance and number from across the descent.",
+    "uk": "Зніміть вхід і номер з протилежного боку узвозу.",
+    "ru": "Снимите вход и номер с противоположной стороны спуска."
+  },
+  "poshtova-square": {
+    "zh": "从码头一侧沿岸线回望广场。",
+    "en": "Look back along the waterfront toward the square from the terminal side.",
+    "uk": "Знімайте площу вздовж набережної з боку вокзалу.",
+    "ru": "Снимайте площадь вдоль набережной со стороны вокзала."
+  },
+  "national-history-museum": {
+    "zh": "从公共步道后退，把入口和整排列柱拍入画面。",
+    "en": "Step back onto the public path to frame the entrance and columns.",
+    "uk": "Відійдіть на громадську доріжку, щоб зняти вхід і колони.",
+    "ru": "Отойдите на общественную дорожку, чтобы снять вход и колонны."
+  },
+  "pharmacy-museum": {
+    "zh": "先拍街面入口，馆内按规定拍药瓶与抽屉。",
+    "en": "Frame the street entrance, then look for bottle and drawer details if indoor photography is permitted.",
+    "uk": "Зніміть вхід, а за дозволу — пляшечки й шухляди в залі.",
+    "ru": "Снимите вход, а при разрешении — бутылочки и ящики в зале."
+  },
+  "pyrohoshcha-church": {
+    "zh": "从广场斜拍砖拱与穹顶。",
+    "en": "Angle the shot from the square to include the brick arches and dome.",
+    "uk": "З площі зніміть цегляні арки та купол під кутом.",
+    "ru": "С площади снимите кирпичные арки и купол под углом."
+  },
+  "bulgakov-museum": {
+    "zh": "从坡道对侧用石板路作前景拍老宅。",
+    "en": "Frame the house across the descent with cobbles in the foreground.",
+    "uk": "З протилежного боку узвозу зніміть будинок із бруківкою на передньому плані.",
+    "ru": "С противоположной стороны спуска снимите дом с брусчаткой на переднем плане."
+  },
+  "hetmanship-museum": {
+    "zh": "从栅栏外斜拍白色立柱与下层窗饰。",
+    "en": "Shoot the white columns and lower window details from outside the fence.",
+    "uk": "З-за огорожі зніміть білі колони й нижні вікна.",
+    "ru": "Из-за ограды снимите белые колонны и нижние окна."
+  },
+  "podil-intercession-church": {
+    "zh": "从街角让院墙把视线引向钟楼。",
+    "en": "Use the wall from the street corner to lead the eye toward the bell tower.",
+    "uk": "З рогу вулиці використайте мур як лінію до дзвіниці.",
+    "ru": "С угла улицы используйте стену как линию к колокольне."
+  },
+  "st-nicholas-on-water": {
+    "zh": "从岸边斜拍，把短桥、教堂与河面一起收入画面。",
+    "en": "From the bank, frame the bridge, church and water together at an angle.",
+    "uk": "З берега під кутом зніміть місток, церкву й воду разом.",
+    "ru": "С берега под углом снимите мостик, церковь и воду вместе."
+  },
+  "st-nicholas-dobryi-bell-tower": {
+    "zh": "从波克罗夫斯卡街对侧拍南面拱廊，再竖拍八角塔顶。",
+    "en": "Frame the south gallery from across Pokrovska Street, then turn upright for the octagonal roof.",
+    "uk": "З протилежного боку Покровської зніміть південну галерею, а дах — вертикальним кадром.",
+    "ru": "С противоположной стороны Покровской снимите южную галерею, а крышу — вертикальным кадром."
+  },
+  "samson-fountain": {
+    "zh": "先从柱间拍参孙和狮子，再退后拍全圆亭。",
+    "en": "Frame Samson and the lion between columns, then step back for the whole rotunda.",
+    "uk": "Зніміть Самсона й лева між колонами, потім відійдіть для кадру ротонди.",
+    "ru": "Снимите Самсона и льва между колоннами, затем отойдите для кадра всей ротонды."
+  },
+  "podil-contract-house": {
+    "zh": "从广场对称取景，拍齐四柱门廊和三角山花。",
+    "en": "Frame the four columns and triangular pediment symmetrically from the square.",
+    "uk": "З площі симетрично зніміть чотири колони й трикутний фронтон.",
+    "ru": "С площади симметрично снимите четыре колонны и треугольный фронтон."
+  },
+  "mohyla-old-academic-building": {
+    "zh": "在校方准许停留的位置拍底层拱廊与上层窗列。",
+    "en": "From a university-approved spot, frame the lower arcade and upper windows together.",
+    "uk": "З дозволеного місця зніміть нижню аркаду й верхні вікна разом.",
+    "ru": "С разрешённого места снимите нижнюю аркаду и верхние окна вместе."
+  },
+  "podil-old-contract-house": {
+    "zh": "在人行道转角拍三层窗列与街道走向。",
+    "en": "From the pavement corner, frame the three window rows and the street line.",
+    "uk": "З рогу тротуару зніміть три ряди вікон і напрям вулиці.",
+    "ru": "С угла тротуара снимите три ряда окон и направление улицы."
+  },
+  "podil-st-elijah-church": {
+    "zh": "从街角拍出院门与钟楼的高差。",
+    "en": "From the corner, frame the height difference between the gate and tower.",
+    "uk": "З рогу зніміть різницю висоти брами й дзвіниці.",
+    "ru": "С угла снимите разницу высоты ворот и колокольни."
+  },
+  "florivskyi-monastery": {
+    "zh": "从开放区域用圣门作前景，远处保留主教堂穹顶。",
+    "en": "From an open area, frame the Holy Gate in front of the cathedral domes.",
+    "uk": "З відкритої ділянки зніміть Святу браму на тлі соборних бань.",
+    "ru": "С открытого участка снимите Святые ворота на фоне куполов собора."
+  },
+  "zhytnyi-market": {
+    "zh": "从上瓦尔街对面拍折线屋顶，再找金属浮雕细节。",
+    "en": "From across Verkhnii Val, frame the folded roofline and look for details of the metal relief.",
+    "uk": "З протилежного боку Верхнього Валу зніміть ламаний дах і деталі металевого панно.",
+    "ru": "С противоположной стороны Верхнего Вала снимите ломаную крышу и детали панно."
+  },
+  "eternal-glory-park": {
+    "zh": "在高处露台用园路作前景，保留方尖碑和修道院穹顶。",
+    "en": "Use the paths as foreground from the upper terrace, with the obelisk and Lavra domes beyond.",
+    "uk": "З верхньої тераси зніміть доріжки на тлі обеліска й бань лаври.",
+    "ru": "С верхней террасы снимите дорожки на фоне обелиска и куполов лавры."
+  },
+  "askolds-grave": {
+    "zh": "在圆形教堂侧前方拍柱廊与坡地，避开悼念者。",
+    "en": "Frame the rotunda’s columns and slope from the side, keeping mourners out of shot.",
+    "uk": "Зніміть колони й схил збоку, не фотографуючи людей у жалобі.",
+    "ru": "Снимите колонны и склон сбоку, не фотографируя скорбящих."
+  },
+  "mystetskyi-arsenal": {
+    "zh": "从开放前院拍砖拱和院墙交接处。",
+    "en": "From the open forecourt, frame the brick arch where it meets the wall.",
+    "uk": "З відкритого переддвір’я зніміть цегляну арку біля муру.",
+    "ru": "С открытого двора снимите кирпичную арку у стены."
+  },
+  "hryshko-botanical-garden": {
+    "zh": "沿园路找花枝与亭顶相叠的角度，留在步道上。",
+    "en": "From the path, find an angle that frames flowering branches against a pavilion roof.",
+    "uk": "З доріжки знайдіть ракурс на квітучі гілки перед дахом павільйону.",
+    "ru": "С дорожки найдите ракурс на цветущие ветви перед крышей павильона."
+  },
+  "chocolate-house": {
+    "zh": "从开放路段斜拍深棕立面，侧光下观察窗框和浮雕。",
+    "en": "From an open street, frame the brown façade diagonally to pick out relief and windows.",
+    "uk": "З відкритої вулиці зніміть коричневий фасад під кутом, щоб показати рельєф і вікна.",
+    "ru": "С открытой улицы снимите коричневый фасад под углом, чтобы выделить рельеф и окна."
+  },
+  "house-with-chimaeras": {
+    "zh": "如现场允许，从公共路段拉近檐口动物雕塑。",
+    "en": "Where permitted, zoom in on the cornice animals from a public street.",
+    "uk": "Де дозволено, наблизьте тварин на карнизі з громадської вулиці.",
+    "ru": "Где разрешено, приблизьте фигуры животных на карнизе с общественной улицы."
+  },
+  "national-art-museum": {
+    "zh": "从开放的人行道把两座石狮与入口放进同一画面。",
+    "en": "Frame the two stone lions and entrance together from the open pavement.",
+    "uk": "З доступного тротуару зніміть обох кам’яних левів разом із входом.",
+    "ru": "С доступного тротуара снимите обоих каменных львов вместе со входом."
+  },
+  "kyiv-history-museum": {
+    "zh": "从街上拍馆名和门口，馆内拍摄按展厅规定。",
+    "en": "Frame the name and doorway from the street. Follow gallery photography rules inside.",
+    "uk": "З вулиці зніміть назву й двері. У залах дотримуйтеся правил зйомки.",
+    "ru": "С улицы снимите название и дверь. В залах соблюдайте правила съёмки."
+  },
+  "kyiv-passage": {
+    "zh": "从步行廊街内回望拱门，用两侧立面构图。",
+    "en": "Look back at the arch from inside the passage, using both façades in the frame.",
+    "uk": "З пасажу озирніться на арку й візьміть у кадр обидва фасади.",
+    "ru": "Из пассажа оглянитесь на арку и возьмите в кадр оба фасада."
+  },
+  "kyiv-hydropark": {
+    "zh": "从开放滨河步道取景，观察桥孔和水面倒影。",
+    "en": "From an open waterfront path, frame the bridge spans and reflections.",
+    "uk": "З відкритої набережної зніміть прогони мосту й відбиття.",
+    "ru": "С открытой набережной снимите пролёты моста и отражения."
+  },
+  "kyiv-fortress": {
+    "zh": "从开放步道斜拍斜堡与土垒相接处。",
+    "en": "From an open path, frame where the caponier meets the rampart.",
+    "uk": "З відкритої доріжки зніміть місце стику капоніра й валу.",
+    "ru": "С открытой дорожки снимите место стыка капонира и вала."
+  },
+  "holodomor-museum": {
+    "zh": "从开放纪念步道拍记忆烛塔，避开悼念者。",
+    "en": "Frame the Candle of Remembrance from an open path, keeping mourners out of the shot.",
+    "uk": "З відкритої доріжки зніміть Свічу пам’яті, не фотографуючи людей у жалобі.",
+    "ru": "С открытой дорожки снимите Свечу памяти, не фотографируя скорбящих."
+  }
+}
