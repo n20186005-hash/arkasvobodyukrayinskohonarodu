@@ -197,4 +197,43 @@ export const europeanSquareVenues: Place[] = [
       },
     },
   },
+  {
+    slug: 'taras-shevchenko-museum',
+    photo: '/places/taras-shevchenko-museum.jpg',
+    photoSource: 'https://commons.wikimedia.org/wiki/File:Kiev,_Tarasa_Shevchenka_av._12.jpg',
+    photoLicense: 'https://creativecommons.org/licenses/by-sa/4.0/',
+    photographer: 'Xsandriel',
+    source: 'https://guide.kyivcity.gov.ua/en/organization/natsionalnyy-muzey-tarasa-shevchenka',
+    map: 'https://www.google.com/maps/search/?api=1&query=Taras+Shevchenko+National+Museum+12+Taras+Shevchenko+Boulevard+Kyiv',
+    text: {
+      uk: {
+        name: 'Національний музей Тараса Шевченка',
+        description: 'Рукописи, мистецтво та біографія Шевченка в колишньому особняку Терещенка.',
+        history: 'Для музею обрали колишній особняк мецената Миколи Терещенка. Біографічна експозиція та художня галерея розкривають творчість Шевченка як поета й художника.',
+        visit: 'Від Бессарабського ринку йдіть бульваром Тараса Шевченка до будинку № 12. Почніть з біографічних залів, а потім огляньте художню частину.',
+        faq: [['Де шукати вхід?', 'На бульварі Тараса Шевченка, 12.'], ['Що подивитися спочатку?', 'Почніть з біографії, щоб зрозуміти контекст живопису та рукописів.'], ['Де знайти квитки й години?', 'Скористайтеся контактами музею в міському путівнику.'], ['Де сфотографувати будівлю?', 'З тротуару бульвару, щоб у кадр увійшов увесь фасад.'], ['Куди піти далі?', 'Пройдіть бульваром до парку Шевченка й червоного корпусу університету.']],
+      },
+      ru: {
+        name: 'Национальный музей Тараса Шевченко',
+        description: 'Рукописи, искусство и биография Шевченко в бывшем особняке Терещенко.',
+        history: 'Для музея выбрали бывший особняк мецената Николая Терещенко. Биографическая экспозиция и галерея знакомят с творчеством Шевченко как поэта и художника.',
+        visit: 'От Бессарабского рынка идите по бульвару Тараса Шевченко к дому № 12. Начните с биографических залов, затем осмотрите художественную часть.',
+        faq: [['Где вход?', 'На бульваре Тараса Шевченко, 12.'], ['Что смотреть сначала?', 'Начните с биографии, чтобы понять контекст живописи и рукописей.'], ['Где узнать часы и цены?', 'Воспользуйтесь контактами музея в городском путеводителе.'], ['Где сфотографировать здание?', 'С тротуара бульвара, чтобы в кадр вошёл весь фасад.'], ['Куда пойти дальше?', 'Пройдите по бульвару до парка Шевченко и красного корпуса университета.']],
+      },
+      en: {
+        name: 'Taras Shevchenko National Museum',
+        description: 'Shevchenko’s life, art and manuscripts in the former Tereshchenko mansion.',
+        history: 'The museum occupies the former mansion of philanthropist Mykola Tereshchenko. Its biographical displays and art gallery explore Shevchenko’s work as both poet and artist.',
+        visit: 'From Bessarabskyi Market, follow Taras Shevchenko Boulevard to number 12. Start with the biographical rooms, then move on to the art displays.',
+        faq: [['Where is the entrance?', 'At 12 Taras Shevchenko Boulevard.'], ['What should I see first?', 'Start with the biography to put the paintings and manuscripts in context.'], ['Where can I check hours and tickets?', 'Use the museum contact information in Kyiv’s city guide.'], ['Where can I photograph the building?', 'Stand on the boulevard pavement to frame the full façade.'], ['Where can I go next?', 'Continue along the boulevard to Shevchenko Park and the university’s Red Building.']],
+      },
+      zh: {
+        name: '塔拉斯·舍甫琴科国家博物馆',
+        description: '在原捷列先科宅邸读舍甫琴科的生平，也看他的画作与手稿。',
+        history: '馆舍原是慈善家米科拉·捷列先科的宅邸。生平展厅和画廊从文学与绘画两个角度呈现舍甫琴科的创作。',
+        visit: '从比萨拉比亚市场沿塔拉斯·舍甫琴科大道走到 12 号。建议先看生平展厅，再进画廊看艺术作品。',
+        faq: [['入口在哪里？', '塔拉斯·舍甫琴科大道 12 号。'], ['进馆先看什么？', '先了解舍甫琴科的生平，再看画作和手稿，更容易理解它们的创作背景。'], ['哪里查看开放时间和票价？', '可通过基辅市旅游指南上的馆方联系方式查询。'], ['在哪拍建筑全景？', '站在大道的人行道上，把整座立面收入画面。'], ['参观后去哪？', '沿大道走到舍甫琴科公园，再看基辅大学红楼。']],
+      },
+    },
+  },
 ];
