@@ -2,6 +2,68 @@ import type { Place } from './places';
 
 export const podilWalk: Place[] = [
   {
+    slug: 'pyrohoshcha-church',
+    photo: '/places/pyrohoshcha-church.jpg',
+    photoSource: 'https://app.visit.kyiv.ua/en/locations/church-of-the-dormition-of-the-virgin-pyrohoshcha/',
+    photographer: 'Visit Kyiv',
+    source: 'https://app.visit.kyiv.ua/en/locations/church-of-the-dormition-of-the-virgin-pyrohoshcha/',
+    map: 'https://www.google.com/maps/search/?api=1&query=Pyrohoshcha+Church+1+Kontraktova+Square+Kyiv',
+    text: {
+      zh: {
+        name: '皮罗霍夏圣母安息教堂',
+        description: '在契约广场西北侧停一站，看这座以中世纪拜占庭式样重建的砖砌教堂。',
+        history: '教堂的历史可追溯到 12 世纪。旧建筑于 1935 年被拆除，考古发掘随后找到早期地基。今天的教堂于 1997 至 1998 年重建，采用接近中世纪的拜占庭式样。',
+        visit: '从契约广场地铁站步行到广场西北侧。先从广场看穹顶和层叠拱线，再沿人行道走到正面看砖砌细节。礼拜进行时请轻声，入内和拍摄按现场安排。接下来可步行到药房博物馆，或沿安德烈坡道上行。',
+        faq: [
+          ['教堂在哪里？', '在基辅波迪尔区契约广场 1 号，从地铁站步行到广场西北侧。'],
+          ['眼前是中世纪原建筑吗？', '今天看到的教堂于 1997 至 1998 年重建，早期建筑的历史可追溯到 12 世纪。'],
+          ['从哪里拍外观？', '从广场一侧稍退几步，斜拍穹顶和层叠拱线。'],
+          ['遇到礼拜怎么参观？', '保持安静，入内及拍摄按现场安排，也可留在广场看外观。'],
+          ['能和哪一站一起逛？', '可先到附近的药房博物馆，再去一条街博物馆接上安德烈坡道。'],
+        ],
+      },
+      en: {
+        name: 'Pyrohoshcha Church of the Dormition',
+        description: 'Pause on the northwest side of Kontraktova Square for a brick church rebuilt in a medieval Byzantine style.',
+        history: 'The church’s history reaches back to the twelfth century. The old building was demolished in 1935, and later excavations uncovered early foundations. The church you see today was rebuilt in 1997–1998 in a style inspired by its medieval Byzantine form.',
+        visit: 'Walk from Kontraktova Ploshcha metro to the northwest side of the square. Look at the dome and tiers of arches from the square, then use the pavement to get a closer view of the brickwork. Keep voices low during services and follow local directions for entry and photography. Continue to the Pharmacy Museum or walk up Andriivskyi Descent.',
+        faq: [
+          ['Where is the church?', 'At 1 Kontraktova Square in Podil. Walk from the metro to the northwest side of the square.'],
+          ['Is this the original medieval building?', 'Today’s church was rebuilt in 1997–1998. The earlier church dates back to the twelfth century.'],
+          ['Where can I photograph the exterior?', 'Step back on the square and frame the dome and tiers of arches from an angle.'],
+          ['What if a service is in progress?', 'Keep voices low and follow local directions on entry and photography, or view the exterior from the square.'],
+          ['What pairs well with this stop?', 'Visit the nearby Pharmacy Museum, then join Andriivskyi Descent at One Street Museum.'],
+        ],
+      },
+      uk: {
+        name: 'Церква Успіння Богородиці Пирогощої',
+        description: 'Зупиніться на північно-західному боці Контрактової площі біля цегляної церкви, відбудованої у середньовічних візантійських формах.',
+        history: 'Історія церкви сягає XII століття. Стару будівлю знесли в 1935 році, а згодом розкопки відкрили ранні фундаменти. Нинішню церкву відбудували в 1997–1998 роках у формах, натхнених її середньовічним візантійським виглядом.',
+        visit: 'Від метро «Контрактова площа» йдіть до північно-західного боку площі. Спершу роздивіться купол і яруси арок з площі, потім підійдіть тротуаром до фасаду, щоб побачити цегляну кладку. Під час богослужіння говоріть тихо й дотримуйтеся правил входу та зйомки. Далі йдіть до Аптеки-музею або піднімайтеся Андріївським узвозом.',
+        faq: [
+          ['Де розташована церква?', 'На Контрактовій площі, 1, на Подолі. Від метро йдіть до північно-західного боку площі.'],
+          ['Чи це первісна середньовічна будівля?', 'Нинішню церкву відбудували в 1997–1998 роках. Рання церква датується XII століттям.'],
+          ['Звідки сфотографувати фасад?', 'Відійдіть на площі й зніміть під кутом купол та яруси арок.'],
+          ['Що робити під час богослужіння?', 'Говоріть тихо й дотримуйтеся правил входу та зйомки або огляньте фасад із площі.'],
+          ['З чим поєднати цю зупинку?', 'Зайдіть до Аптеки-музею, а далі пройдіть до Музею однієї вулиці на Андріївському узвозі.'],
+        ],
+      },
+      ru: {
+        name: 'Церковь Успения Богородицы Пирогощи',
+        description: 'На северо-западной стороне Контрактовой площади стоит кирпичная церковь, воссозданная в средневековых византийских формах.',
+        history: 'История церкви восходит к XII веку. Старое здание снесли в 1935 году, а позднее раскопки открыли ранние фундаменты. Нынешнюю церковь восстановили в 1997–1998 годах в формах, вдохновлённых её средневековым византийским обликом.',
+        visit: 'От метро «Контрактовая площадь» идите к северо-западной стороне площади. Посмотрите на купол и ярусы арок с площади, затем подойдите по тротуару к фасаду, чтобы рассмотреть кирпичную кладку. Во время службы говорите тихо, соблюдайте правила входа и съёмки. Дальше можно зайти в Аптеку-музей или подняться по Андреевскому спуску.',
+        faq: [
+          ['Где находится церковь?', 'На Контрактовой площади, 1, на Подоле. От метро идите к северо-западной стороне площади.'],
+          ['Это первоначальное средневековое здание?', 'Нынешнюю церковь восстановили в 1997–1998 годах. Ранняя церковь относится к XII веку.'],
+          ['Откуда снять фасад?', 'Отойдите на площадь и снимите купол и ярусы арок под углом.'],
+          ['Что делать во время службы?', 'Говорите тихо и соблюдайте правила входа и съёмки или осмотрите фасад с площади.'],
+          ['С чем совместить эту остановку?', 'Зайдите в Аптеку-музей, а затем пройдите к Музею одной улицы на Андреевском спуске.'],
+        ],
+      },
+    },
+  },
+  {
     slug: 'pharmacy-museum',
     photo: '/places/pharmacy-museum.jpg',
     photoSource: 'https://visitkyiv.com/activities-and-leisure/pharmacy-museum/',
@@ -196,8 +258,9 @@ export const podilWalkLinks: Record<string, string[]> = {
   'national-history-museum': ['landscape-alley', 'andriivskyi-descent'],
   'andriivskyi-descent': ['national-history-museum', 'one-street-museum', 'poshtova-square'],
   'one-street-museum': ['andriivskyi-descent', 'kontraktova-square', 'pharmacy-museum', 'poshtova-square'],
-  'kontraktova-square': ['pharmacy-museum', 'one-street-museum', 'poshtova-square'],
-  'pharmacy-museum': ['kontraktova-square', 'one-street-museum'],
+  'kontraktova-square': ['pyrohoshcha-church', 'pharmacy-museum', 'one-street-museum', 'poshtova-square'],
+  'pharmacy-museum': ['kontraktova-square', 'pyrohoshcha-church', 'one-street-museum'],
+  'pyrohoshcha-church': ['kontraktova-square', 'pharmacy-museum', 'andriivskyi-descent'],
   'kyiv-funicular': ['poshtova-square', 'national-history-museum'],
   'poshtova-square': ['kyiv-funicular', 'kontraktova-square'],
 };

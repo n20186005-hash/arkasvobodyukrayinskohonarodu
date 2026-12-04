@@ -14,6 +14,16 @@ export const visitLabels = {
 } as const;
 
 export const visitDetails: Record<string, VisitDetails | undefined> = {
+  'pyrohoshcha-church': {
+    address: '1 Kontraktova Square, Kyiv',
+    website: 'https://app.visit.kyiv.ua/en/locations/church-of-the-dormition-of-the-virgin-pyrohoshcha/',
+    text: {
+      zh: [null, '从契约广场地铁站走到广场西北侧。', '从广场看外观无需门票。入内按教堂现场安排。'],
+      en: [null, 'Walk from Kontraktova Ploshcha metro to the northwest side of the square.', 'The exterior is free to view from the square. Follow the church’s directions for entry.'],
+      uk: [null, 'Від метро «Контрактова площа» йдіть до північно-західного боку площі.', 'Огляд фасаду з площі вільний. Вхід — за правилами церкви.'],
+      ru: [null, 'От метро «Контрактовая площадь» идите к северо-западной стороне площади.', 'Фасад можно посмотреть с площади бесплатно. Вход — по правилам церкви.'],
+    },
+  },
   'pharmacy-museum': {
     address: '7 Prytysko-Mykilska St., Kyiv',
     website: 'https://apteka-museum.com/contact/',
