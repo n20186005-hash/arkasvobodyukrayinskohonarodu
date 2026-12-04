@@ -1,0 +1,52 @@
+import type { Place, PlaceLocale } from './places';
+import entries from './kyiv-surroundings-data.json';
+
+const questions: Record<PlaceLocale, [string, string, string, string, string]> = {
+  zh: ['导航地址是什么？', '从哪里走过去？', '到场后先看什么？', '开放和门票怎么安排？', '这处景点有什么历史？'],
+  en: ['What address should I use?', 'How do I get there?', 'What should I look for?', 'What about access and tickets?', 'What is the history of this place?'],
+  uk: ['Яку адресу ввести?', 'Як дістатися?', 'На що звернути увагу?', 'Які умови входу й квитків?', 'Яка історія цього місця?'],
+  ru: ['Какой адрес использовать?', 'Как добраться?', 'На что обратить внимание?', 'Каковы условия входа и покупки билетов?', 'Какова история этого места?'],
+};
+
+function localize<T>(build: (locale: PlaceLocale) => T): Record<PlaceLocale, T> {
+  return { zh: build('zh'), en: build('en'), uk: build('uk'), ru: build('ru') };
+}
+
+export const surroundingsPlaces: Place[] = entries.map(place => ({
+  slug: place.slug,
+  photo: `/places/${place.slug}.jpg`,
+  photoSource: place.photoSource,
+  photographer: place.photographer,
+  photoLicense: place.photoLicense,
+  source: place.source,
+  map: `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${place.text.en.name}, ${place.address}`)}`,
+  text: localize<Place['text'][PlaceLocale]>(locale => {
+    const content = place.text[locale];
+    const answers = [place.address, content.arrival, content.focus, content.admission, content.history];
+    return {
+      name: content.name,
+      description: content.history.match(/^.*?[。.!?](?=\s|$)|^.*?。/u)?.[0] ?? content.history,
+      history: content.history,
+      visit: content.focus,
+      faq: questions[locale].map((question, index) => [question, answers[index]]),
+    };
+  }),
+}));
+
+export const surroundingsVisits = Object.fromEntries(entries.map(place => [
+  place.slug,
+  {
+    address: place.address,
+    website: place.website,
+    text: localize<[string | null, string, string]>(locale => {
+      const content = place.text[locale];
+      return [place.operator ? content.name : null, content.arrival, content.admission];
+    }),
+  },
+]));
+
+export const surroundingsLinks: Record<string, string[]> = {};
+for (const { slug, nearby } of entries) {
+  (surroundingsLinks[slug] ??= []).push(nearby);
+  (surroundingsLinks[nearby] ??= []).push(slug);
+}

@@ -1,3 +1,4 @@
+import { surroundingsVisits } from './kyiv-surroundings';
 import type { PlaceLocale } from './places';
 
 type VisitDetails = {
@@ -14,6 +15,7 @@ export const visitLabels = {
 } as const;
 
 export const visitDetails: Record<string, VisitDetails | undefined> = {
+  ...surroundingsVisits,
   'podil-st-elijah-church': {
     address: '2 Pochaynynska St., Kyiv',
     website: 'https://knmc.kyivcity.gov.ua/illinska-tserkva/',

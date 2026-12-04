@@ -1,0 +1,563 @@
+[
+  {
+    "slug": "florivskyi-monastery",
+    "address": "8 Frolivska St., Kyiv",
+    "nearby": "pharmacy-museum",
+    "operator": true,
+    "source": "https://guide.kyivcity.gov.ua/en/places/florivskyy-monastyr",
+    "website": "https://guide.kyivcity.gov.ua/en/places/florivskyy-monastyr",
+    "photoSource": "https://guide.kyivcity.gov.ua/en/places/florivskyy-monastyr",
+    "photographer": "Kyiv City Guide",
+    "text": {
+      "zh": {
+        "name": "弗洛里夫斯基修道院",
+        "history": "十六世纪已有文献记载，院内保留圣升天主教堂、食堂教堂和钟楼。",
+        "arrival": "从契约广场沿普里蒂斯科-米基尔斯卡街走，绕到弗罗利夫斯卡街的入口。",
+        "focus": "先认钟楼下的圣门，再看主教堂的穹顶。",
+        "admission": "院内仍有宗教活动，按入口公告安排参观。"
+      },
+      "en": {
+        "name": "Florivskyi Monastery",
+        "history": "Documented in the sixteenth century, the convent includes the Ascension Cathedral, a refectory church and a bell tower.",
+        "arrival": "From Kontraktova Square take Prytysko-Mykilska Street, then turn toward the entrance on Frolivska Street.",
+        "focus": "Find the Holy Gate below the bell tower before looking for the cathedral domes.",
+        "admission": "The convent is active. Follow the access notices at the entrance."
+      },
+      "uk": {
+        "name": "Флорівський монастир",
+        "history": "Обитель відома з XVI століття. В ансамблі збереглися Вознесенський собор, трапезна церква та дзвіниця.",
+        "arrival": "Від Контрактової площі пройдіть Притисько-Микільською до входу з Фролівської.",
+        "focus": "Знайдіть Святу браму під дзвіницею, потім роздивіться бані собору.",
+        "admission": "Монастир діє. Дотримуйтеся правил відвідування при вході."
+      },
+      "ru": {
+        "name": "Флоровский монастырь",
+        "history": "Обитель упоминается в XVI веке. В ансамбле сохранились Вознесенский собор, трапезная церковь и колокольня.",
+        "arrival": "От Контрактовой площади пройдите по Притисско-Никольской к входу с Фроловской.",
+        "focus": "Найдите Святые ворота под колокольней, затем рассмотрите купола собора.",
+        "admission": "Монастырь действует. Правила посещения смотрите у входа."
+      }
+    }
+  },
+  {
+    "slug": "zhytnyi-market",
+    "address": "16 Verkhnii Val St., Kyiv",
+    "nearby": "pharmacy-museum",
+    "operator": false,
+    "source": "https://visitkyiv.com/activities-and-leisure/zhytnyi-market/",
+    "website": "https://visitkyiv.com/activities-and-leisure/zhytnyi-market/",
+    "photoSource": "https://visitkyiv.com/activities-and-leisure/zhytnyi-market/",
+    "photographer": "Visit Kyiv",
+    "text": {
+      "zh": {
+        "name": "日特尼市场",
+        "history": "如今的市场大厅建于 1980 年，立面结合了现代主义结构与金属浮雕。",
+        "arrival": "从契约广场地铁站沿上瓦尔街步行至 16 号。",
+        "focus": "从对面人行道看折线屋顶，再找描绘古商路的金属浮雕。",
+        "admission": "去购物前先查看当天营业公告，外观可以从街上看。"
+      },
+      "en": {
+        "name": "Zhytnyi Market",
+        "history": "The current market hall dates to 1980 and combines a modernist structure with a metal relief on its frontage.",
+        "arrival": "Walk from Kontraktova Ploshcha metro to 16 Verkhnii Val Street.",
+        "focus": "From the opposite pavement, look at the folded roofline and find the metal panel depicting an old trade route.",
+        "admission": "Check the day’s trading notice before planning to shop. The exterior is visible from the street."
+      },
+      "uk": {
+        "name": "Житній ринок",
+        "history": "Нинішню будівлю ринку звели 1980 року. Її модерністський фасад прикрашає металеве панно.",
+        "arrival": "Від метро «Контрактова площа» пройдіть до Верхнього Валу, 16.",
+        "focus": "З протилежного тротуару роздивіться ламаний силует даху й панно про давній торговий шлях.",
+        "admission": "Перед покупками перевірте оголошення про роботу ринку. Фасад видно з вулиці."
+      },
+      "ru": {
+        "name": "Житний рынок",
+        "history": "Нынешнее здание рынка построили в 1980 году. Модернистский фасад украшен металлическим панно.",
+        "arrival": "От метро «Контрактовая площадь» пройдите к Верхнему Валу, 16.",
+        "focus": "С противоположного тротуара рассмотрите ломаный силуэт крыши и панно о старом торговом пути.",
+        "admission": "Перед покупками проверьте объявления о работе рынка. Фасад виден с улицы."
+      }
+    }
+  },
+  {
+    "slug": "eternal-glory-park",
+    "address": "Lavrska Street, Kyiv",
+    "nearby": "kyiv-pechersk-lavra",
+    "operator": false,
+    "source": "https://visitkyiv.com/activities-and-leisure/eternal-glory-park/",
+    "website": "https://visitkyiv.com/activities-and-leisure/eternal-glory-park/",
+    "photoSource": "https://visitkyiv.com/activities-and-leisure/eternal-glory-park/",
+    "photographer": "Visit Kyiv",
+    "text": {
+      "zh": {
+        "name": "永恒荣光公园",
+        "history": "纪念公园位于第聂伯河高地，园内纪念设施与上层观景露台相连。",
+        "arrival": "从兵工厂站沿伊万·马泽帕街往洞窟修道院方向步行。",
+        "focus": "先从上层露台看河谷，再沿园路看方尖碑与修道院穹顶的相对位置。",
+        "admission": "户外园路可免费步行。参观园内独立博物馆前查其开放安排。"
+      },
+      "en": {
+        "name": "Park of Eternal Glory",
+        "history": "The memorial park occupies high ground above the Dnipro, with memorials linked by paths and an upper viewing terrace.",
+        "arrival": "From Arsenalna metro follow Ivan Mazepa Street toward Kyiv Pechersk Lavra.",
+        "focus": "Start on the upper terrace for the river valley, then see how the obelisk lines up with the Lavra domes.",
+        "admission": "The outdoor paths are free to walk. Check the separate museum’s visitor arrangements before entering."
+      },
+      "uk": {
+        "name": "Парк Вічної Слави",
+        "history": "Меморіальний парк лежить над Дніпром. Доріжки з’єднують пам’ятники з верхнім оглядовим майданчиком.",
+        "arrival": "Від метро «Арсенальна» йдіть вулицею Івана Мазепи в бік Києво-Печерської лаври.",
+        "focus": "Спочатку огляньте долину з верхньої тераси, потім знайдіть ракурс на обеліск і бані лаври.",
+        "admission": "Відкритими доріжками можна гуляти безкоштовно. Умови входу до музею перевірте окремо."
+      },
+      "ru": {
+        "name": "Парк Вечной Славы",
+        "history": "Мемориальный парк расположен над Днепром. Дорожки соединяют памятники с верхней обзорной площадкой.",
+        "arrival": "От метро «Арсенальная» идите по улице Ивана Мазепы в сторону Киево-Печерской лавры.",
+        "focus": "Сначала осмотрите долину с верхней террасы, затем найдите ракурс на обелиск и купола лавры.",
+        "admission": "Прогулка по открытым дорожкам бесплатна. Условия входа в музей проверьте отдельно."
+      }
+    }
+  },
+  {
+    "slug": "askolds-grave",
+    "address": "Parkova Road and Dnipro Descent, Kyiv",
+    "nearby": "eternal-glory-park",
+    "operator": false,
+    "source": "https://guide.kyivcity.gov.ua/en/places/askoldova-mohyla",
+    "website": "https://guide.kyivcity.gov.ua/en/places/askoldova-mohyla",
+    "photoSource": "https://guide.kyivcity.gov.ua/en/places/askoldova-mohyla",
+    "photographer": "Kyiv City Guide",
+    "text": {
+      "zh": {
+        "name": "阿斯科尔德墓公园",
+        "history": "公园以基辅王公阿斯科尔德命名。河坡上的圆形圣尼古拉教堂是识别地标。",
+        "arrival": "从公园路与第聂伯坡道交会处进入河坡园路。",
+        "focus": "沿园路走到圆形教堂，从一侧看柱廊和圆顶，经过纪念墓地时保持安静。",
+        "admission": "园路可步行，教堂内部参观按现场安排。"
+      },
+      "en": {
+        "name": "Askold’s Grave",
+        "history": "The park takes its name from Kyiv prince Askold. The round St Nicholas Church is the landmark to look for on the river slope.",
+        "arrival": "Join the hillside path near Parkova Road and Dnipro Descent.",
+        "focus": "Walk toward the rotunda and view its columns and dome from the side. Keep voices low around the graves.",
+        "admission": "Use the outdoor paths. Follow local directions for access to the church interior."
+      },
+      "uk": {
+        "name": "Аскольдова могила",
+        "history": "Парк названо на честь київського князя Аскольда. Орієнтир на схилі — кругла Микільська церква.",
+        "arrival": "На перетині Паркової дороги й Дніпровського узвозу знайдіть доріжку на схилі.",
+        "focus": "Пройдіть до ротонди й огляньте колони та баню збоку. Біля поховань зберігайте тишу.",
+        "admission": "Доріжками можна гуляти. Вхід до церкви — за правилами на місці."
+      },
+      "ru": {
+        "name": "Аскольдова могила",
+        "history": "Парк назван в честь киевского князя Аскольда. Ориентир на склоне — круглая Николаевская церковь.",
+        "arrival": "У пересечения Парковой дороги и Днепровского спуска найдите дорожку на склоне.",
+        "focus": "Пройдите к ротонде и осмотрите колонны и купол сбоку. У захоронений соблюдайте тишину.",
+        "admission": "По дорожкам можно гулять. Вход в церковь — по правилам на месте."
+      }
+    }
+  },
+  {
+    "slug": "mystetskyi-arsenal",
+    "address": "28–30 Ivan Mazepa St., Kyiv",
+    "nearby": "kyiv-pechersk-lavra",
+    "operator": true,
+    "source": "https://visitkyiv.com/activities-and-leisure/mystetskyi-arsenal/",
+    "website": "https://artarsenal.in.ua/en/visit/",
+    "photoSource": "https://visitkyiv.com/activities-and-leisure/mystetskyi-arsenal/",
+    "photographer": "Visit Kyiv",
+    "text": {
+      "zh": {
+        "name": "艺术兵工厂",
+        "history": "旧兵工厂改作文化场馆，举办当代艺术展和书籍艺术活动。",
+        "arrival": "从兵工厂站沿伊万·马泽帕街走到 28–30 号。",
+        "focus": "先看砖砌拱门与长立面，再按当期展览选择展厅。",
+        "admission": "按场馆当期展讯查看开放时间与门票。"
+      },
+      "en": {
+        "name": "Mystetskyi Arsenal",
+        "history": "A former military arsenal now hosts contemporary art exhibitions and book events.",
+        "arrival": "From Arsenalna metro follow Ivan Mazepa Street to No. 28–30.",
+        "focus": "Look at the brick arches and long frontage, then choose a gallery from the current programme.",
+        "admission": "Use the venue’s current exhibition listing for opening hours and tickets."
+      },
+      "uk": {
+        "name": "Мистецький арсенал",
+        "history": "У колишньому військовому арсеналі нині проводять виставки сучасного мистецтва та книжкові події.",
+        "arrival": "Від метро «Арсенальна» йдіть вулицею Івана Мазепи до 28–30.",
+        "focus": "Огляньте цегляні арки й довгий фасад, потім оберіть зал за поточною програмою.",
+        "admission": "Години й квитки дивіться в афіші обраної виставки."
+      },
+      "ru": {
+        "name": "Мистецький Арсенал",
+        "history": "В бывшем военном арсенале проходят выставки современного искусства и книжные события.",
+        "arrival": "От метро «Арсенальная» идите по улице Ивана Мазепы к дому 28–30.",
+        "focus": "Осмотрите кирпичные арки и длинный фасад, затем выберите зал по текущей программе.",
+        "admission": "Время работы и билеты смотрите в афише выбранной выставки."
+      }
+    }
+  },
+  {
+    "slug": "hryshko-botanical-garden",
+    "address": "1 Sadovo-Botanichna St., Kyiv",
+    "nearby": "motherland-monument",
+    "operator": true,
+    "source": "https://guide.kyivcity.gov.ua/places/natsionalnyy-botanichnyy-sad-im-m-hryshka-nan-ukrayiny",
+    "website": "https://nbg.kyiv.ua/ua/grafik-roboti.html",
+    "photoSource": "https://guide.kyivcity.gov.ua/places/natsionalnyy-botanichnyy-sad-im-m-hryshka-nan-ukrayiny",
+    "photographer": "Kyiv City Guide",
+    "text": {
+      "zh": {
+        "name": "赫里什科国家植物园",
+        "history": "这座国家科学院植物园在第聂伯河上方的坡地保存活体植物，并设有温室。",
+        "arrival": "从佩切尔斯卡站乘公交 62 路或无轨电车 14 路，到植物园终点站。",
+        "focus": "入园先选露天园路；若要参观温室，再单独安排时间，坡道多，预留返程体力。",
+        "admission": "花园每日开放，闭园随季节调整。温室有单独时段及票务，见园方公告。"
+      },
+      "en": {
+        "name": "Hryshko National Botanical Garden",
+        "history": "This academy of sciences garden conserves living plant collections on slopes above the Dnipro and in greenhouses.",
+        "arrival": "From Pecherska metro take bus 62 or trolleybus 14 to the Botanical Garden terminus.",
+        "focus": "Choose an outdoor route first and give the greenhouses their own stop. Allow for hills on the way back.",
+        "admission": "The garden opens daily with seasonal closing times. Greenhouse hours and tickets are listed separately by the garden."
+      },
+      "uk": {
+        "name": "Національний ботанічний сад імені Гришка",
+        "history": "Сад Національної академії наук зберігає живі колекції рослин на схилах над Дніпром і в оранжереях.",
+        "arrival": "Від метро «Печерська» їдьте автобусом 62 або тролейбусом 14 до кінцевої «Ботанічний сад».",
+        "focus": "Спочатку оберіть відкритий маршрут, а оранжереї заплануйте окремо. Врахуйте підйоми на зворотному шляху.",
+        "admission": "Сад відкритий щодня, час закриття сезонний. Для оранжерей діють окремі години й квитки."
+      },
+      "ru": {
+        "name": "Национальный ботанический сад имени Гришко",
+        "history": "Сад Национальной академии наук сохраняет живые коллекции растений на склонах над Днепром и в оранжереях.",
+        "arrival": "От метро «Печерская» поезжайте автобусом 62 или троллейбусом 14 до конечной «Ботанический сад».",
+        "focus": "Сначала выберите открытый маршрут, а для оранжерей выделите отдельное время. Учтите подъёмы на обратном пути.",
+        "admission": "Сад открыт ежедневно, время закрытия зависит от сезона. Для оранжерей действуют отдельные часы и билеты."
+      }
+    }
+  },
+  {
+    "slug": "chocolate-house",
+    "address": "17/2 Shovkovychna St., Kyiv",
+    "nearby": "mariinskyi-park",
+    "operator": false,
+    "source": "https://visitkyiv.com/sights-and-landmarks/chocolate-house/",
+    "website": "https://visitkyiv.com/sights-and-landmarks/chocolate-house/",
+    "photoSource": "https://visitkyiv.com/sights-and-landmarks/chocolate-house/",
+    "photographer": "Visit Kyiv",
+    "text": {
+      "zh": {
+        "name": "巧克力屋",
+        "history": "深棕外墙给这座新文艺复兴式宅邸带来昵称，建筑后来成为基辅画廊的一部分。",
+        "arrival": "把地图设到绍夫科维奇纳街 17/2 号，按街区当日通行安排选择步行路线。",
+        "focus": "从可通行的人行道斜看棕色墙面，留意浅浮雕与窗框的层次。",
+        "admission": "政府区有通行限制，室内参观等画廊公布安排。"
+      },
+      "en": {
+        "name": "Chocolate House",
+        "history": "The deep-brown frontage gave this Neo-Renaissance mansion its name. The building later became part of the Kyiv Picture Gallery.",
+        "arrival": "Set your map to 17/2 Shovkovychna Street and use the walking route permitted on the day.",
+        "focus": "From an open pavement, view the brown walls at an angle and look for the reliefs and framed windows.",
+        "admission": "Government-quarter access is restricted. Follow the gallery’s announcements for interior visits."
+      },
+      "uk": {
+        "name": "Шоколадний будинок",
+        "history": "Темно-коричневий фасад дав назву неоренесансному особняку. Згодом будівля увійшла до складу Київської картинної галереї.",
+        "arrival": "Шукайте Шовковичну, 17/2, і користуйтеся дозволеним на день прогулянки маршрутом.",
+        "focus": "З відкритого тротуару подивіться на коричневі стіни під кутом і роздивіться рельєфи та віконні обрамлення.",
+        "admission": "В урядовому кварталі діють обмеження. Відвідування інтер’єрів — за оголошеннями галереї."
+      },
+      "ru": {
+        "name": "Шоколадный домик",
+        "history": "Тёмно-коричневый фасад дал название особняку в стиле неоренессанса. Позднее он вошёл в состав Киевской картинной галереи.",
+        "arrival": "Ищите Шелковичную, 17/2, и идите по маршруту, открытому в день прогулки.",
+        "focus": "С открытого тротуара посмотрите на коричневые стены под углом, рассмотрите рельефы и обрамления окон.",
+        "admission": "В правительственном квартале действуют ограничения. Посещение интерьеров — по объявлениям галереи."
+      }
+    }
+  },
+  {
+    "slug": "house-with-chimaeras",
+    "address": "10 Bankova St., Kyiv",
+    "nearby": "chocolate-house",
+    "operator": false,
+    "source": "https://guide.kyivcity.gov.ua/en/places/budynok-z-khymeramy",
+    "website": "https://guide.kyivcity.gov.ua/en/places/budynok-z-khymeramy",
+    "photoSource": "https://guide.kyivcity.gov.ua/en/places/budynok-z-khymeramy",
+    "photographer": "Kyiv City Guide",
+    "text": {
+      "zh": {
+        "name": "怪兽屋",
+        "history": "霍罗德茨基在二十世纪初沿坡地设计这座新艺术风格住宅，雕塑家萨利亚创作了动物与奇兽装饰。",
+        "arrival": "地图定位班科瓦街 10 号，先确认政府区步行通行安排。",
+        "focus": "从获准通行的公共位置辨认屋顶的动物雕塑，并留意坡地两侧楼层高度的变化。",
+        "admission": "只从开放路段看外观，遵从现场通行和拍摄指引。"
+      },
+      "en": {
+        "name": "House with Chimaeras",
+        "history": "Horodecki designed this early-twentieth-century Art Nouveau house on a slope. Sculptor Elio Salya created its animals and fantastic creatures.",
+        "arrival": "Pin 10 Bankova Street and check pedestrian access to the government quarter before walking over.",
+        "focus": "From a permitted public position, pick out the rooftop animals and compare the height of the house on either side of the slope.",
+        "admission": "View the exterior from open streets and follow local access and photography directions."
+      },
+      "uk": {
+        "name": "Будинок з химерами",
+        "history": "На початку XX століття Городецький спроєктував цей будинок у стилі модерн на схилі. Скульптор Еліо Саля створив тварин і фантастичних істот.",
+        "arrival": "Шукайте Банкову, 10, і перед прогулянкою перевірте доступ до урядового кварталу.",
+        "focus": "З дозволеного громадського місця роздивіться тварин на даху й порівняйте висоту будинку з різних боків схилу.",
+        "admission": "Оглядайте фасад із відкритих вулиць і дотримуйтеся місцевих правил проходу та зйомки."
+      },
+      "ru": {
+        "name": "Дом с химерами",
+        "history": "В начале XX века Городецкий спроектировал дом в стиле модерн на склоне. Скульптор Элио Саля создал фигурки животных и фантастических существ.",
+        "arrival": "Ищите Банковую, 10, и перед прогулкой уточните доступ в правительственный квартал.",
+        "focus": "С разрешённого общественного места рассмотрите зверей на крыше и сравните высоту дома по разные стороны склона.",
+        "admission": "Осматривайте фасад с открытых улиц и соблюдайте местные правила прохода и съёмки."
+      }
+    }
+  },
+  {
+    "slug": "national-art-museum",
+    "address": "6 Mykhaila Hrushevskoho St., Kyiv",
+    "nearby": "european-square",
+    "operator": true,
+    "source": "https://visitkyiv.com/activities-and-leisure/national-art-museum-of-ukraine/",
+    "website": "https://namu.ua/",
+    "photoSource": "https://visitkyiv.com/activities-and-leisure/national-art-museum-of-ukraine/",
+    "photographer": "Visit Kyiv",
+    "text": {
+      "zh": {
+        "name": "乌克兰国家美术馆",
+        "history": "博物馆于 1904 年开放，收藏横跨古代圣像、绘画、雕塑与当代艺术。",
+        "arrival": "从欧洲广场沿赫鲁舍夫斯基街走到 6 号，进馆前查馆方公布的入口。",
+        "focus": "先在街边辨认入口的两座石狮，再按当天展览选择参观重点。",
+        "admission": "馆方按展览发布开放、入口和票务安排，出发前查当期公告。"
+      },
+      "en": {
+        "name": "National Art Museum of Ukraine",
+        "history": "Opened in 1904, the museum collects works ranging from early icons to painting, sculpture and contemporary art.",
+        "arrival": "Walk from European Square along Hrushevskoho Street to No. 6 and check which museum door is in use.",
+        "focus": "Find the pair of stone lions from the street, then choose what to see from the exhibition programme.",
+        "admission": "The museum publishes access, opening hours and admission by exhibition. Check the current notice before leaving."
+      },
+      "uk": {
+        "name": "Національний художній музей України",
+        "history": "Музей відкрили 1904 року. Колекція охоплює ікони, живопис, скульптуру й сучасне мистецтво.",
+        "arrival": "Від Європейської площі пройдіть вулицею Грушевського до 6 і перевірте, через які двері пускають відвідувачів.",
+        "focus": "З вулиці знайдіть двох кам’яних левів, потім оберіть виставку за програмою.",
+        "admission": "Музей публікує години, вхід і квитки для кожної виставки. Перегляньте поточне оголошення."
+      },
+      "ru": {
+        "name": "Национальный художественный музей Украины",
+        "history": "Музей открыли в 1904 году. В собрании представлены иконы, живопись, скульптура и современное искусство.",
+        "arrival": "От Европейской площади пройдите по улице Грушевского к дому 6 и проверьте, какой вход работает.",
+        "focus": "С улицы найдите двух каменных львов, затем выберите выставку по программе.",
+        "admission": "Музей публикует часы работы, вход и билеты по выставкам. Посмотрите актуальное объявление."
+      }
+    }
+  },
+  {
+    "slug": "kyiv-history-museum",
+    "address": "7 Bohdana Khmelnytskoho St., Kyiv",
+    "nearby": "kyiv-passage",
+    "operator": true,
+    "source": "https://guide.kyivcity.gov.ua/en/organization/muzeyno-vystavkovyy-tsentr-muzeyu-istoriyi-mista-kyyeva",
+    "website": "https://kyivhistorymuseum.org.ua/uk/",
+    "photoSource": "https://guide.kyivcity.gov.ua/en/organization/muzeyno-vystavkovyy-tsentr-muzeyu-istoriyi-mista-kyyeva",
+    "photographer": "Kyiv City Guide",
+    "text": {
+      "zh": {
+        "name": "基辅城市历史博物馆",
+        "history": "博物馆于 1979 年开放，2012 年在剧院站附近恢复展览，现址用于城市历史与艺术项目。",
+        "arrival": "从剧院地铁站步行至博赫丹·赫梅利尼茨基街 7 号。",
+        "focus": "到馆先读当期展讯，从城市生活专题或临时艺术展选一项深入看。",
+        "admission": "开放时间与门票按馆方当期活动公布。"
+      },
+      "en": {
+        "name": "Museum of Kyiv History",
+        "history": "The museum opened in 1979 and resumed exhibitions near Teatralna in 2012. This site presents city history and art projects.",
+        "arrival": "Walk from Teatralna metro to 7 Bohdana Khmelnytskoho Street.",
+        "focus": "Check the display programme and pick a city-life theme or a temporary art exhibition to explore in depth.",
+        "admission": "Opening hours and tickets follow the museum’s current programme."
+      },
+      "uk": {
+        "name": "Музей історії Києва",
+        "history": "Музей відкрили 1979 року, а 2012 року він відновив виставки біля «Театральної». Тут проходять історичні та мистецькі проєкти.",
+        "arrival": "Від метро «Театральна» пройдіть до вул. Богдана Хмельницького, 7.",
+        "focus": "Перегляньте афішу й оберіть тему міського життя або тимчасову мистецьку виставку.",
+        "admission": "Години роботи й квитки уточнюйте в поточній програмі музею."
+      },
+      "ru": {
+        "name": "Музей истории Киева",
+        "history": "Музей открыли в 1979 году, а в 2012 году он возобновил выставки у «Театральной». Здесь проходят исторические и художественные проекты.",
+        "arrival": "От метро «Театральная» пройдите к улице Богдана Хмельницкого, 7.",
+        "focus": "Посмотрите афишу и выберите тему городской жизни или временную художественную выставку.",
+        "admission": "Часы работы и билеты смотрите в текущей программе музея."
+      }
+    }
+  },
+  {
+    "slug": "kyiv-passage",
+    "address": "15 Khreshchatyk St., Kyiv",
+    "nearby": "khreshchatyk-street",
+    "operator": false,
+    "source": "https://guide.kyivcity.gov.ua/en/places/kyyivskyy-pasazh",
+    "website": "https://guide.kyivcity.gov.ua/en/places/kyyivskyy-pasazh",
+    "photoSource": "https://guide.kyivcity.gov.ua/en/places/kyyivskyy-pasazh",
+    "photographer": "Kyiv City Guide",
+    "text": {
+      "zh": {
+        "name": "基辅帕萨日步行廊街",
+        "history": "这条建筑夹出的商业步行街始建于 1912 年，沿街布局结合了底层商铺与楼上住宅。",
+        "arrival": "从赫雷夏蒂克大街走到 15 号，从街面入口走进廊街。",
+        "focus": "到拱门附近回望立面，再找霍罗德茨基坐在咖啡桌旁的雕像。",
+        "admission": "步行廊街可免费通过，沿街商铺各自营业。"
+      },
+      "en": {
+        "name": "Kyiv Passage",
+        "history": "The building-lined shopping passage began in 1912, with businesses at street level and homes above.",
+        "arrival": "Walk to 15 Khreshchatyk Street and enter the passage from the main street.",
+        "focus": "Look back toward the arch, then find the sculpture of Horodecki seated at a café table.",
+        "admission": "Walking through is free. Businesses keep their own hours."
+      },
+      "uk": {
+        "name": "Київський пасаж",
+        "history": "Пасаж почали будувати 1912 року. На першому поверсі розмістили крамниці, а вище — житло.",
+        "arrival": "Пройдіть Хрещатиком до будинку 15 і зайдіть у пасаж із головної вулиці.",
+        "focus": "Озирніться до арки, потім знайдіть скульптуру Городецького за столиком кав’ярні.",
+        "admission": "Прохід безкоштовний. Заклади працюють за власним графіком."
+      },
+      "ru": {
+        "name": "Киевский пассаж",
+        "history": "Пассаж начали строить в 1912 году. На первом этаже разместили магазины, выше — жильё.",
+        "arrival": "Пройдите по Крещатику к дому 15 и зайдите в пассаж с главной улицы.",
+        "focus": "Оглянитесь на арку, затем найдите скульптуру Городецкого за столиком кафе.",
+        "admission": "Проход бесплатный. У заведений собственные часы работы."
+      }
+    }
+  },
+  {
+    "slug": "kyiv-hydropark",
+    "address": "Peredmistova Slobidka Island, Kyiv",
+    "nearby": "trukhaniv-island",
+    "operator": false,
+    "source": "https://guide.kyivcity.gov.ua/en/places/hidropark",
+    "website": "https://guide.kyivcity.gov.ua/en/places/hidropark",
+    "photoSource": "https://guide.kyivcity.gov.ua/en/places/hidropark",
+    "photographer": "Kyiv City Guide",
+    "text": {
+      "zh": {
+        "name": "基辅水上公园",
+        "history": "这片第聂伯河岛屿休闲区在二十世纪六十年代开放，连接岸边步道、沙滩与运动空间。",
+        "arrival": "坐地铁到 Hydropark 站，从车站出口走向岛上的步道。",
+        "focus": "先沿岸看河面与桥梁，再往岛内走。岸边活动按当日开放区和现场指示安排。",
+        "admission": "公共步道可免费步行。场馆、租赁和季节活动各有安排。"
+      },
+      "en": {
+        "name": "Kyiv Hydropark",
+        "history": "Developed in the 1960s, this Dnipro island recreation area links waterfront paths, beaches and sports spaces.",
+        "arrival": "Take the metro to Hydropark and walk from the exit toward the island paths.",
+        "focus": "Look along the river toward the bridges before turning inland. For waterfront activities, follow the day’s posted access rules.",
+        "admission": "Public paths are free to walk. Venues, rentals and seasonal activities have separate arrangements."
+      },
+      "uk": {
+        "name": "Київський гідропарк",
+        "history": "Зона відпочинку на островах Дніпра відкрилася у 1960-х роках. Вона поєднує прогулянкові доріжки, пляжі й спортивні майданчики.",
+        "arrival": "Їдьте до метро «Гідропарк» і від виходу пройдіть до острівних доріжок.",
+        "focus": "Спочатку подивіться з берега на річку й мости, потім ідіть углиб острова. Біля води зважайте на оголошення на місці.",
+        "admission": "Громадські доріжки безкоштовні. Заклади, прокат і сезонні розваги мають окремий графік."
+      },
+      "ru": {
+        "name": "Киевский гидропарк",
+        "history": "Зона отдыха на островах Днепра открылась в 1960-х годах. Здесь есть прогулочные дорожки, пляжи и спортивные площадки.",
+        "arrival": "Доедьте до метро «Гидропарк» и от выхода пройдите к дорожкам острова.",
+        "focus": "Сначала посмотрите с берега на реку и мосты, затем идите вглубь острова. У воды следуйте объявлениям на месте.",
+        "admission": "Общественные дорожки бесплатны. У заведений, проката и сезонных развлечений отдельные условия."
+      }
+    }
+  },
+  {
+    "slug": "kyiv-fortress",
+    "address": "24A Hospitalna St., Kyiv",
+    "nearby": "mystetskyi-arsenal",
+    "operator": true,
+    "source": "https://guide.kyivcity.gov.ua/places/kyyivska-fortetsya",
+    "website": "https://kyivcity.gov.ua/kultura_sport__dozvillia/muzei/muzei_kyivska_fortetsia/",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Oblique_caponier_Fortress_(2).jpg",
+    "photographer": "Xsandriel / Wikimedia Commons",
+    "photoLicense": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "text": {
+      "zh": {
+        "name": "基辅要塞博物馆",
+        "history": "博物馆设在旧防御工事内，斜堡与土垒让人看到防御线如何利用地形。",
+        "arrival": "地图定位霍斯皮塔尔纳街 24A 号的博物馆入口。",
+        "focus": "从馆方开放的步道看斜堡与土垒的相对位置，再按当天安排参观展厅。",
+        "admission": "展厅和导览按博物馆公布的时间及票务安排。"
+      },
+      "en": {
+        "name": "Kyiv Fortress Museum",
+        "history": "The museum occupies old defences. The Oblique Caponier and earthworks show how the fort used the terrain.",
+        "arrival": "Use the museum entrance at 24A Hospitalna Street in Maps.",
+        "focus": "From an open museum path, look at how the caponier sits against the earthworks before choosing an indoor exhibit.",
+        "admission": "Check the museum’s schedule and ticket arrangements for exhibits and tours."
+      },
+      "uk": {
+        "name": "Музей «Київська фортеця»",
+        "history": "Музей працює в колишніх укріпленнях. Косий капонір і земляні вали показують, як оборона використовувала рельєф.",
+        "arrival": "Позначте на карті музейний вхід на Госпітальній, 24А.",
+        "focus": "З відкритої доріжки подивіться, як капонір прилягає до валів, а потім оберіть експозицію.",
+        "admission": "Години й квитки на виставки та екскурсії дивіться в оголошеннях музею."
+      },
+      "ru": {
+        "name": "Музей «Киевская крепость»",
+        "history": "Музей занимает старые укрепления. Косой капонир и земляные валы показывают, как оборона использовала рельеф.",
+        "arrival": "Отметьте на карте вход в музей на Госпитальной, 24А.",
+        "focus": "С открытой дорожки посмотрите, как капонир примыкает к валам, затем выберите экспозицию.",
+        "admission": "Время работы и билеты на выставки и экскурсии смотрите в объявлениях музея."
+      }
+    }
+  },
+  {
+    "slug": "holodomor-museum",
+    "address": "15A Ivana Mazepy St., Kyiv",
+    "nearby": "eternal-glory-park",
+    "operator": true,
+    "source": "https://visitkyiv.com/activities-and-leisure/national-museum-of-the-holodomor-genocide/",
+    "website": "https://holodomormuseum.org.ua/en/visit-the-museum-2/",
+    "photoSource": "https://visitkyiv.com/activities-and-leisure/national-museum-of-the-holodomor-genocide/",
+    "photographer": "Visit Kyiv",
+    "text": {
+      "zh": {
+        "name": "乌克兰大饥荒纪念博物馆",
+        "history": "博物馆纪念 1932 至 1933 年大饥荒的受害者，以档案、证言和纪念设施保存这段历史。",
+        "arrival": "从兵工厂站往永恒荣光公园方向走，经过公园后找入口的两座天使像。",
+        "focus": "从室外纪念区走向记忆烛塔，再按现场指引进入纪念厅。参观时保持安静。",
+        "admission": "馆内开放、票务及无障碍安排见馆方参观页。"
+      },
+      "en": {
+        "name": "National Museum of the Holodomor-Genocide",
+        "history": "The museum commemorates victims of the 1932–1933 Holodomor through records, testimony and memorial works.",
+        "arrival": "Walk from Arsenalna toward the Park of Eternal Glory, then look for the two angels at the museum entrance.",
+        "focus": "Start in the outdoor memorial area, then follow signs toward the Candle and Hall of Remembrance. Keep voices low.",
+        "admission": "Use the museum’s visit page for gallery hours, admission and accessibility arrangements."
+      },
+      "uk": {
+        "name": "Національний музей Голодомору-геноциду",
+        "history": "Музей вшановує жертв Голодомору 1932–1933 років через документи, свідчення та меморіальні об’єкти.",
+        "arrival": "Від «Арсенальної» ідіть до парку Вічної Слави, за ним знайдіть двох ангелів біля входу до музею.",
+        "focus": "Почніть із відкритої меморіальної зони, далі йдіть до Свічі пам’яті та Зали пам’яті за вказівниками. Зберігайте тишу.",
+        "admission": "Години експозиції, квитки й умови доступності дивіться на сторінці відвідування музею."
+      },
+      "ru": {
+        "name": "Национальный музей Голодомора-геноцида",
+        "history": "Музей чтит память жертв Голодомора 1932–1933 годов с помощью документов, свидетельств и мемориальных объектов.",
+        "arrival": "От «Арсенальной» идите к парку Вечной Славы, за ним найдите двух ангелов у входа в музей.",
+        "focus": "Начните с открытой мемориальной зоны, затем следуйте к Свече памяти и Залу памяти. Соблюдайте тишину.",
+        "admission": "Часы экспозиции, билеты и условия доступности смотрите на странице посещения музея."
+      }
+    }
+  }
+]

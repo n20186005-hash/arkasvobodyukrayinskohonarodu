@@ -1,3 +1,4 @@
+import { surroundingsLinks } from './kyiv-surroundings';
 import type { Place } from './places';
 
 export const podilWalk: Place[] = [
@@ -898,3 +899,7 @@ export const podilWalkLinks: Record<string, string[]> = {
   'poshtova-square': ['podil-st-elijah-church', 'st-nicholas-on-water', 'kyiv-funicular', 'kontraktova-square'],
   'st-nicholas-on-water': ['podil-st-elijah-church', 'poshtova-square', 'kontraktova-square'],
 };
+
+for (const [slug, links] of Object.entries(surroundingsLinks)) {
+  podilWalkLinks[slug] = [...new Set([...(podilWalkLinks[slug] ?? []), ...links])];
+}
