@@ -3,6 +3,11 @@ import { setRequestLocale } from 'next-intl/server';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import { getPlace, places, type PlaceLocale } from '@/lib/places';
+import { aboutTitle, nearbyAbout } from '@/lib/nearby-about';
+import { itineraryLabels, nearbyItineraries } from '@/lib/nearby-itineraries';
+import { guideLabels, nearbyGuides, venueReviews } from '@/lib/nearby-guide-details';
+import { nearbyAccess } from '@/lib/nearby-access';
+import { visitDetails, visitLabels } from '@/lib/place-visit';
 import { pageMetadata, ui } from '@/lib/place-ui';
 
 export function generateStaticParams() { return places.map(p=>({slug:p.slug})); }
@@ -14,7 +19,106 @@ export async function generateMetadata({params}:{params:Params}) {
 export default async function PlacePage({params}:{params:Params}) {
  const {locale,slug}=await params; const p=getPlace(slug); if(!p) notFound(); setRequestLocale(locale);
  const t=p.text[locale], labels=ui[locale];
- const faq={'@context':'https://schema.org','@type':'FAQPage',mainEntity:t.faq.map(([q,a])=>({'@type':'Question',name:q,acceptedAnswer:{'@type':'Answer',text:a}}))};
- return <><Header/><main><div className="relative min-h-[420px] flex items-end px-6 pb-14 pt-28 text-white" style={{background:'#24313e'}}><img src={p.photo} alt={t.name} className="absolute inset-0 w-full h-full object-cover opacity-50" style={{objectFit:['kyiv-founders-monument','berestove-church','shevchenko-park','national-opera'].includes(p.slug) ? 'contain' : 'cover',objectPosition:p.slug === 'volodymyrska-hill' ? 'center 40%' : p.slug === 'kyiv-funicular' ? 'center 53%' : ['sophia-square','trinity-gate-church'].includes(p.slug) ? 'center 30%' : p.slug === 'trukhaniv-island' ? 'center 40%' : ['motherland-monument','sophia-bell-tower'].includes(p.slug) ? 'center 25%' : ['golden-gate','volodymyr-monument'].includes(p.slug) ? 'center 0%' : 'center 72%'}}/><div className="relative max-w-5xl w-full mx-auto"><p className="mb-3"><a href={`/${locale}`}>{labels.home}</a> › <a href={`/${locale}/places`}>{labels.index}</a></p><h1 className="font-display text-4xl sm:text-5xl font-semibold [overflow-wrap:anywhere]">{t.name}</h1><p className="mt-4 max-w-2xl">{t.description}</p></div></div>
- <article className="section-padding"><div className="max-w-4xl mx-auto space-y-10"><section><h2 className="font-display text-2xl font-semibold mb-4">{labels.history}</h2><p className="leading-relaxed">{t.history}</p></section><section><h2 className="font-display text-2xl font-semibold mb-4">{labels.visit}</h2><p className="leading-relaxed">{t.visit}</p><a className="inline-block mt-4 underline" href={p.map} target="_blank" rel="noopener noreferrer">{labels.map}</a></section><section><h2 className="font-display text-2xl font-semibold mb-4">{labels.faq}</h2><div className="space-y-4">{t.faq.map(([q,a])=><div key={q}><h3 className="font-semibold">{q}</h3><p>{a}</p></div>)}</div></section><section className="text-sm"><p><a className="underline" href={p.source} target="_blank" rel="noopener noreferrer">{labels.sources}: {p.source.includes('visitkyiv.com') ? 'Visit Kyiv' : p.source.includes('unesco.org') ? 'UNESCO' : p.source.includes('kplavra.kyiv.ua') ? 'Kyiv-Pechersk Lavra National Preserve' : p.source.includes('knuba.edu.ua') ? 'Kyiv National University of Construction and Architecture' : 'Kyiv city guide'}</a>{p.extraSource && <> · <a className="underline" href={p.extraSource} target="_blank" rel="noopener noreferrer">{p.extraSource.includes('khanenko.museum') ? 'Khanenko Museum' : p.extraSource.includes('opera.com.ua') ? 'National Opera of Ukraine' : p.extraSource.includes('warmuseum.kyiv.ua') ? 'National Museum of the History of Ukraine in the Second World War' : p.extraSource.includes('/trips/') ? 'Kyiv city route' : 'Kyiv city guide'}</a></>} · {labels.checked}: 2026-11-27</p><p className="mt-2">{labels.photo}: <a className="underline" href={p.photoSource} target="_blank" rel="noopener noreferrer">{p.photographer}</a> · {labels.edited} · <a className="underline" href={p.photoSource.includes("unsplash.com") ? "https://unsplash.com/license" : "https://www.pexels.com/license/"}>{p.photoSource.includes("unsplash.com") ? "Unsplash License" : "Pexels License"}</a></p></section></div></article></main><Footer/><script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(faq).replace(/</g,'\\u003c')}}/></>;
+ const about = nearbyAbout[slug]?.[locale];
+ const itinerary = nearbyItineraries[slug]?.[locale];
+ const [hoursLabel, priceLabel, highlightsLabel, routeLabel, tipsLabel, photoLabel] = itineraryLabels[locale];
+ const [lookLabel, walkLabel, cameraLabel, lodgingLabel, reviewsLabel] = guideLabels[locale];
+ const guide = nearbyGuides[slug]?.[locale];
+ const review = venueReviews[slug];
+ const extras = review?.text[locale];
+ const questions = [...t.faq, ...(extras?.[2] ?? [])];
+ const access = nearbyAccess[slug];
+ const accessText = access?.text[locale];
+ const details = visitDetails[slug];
+ const [information, address, operator, arrival, tickets, website] = visitLabels[locale];
+ const faq={'@context':'https://schema.org','@type':'FAQPage',mainEntity:questions.map(([q,a])=>({'@type':'Question',name:q,acceptedAnswer:{'@type':'Answer',text:a}}))};
+ return <><Header/><main><div className="relative min-h-[420px] flex items-end px-6 pb-14 pt-28 text-white" style={{background:'#24313e'}}><img src={p.photo} alt={t.name} className="absolute inset-0 w-full h-full object-cover opacity-50" style={{objectFit:['kyiv-founders-monument','berestove-church','shevchenko-park','national-opera'].includes(p.slug) ? 'contain' : 'cover',objectPosition:p.slug === 'volodymyrska-hill' ? 'center 40%' : p.slug === 'kyiv-funicular' ? 'center 53%' : ['sophia-square','trinity-gate-church'].includes(p.slug) ? 'center 30%' : p.slug === 'trukhaniv-island' ? 'center 40%' : ['motherland-monument','sophia-bell-tower'].includes(p.slug) ? 'center 25%' : ['golden-gate','volodymyr-monument'].includes(p.slug) ? 'center 0%' : 'center 72%'}}/><div className="relative max-w-5xl w-full mx-auto"><p className="mb-3"><a href={`/${locale}`}>{labels.home}</a> › <a href={`/${locale}/places`}>{labels.index}</a></p><h1 className="font-display text-4xl sm:text-5xl font-semibold [overflow-wrap:anywhere]">{t.name}</h1><p className="mt-4 max-w-2xl">{t.description}</p>{review && <a className="inline-block mt-2 underline" href="#visitor-reviews">Tripadvisor {review.score}/5 ({review.count})</a>}{itinerary && <p className="mt-2">{itinerary.hours}</p>}<a href={p.map} className="inline-block mt-4 underline" target="_blank" rel="noopener noreferrer">{labels.map}</a></div></div>
+ <article className="section-padding"><div className="max-w-4xl mx-auto space-y-10">
+ {about && (
+   <section className="rounded-xl p-6" style={{ background: 'var(--bg-secondary)' }}>
+     <h2 className="font-display text-2xl font-semibold mb-4">{aboutTitle[locale]}</h2>
+     <p className="leading-relaxed">{about}</p>
+   </section>
+ )}
+ {access && accessText && (
+   <section>
+     <h2 className="font-display text-2xl font-semibold mb-4">{information}</h2>
+     <dl className="grid gap-4">
+       <div><dt className="font-semibold">{address}</dt><dd>{accessText[0]}</dd></div>
+       <div><dt className="font-semibold">{hoursLabel}</dt><dd>{accessText[1]}</dd></div>
+       <div><dt className="font-semibold">{priceLabel}</dt><dd>{accessText[2]}</dd></div>
+       <div><dt className="font-semibold">{arrival}</dt><dd><a className="underline" href={p.map}>{labels.map}</a></dd></div>
+     </dl>
+     <a className="inline-block mt-4 underline" href={access.url}>{website}</a>
+   </section>
+ )}
+ {details && !access && (
+   <section>
+     <h2 className="font-display text-2xl font-semibold mb-4">{information}</h2>
+     <dl className="grid gap-4">
+       <div><dt className="font-semibold">{address}</dt><dd>{details.address}</dd></div>
+       <div><dt className="font-semibold">{operator}</dt><dd>{details.text[locale][0]}</dd></div>
+       <div><dt className="font-semibold">{arrival}</dt><dd>{details.text[locale][1]}</dd></div>
+       <div><dt className="font-semibold">{tickets}</dt><dd>{details.text[locale][2]}</dd></div>
+     </dl>
+     <a className="inline-block mt-4 underline" href={details.website}>{website}</a>
+   </section>
+ )}
+ {['european-square', 'khreshchatyi-park', 'kyiv-puppet-theatre', 'kyiv-water-museum', 'ukrainian-house', 'khreshchatyk-street', 'bessarabskyi-market', 'shevchenko-park', 'taras-shevchenko-museum', 'pinchuk-art-centre', 'st-volodymyr-cathedral', 'fomin-botanical-garden'].includes(slug) && (
+   <nav aria-label={labels.index} className="flex flex-wrap gap-4">
+     {['national-philharmonic', 'kyiv-puppet-theatre', 'kyiv-water-museum', 'ukrainian-house', 'bessarabskyi-market', 'taras-shevchenko-museum', 'pinchuk-art-centre', 'st-volodymyr-cathedral', 'fomin-botanical-garden'].filter(venue => venue !== slug).map(venue => (
+       <a className="underline" key={venue} href={`/${locale}/places/${venue}`}>{getPlace(venue)?.text[locale].name}</a>
+     ))}
+   </nav>
+ )}
+ {guide && (
+   <section className="space-y-4">
+     <h2 className="font-display text-2xl font-semibold">{lookLabel}</h2>
+     <p className="leading-relaxed">{guide[0]}</p>
+     <h3 className="font-semibold">{walkLabel}</h3>
+     <ol className="list-decimal pl-6 space-y-2">
+       {guide[1].split('|').map(step => <li key={step}>{step}</li>)}
+     </ol>
+     <h3 className="font-semibold">{cameraLabel}</h3>
+     <p>{guide[2]}</p>
+   </section>
+ )}
+ {review && extras && (
+   <section className="space-y-4" id="visitor-reviews">
+     <h2 className="font-display text-2xl font-semibold">{reviewsLabel}</h2>
+     <a className="underline" href={review.url} target="_blank" rel="noopener noreferrer">
+       Tripadvisor {review.score}/5 ({review.count})
+     </a>
+     <p>{extras[1]}</p>
+     <h3 className="font-semibold">{lodgingLabel}</h3>
+     <p>{extras[0]}</p>
+   </section>
+ )}
+ {itinerary && (
+   <>
+     <section>
+       <h2 className="font-display text-2xl font-semibold mb-4">{highlightsLabel}</h2>
+       <p className="leading-relaxed">{itinerary.highlights}</p>
+     </section>
+     <section>
+       <h2 className="font-display text-2xl font-semibold mb-4">{hoursLabel}</h2>
+       <p>{itinerary.hours}</p>
+       <h3 className="font-semibold mt-4">{priceLabel}</h3>
+       <p>{itinerary.price}</p>
+     </section>
+     <section>
+       <h2 className="font-display text-2xl font-semibold mb-4">{routeLabel}</h2>
+       <ol className="list-decimal pl-6 space-y-2">
+         {itinerary.steps.map(step => <li key={step}>{step}</li>)}
+       </ol>
+     </section>
+     <section>
+       <h2 className="font-display text-2xl font-semibold mb-4">{tipsLabel}</h2>
+       <p>{itinerary.tips}</p>
+       <h3 className="font-semibold mt-4">{photoLabel}</h3>
+       <p>{itinerary.photo}</p>
+     </section>
+   </>
+ )}
+ <section><h2 className="font-display text-2xl font-semibold mb-4">{labels.history}</h2><p className="leading-relaxed">{t.history}</p></section><section><h2 className="font-display text-2xl font-semibold mb-4">{labels.visit}</h2><p className="leading-relaxed">{t.visit}</p><a className="inline-block mt-4 underline" href={p.map} target="_blank" rel="noopener noreferrer">{labels.map}</a></section><section><h2 className="font-display text-2xl font-semibold mb-4">{labels.faq}</h2><div className="space-y-4">{questions.map(([q,a])=><div key={q}><h3 className="font-semibold">{q}</h3><p>{a}</p></div>)}</div></section><section className="text-sm"><p><a className="underline" href={p.source} target="_blank" rel="noopener noreferrer">{labels.sources}: {(p.source.includes('philarmonia.com.ua') || p.source.includes('pinchukartcentre.org')) ? t.name : p.source.includes('/trips/') ? 'Kyiv city route' : p.source.includes('visitkyiv.com') ? 'Visit Kyiv' : p.source.includes('unesco.org') ? 'UNESCO' : p.source.includes('kplavra.kyiv.ua') ? 'Kyiv-Pechersk Lavra National Preserve' : p.source.includes('knuba.edu.ua') ? 'Kyiv National University of Construction and Architecture' : 'Kyiv city guide'}</a>{p.extraSource && <> · <a className="underline" href={p.extraSource} target="_blank" rel="noopener noreferrer">{p.extraSource.includes('khanenko.museum') ? 'Khanenko Museum' : p.extraSource.includes('opera.com.ua') ? 'National Opera of Ukraine' : p.extraSource.includes('warmuseum.kyiv.ua') ? 'National Museum of the History of Ukraine in the Second World War' : p.extraSource.includes('/trips/') ? 'Kyiv city route' : 'Kyiv city guide'}</a></>}{!p.photoLicense && <> · {labels.checked}: 2026-11-27</>}</p><p className="mt-2">{labels.photo}: <a className="underline" href={p.photoSource} target="_blank" rel="noopener noreferrer">{p.photographer}</a>{p.slug !== 'pinchuk-art-centre' && <> · {!p.photoLicense && <>{labels.edited} · </>}<a className="underline" href={p.photoLicense ?? (p.photoSource.includes("unsplash.com") ? "https://unsplash.com/license" : "https://www.pexels.com/license/")}>{p.photoLicense ? (p.photoLicense.includes("/by-sa/") ? (p.photoLicense.includes("/3.0/") ? "CC BY-SA 3.0" : "CC BY-SA 4.0") : "CC BY 4.0") : p.photoSource.includes("unsplash.com") ? "Unsplash License" : "Pexels License"}</a></>}</p></section></div></article></main><Footer/><script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(faq).replace(/</g,'\\u003c')}}/></>;
 }
