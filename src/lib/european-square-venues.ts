@@ -314,4 +314,128 @@ export const europeanSquareVenues: Place[] = [
       },
     },
   },
+  {
+    "slug": "fomin-botanical-garden",
+    "photo": "/places/fomin-botanical-garden.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Kyiv_Botanical_Garden_named_by_Fomin_01_(YDS_3333).jpg",
+    "photoLicense": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "photographer": "Nataliya Shestakova",
+    "source": "https://visitkyiv.com/activities-and-leisure/fomin-botanical-garden/",
+    "extraSource": "https://biomed.knu.ua/uk/about-ibmknu/botanichnyi-sad-im-akad-ov-fomina.html",
+    "map": "https://www.google.com/maps/search/?api=1&query=Fomin+Botanical+Garden+Universytet+Kyiv",
+    "text": {
+      "uk": {
+        "name": "Ботанічний сад імені Фоміна",
+        "description": "Сад Київського університету біля метро «Університет».",
+        "history": "Сад заснували 1839 року. Його рослинні колекції належать Київському національному університету імені Тараса Шевченка.",
+        "visit": "Вийдіть із метро «Університет» на бульвар Шевченка. Почніть прогулянку парковими доріжками, а огляд оранжерей сплануйте окремо.",
+        "faq": [
+          [
+            "Де вийти з метро?",
+            "На станції «Університет»."
+          ],
+          [
+            "Як оглянути оранжереї?",
+            "Домовтеся про екскурсію з адміністрацією саду."
+          ],
+          [
+            "Що шукати навесні?",
+            "Квітучі магнолії вздовж доріжок."
+          ],
+          [
+            "Що взути?",
+            "Зручне взуття для прогулянки схилами."
+          ],
+          [
+            "Що відвідати поруч?",
+            "Володимирський собор на бульварі Шевченка, 20."
+          ]
+        ]
+      },
+      "ru": {
+        "name": "Ботанический сад имени Фомина",
+        "description": "Сад Киевского университета у метро «Университет».",
+        "history": "Сад основали в 1839 году. Его коллекции растений принадлежат Киевскому национальному университету имени Тараса Шевченко.",
+        "visit": "Выйдите из метро «Университет» на бульвар Шевченко. Начните прогулку с парковых дорожек, а посещение оранжерей запланируйте отдельно.",
+        "faq": [
+          [
+            "На какой станции выйти?",
+            "«Университет»."
+          ],
+          [
+            "Как посетить оранжереи?",
+            "Договоритесь об экскурсии с администрацией сада."
+          ],
+          [
+            "Что посмотреть весной?",
+            "Цветущие магнолии вдоль дорожек."
+          ],
+          [
+            "Какую обувь выбрать?",
+            "Удобную обувь для прогулки по склонам."
+          ],
+          [
+            "Что посетить рядом?",
+            "Владимирский собор на бульваре Шевченко, 20."
+          ]
+        ]
+      },
+      "en": {
+        "name": "Fomin Botanical Garden",
+        "description": "The university botanical garden beside Universytet metro station.",
+        "history": "Founded in 1839, the garden’s plant collections belong to Taras Shevchenko National University of Kyiv.",
+        "visit": "Exit Universytet metro station onto Shevchenko Boulevard. Start with the park paths and arrange a greenhouse visit separately.",
+        "faq": [
+          [
+            "Which metro stop should I use?",
+            "Universytet."
+          ],
+          [
+            "How can I see the greenhouses?",
+            "Arrange a tour with the garden administration."
+          ],
+          [
+            "What can I see in spring?",
+            "Look for flowering magnolias along the paths."
+          ],
+          [
+            "What shoes should I wear?",
+            "Wear comfortable shoes for the sloping paths."
+          ],
+          [
+            "What is nearby?",
+            "St Volodymyr’s Cathedral at 20 Shevchenko Boulevard."
+          ]
+        ]
+      },
+      "zh": {
+        "name": "福明植物园",
+        "description": "大学地铁站旁的基辅大学植物园。",
+        "history": "植物园创建于 1839 年，园内植物收藏由基辅塔拉斯·舍甫琴科国立大学管理。",
+        "visit": "从大学站出站到舍甫琴科大道。先沿公园步道散步，温室导览另行预约。",
+        "faq": [
+          [
+            "到哪一站下车？",
+            "大学站（Universytet）。"
+          ],
+          [
+            "怎么参观温室？",
+            "联系植物园管理方预约导览。"
+          ],
+          [
+            "春天可以看什么？",
+            "沿步道找盛开的木兰。"
+          ],
+          [
+            "穿什么鞋合适？",
+            "园内有坡道，穿方便走路的鞋。"
+          ],
+          [
+            "附近还能去哪？",
+            "去舍甫琴科大道 20 号看圣弗拉基米尔主教座堂。"
+          ]
+        ]
+      }
+    }
+  },
 ];
