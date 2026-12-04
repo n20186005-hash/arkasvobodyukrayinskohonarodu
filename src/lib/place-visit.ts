@@ -14,6 +14,16 @@ export const visitLabels = {
 } as const;
 
 export const visitDetails: Record<string, VisitDetails | undefined> = {
+  'bulgakov-museum': {
+    address: '13A Andriivskyi Descent, Kyiv',
+    website: 'https://kyivhistorymuseum.org.ua/en/branch/literary-and-memorial-museum-of-m-bulgakov/',
+    text: {
+      zh: ['基辅城市历史博物馆', '从圣安德烈教堂沿安德烈坡道下行至 13A 号。', '周三至周日 12:00–18:00，售票至 17:15。票价可致电馆方 +380 44 425 31 88。'],
+      en: ['Museum of Kyiv History', 'Walk downhill from St Andrew’s Church to 13A Andriivskyi Descent.', 'Wednesday–Sunday 12:00–18:00. Ticket office closes at 17:15. Call +380 44 425 31 88 for admission prices.'],
+      uk: ['Музей історії міста Києва', 'Від Андріївської церкви спускайтеся узвозом до 13А.', 'Середа–неділя 12:00–18:00, каса до 17:15. Вартість квитків: +380 44 425 31 88.'],
+      ru: ['Музей истории города Киева', 'От Андреевской церкви спускайтесь по улице до дома 13А.', 'Среда–воскресенье 12:00–18:00, касса до 17:15. Цены на билеты: +380 44 425 31 88.'],
+    },
+  },
   'pyrohoshcha-church': {
     address: '1 Kontraktova Square, Kyiv',
     website: 'https://app.visit.kyiv.ua/en/locations/church-of-the-dormition-of-the-virgin-pyrohoshcha/',

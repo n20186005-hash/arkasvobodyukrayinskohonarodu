@@ -2,6 +2,68 @@ import type { Place } from './places';
 
 export const podilWalk: Place[] = [
   {
+    slug: 'bulgakov-museum',
+    photo: '/places/bulgakov-museum.jpg',
+    photoSource: 'https://guide.kyivcity.gov.ua/en/places/literaturno-memorialnyy-muzey-m-bulhakova',
+    photographer: 'Kyiv City Guide',
+    source: 'https://kyivhistorymuseum.org.ua/en/branch/literary-and-memorial-museum-of-m-bulgakov/',
+    map: 'https://www.google.com/maps/search/?api=1&query=Bulgakov+Museum+13A+Andriivskyi+Descent+Kyiv',
+    text: {
+      zh: {
+        name: '布尔加科夫文学纪念博物馆',
+        description: '在安德烈坡道中段走进一栋老宅，看看真实的基辅住址如何成为《白卫军》的故事背景。',
+        history: '布尔加科夫一家于 1906 至 1919 年住在这栋房子里。宅邸后来成为小说《白卫军》和戏剧《图尔宾一家的日子》的场景。基辅城市历史博物馆于 1989 年在此设立分馆，目前的展览聚焦宅邸与昔日住户。',
+        visit: '从圣安德烈教堂沿石板坡道下行，找 13A 号。进馆前从街对面看房子的立面和窗列，再到馆内看宅邸与住户的专题展。出馆后继续下坡，可到一条街博物馆和契约广场。',
+        faq: [
+          ['入口在哪里？', '在安德烈坡道 13A 号。馆方介绍中的 13 号指历史建筑，导航用 13A。'],
+          ['什么时候开放？', '周三至周日 12:00–18:00，售票至 17:15，周一和周二闭馆。'],
+          ['现在主要看什么？', '展览围绕老宅和旧住户展开。原纪念展的大部分展品已入库保存。'],
+          ['从哪头走更省力？', '从圣安德烈教堂一端出发可一路下坡，之后继续走向契约广场。'],
+          ['在哪里拍建筑？', '在对面人行道留出距离，把窗列和沿坡而建的街景一起拍进画面。'],
+        ],
+      },
+      en: {
+        name: 'Bulgakov Literary Memorial Museum',
+        description: 'Visit the house on Andriivskyi Descent that became a setting for The White Guard.',
+        history: 'The Bulgakov family lived in this house from 1906 to 1919. It later became a setting for the novel The White Guard and the play The Days of the Turbins. The Museum of Kyiv History opened its branch here in 1989. Current exhibitions focus on the estate and its former residents.',
+        visit: 'Walk downhill from St Andrew’s Church and look for 13A. View the façade and windows from across the street, then see the exhibition about the house and its residents. Continue downhill to One Street Museum and Kontraktova Square.',
+        faq: [
+          ['Where is the entrance?', 'Use 13A Andriivskyi Descent for navigation. The museum’s history refers to the historic building as No. 13.'],
+          ['When does it open?', 'Wednesday to Sunday, 12:00–18:00, with tickets sold until 17:15. Closed Monday and Tuesday.'],
+          ['What is on display now?', 'Exhibitions focus on the estate and its former residents. Most objects from the original memorial exhibition are in storage.'],
+          ['Which direction is easier on foot?', 'Start by St Andrew’s Church and follow the slope downhill toward Kontraktova Square.'],
+          ['Where should I photograph the house?', 'Step back on the opposite pavement to frame the windows and the slope of the street together.'],
+        ],
+      },
+      uk: {
+        name: 'Літературно-меморіальний музей Михайла Булгакова',
+        description: 'Зайдіть до будинку на Андріївському узвозі, де розгортається дія «Білої гвардії».',
+        history: 'Сім’я Булгакових мешкала тут з 1906 до 1919 року. Будинок став місцем дії роману «Біла гвардія» та п’єси «Дні Турбіних». У 1989 році Музей історії Києва відкрив тут філію. Нинішні виставки присвячені садибі та її колишнім мешканцям.',
+        visit: 'Ідіть униз від Андріївської церкви до будинку 13А. Роздивіться фасад і вікна з протилежного тротуару, а потім огляньте виставку про садибу та її мешканців. Далі спускайтеся до Музею однієї вулиці й Контрактової площі.',
+        faq: [
+          ['Де вхід?', 'Для навігації використовуйте Андріївський узвіз, 13А. В історії музею будинок зазначено під номером 13.'],
+          ['Коли музей відкритий?', 'Із середи до неділі з 12:00 до 18:00, каса до 17:15. Понеділок і вівторок — вихідні.'],
+          ['Що зараз можна побачити?', 'Виставки розповідають про садибу та її мешканців. Більшість предметів із первісної меморіальної експозиції зберігається у фондах.'],
+          ['Звідки легше йти пішки?', 'Почніть біля Андріївської церкви й спускайтеся до Контрактової площі.'],
+          ['Звідки сфотографувати будинок?', 'Відійдіть на протилежний тротуар, щоб показати вікна й нахил вулиці.'],
+        ],
+      },
+      ru: {
+        name: 'Литературно-мемориальный музей Михаила Булгакова',
+        description: 'Зайдите в дом на Андреевском спуске, где разворачивается действие «Белой гвардии».',
+        history: 'Семья Булгаковых жила здесь с 1906 по 1919 год. Дом стал местом действия романа «Белая гвардия» и пьесы «Дни Турбиных». В 1989 году Музей истории Киева открыл здесь филиал. Нынешние выставки посвящены усадьбе и её бывшим жителям.',
+        visit: 'Спуститесь от Андреевской церкви к дому 13А. Рассмотрите фасад и окна с противоположного тротуара, затем посетите выставку об усадьбе и её жителях. Дальше идите вниз к Музею одной улицы и Контрактовой площади.',
+        faq: [
+          ['Где вход?', 'Для навигации используйте адрес Андреевский спуск, 13А. В истории музея фигурирует исторический дом № 13.'],
+          ['Когда музей открыт?', 'Со среды по воскресенье с 12:00 до 18:00, касса до 17:15. Понедельник и вторник — выходные.'],
+          ['Что сейчас показывают?', 'Выставки рассказывают об усадьбе и её жителях. Большинство предметов из первоначальной мемориальной экспозиции хранится в фондах.'],
+          ['Откуда удобнее идти пешком?', 'Начните у Андреевской церкви и спускайтесь к Контрактовой площади.'],
+          ['Откуда снять дом?', 'Отойдите на противоположный тротуар, чтобы в кадр попали окна и уклон улицы.'],
+        ],
+      },
+    },
+  },
+  {
     slug: 'pyrohoshcha-church',
     photo: '/places/pyrohoshcha-church.jpg',
     photoSource: 'https://app.visit.kyiv.ua/en/locations/church-of-the-dormition-of-the-virgin-pyrohoshcha/',
@@ -256,8 +318,9 @@ export const podilWalk: Place[] = [
 export const podilWalkLinks: Record<string, string[]> = {
   'landscape-alley': ['national-history-museum', 'andriivskyi-descent'],
   'national-history-museum': ['landscape-alley', 'andriivskyi-descent'],
-  'andriivskyi-descent': ['national-history-museum', 'one-street-museum', 'poshtova-square'],
-  'one-street-museum': ['andriivskyi-descent', 'kontraktova-square', 'pharmacy-museum', 'poshtova-square'],
+  'andriivskyi-descent': ['national-history-museum', 'bulgakov-museum', 'one-street-museum', 'poshtova-square'],
+  'bulgakov-museum': ['st-andrews-church', 'andriivskyi-descent', 'one-street-museum'],
+  'one-street-museum': ['andriivskyi-descent', 'bulgakov-museum', 'kontraktova-square', 'pharmacy-museum', 'poshtova-square'],
   'kontraktova-square': ['pyrohoshcha-church', 'pharmacy-museum', 'one-street-museum', 'poshtova-square'],
   'pharmacy-museum': ['kontraktova-square', 'pyrohoshcha-church', 'one-street-museum'],
   'pyrohoshcha-church': ['kontraktova-square', 'pharmacy-museum', 'andriivskyi-descent'],
