@@ -1,0 +1,812 @@
+{
+  "landscape-alley": {
+    "kind": "outdoor",
+    "area": "upper",
+    "addresses": {
+      "zh": "弗拉基米尔街 2 号附近",
+      "uk": "біля вул. Володимирської, 2",
+      "ru": "у Владимирской, 2"
+    },
+    "text": {
+      "zh": {
+        "highlight": "沿护栏走一段，再回到马赛克墙边，能同时读出坡地地形和小径的公共艺术设计。",
+        "tip": "亲子游把游乐区当作折返点，推车原路返回，省去安德烈坡道的石板下坡。"
+      },
+      "en": {
+        "highlight": "Walk the railings before returning to the mosaic wall to see how the public art fits the hillside.",
+        "tip": "With a pushchair, use the play area as a turnaround and retrace the path to avoid the cobbled descent."
+      },
+      "uk": {
+        "highlight": "Пройдіть уздовж огорожі, а тоді поверніться до мозаїки, щоб побачити, як мистецтво вписане у схил.",
+        "tip": "З візочком розверніться біля майданчика й поверніться тією ж дорогою, оминувши бруківку узвозу."
+      },
+      "ru": {
+        "highlight": "Пройдите вдоль ограды и вернитесь к мозаике, чтобы увидеть, как уличное искусство вписано в склон.",
+        "tip": "С коляской развернитесь у площадки и вернитесь той же дорогой, обходя брусчатку спуска."
+      }
+    }
+  },
+  "one-street-museum": {
+    "kind": "venue",
+    "area": "podil",
+    "addresses": {
+      "zh": "安德烈坡道 2B 号",
+      "uk": "Андріївський узвіз, 2Б",
+      "ru": "Андреевский спуск, 2Б"
+    },
+    "text": {
+      "zh": {
+        "highlight": "在展柜里把原街道照片与书信、衣饰对照，再到街上辨认安德烈坡道的同一段尺度。",
+        "tip": "把博物馆排在坡道下段，从契约广场过去可少走一截石板陡坡。"
+      },
+      "en": {
+        "highlight": "Compare street photographs with letters and clothing in the cases, then look at the scale of the same street outside.",
+        "tip": "Start at Kontraktova Square for the lower end of the slope, which avoids much of the steep cobbling."
+      },
+      "uk": {
+        "highlight": "Зіставте вітринні фото вулиці з листами й одягом, а тоді подивіться на масштаб узвозу зовні.",
+        "tip": "Почніть від Контрактової площі внизу, щоб оминути значну частину крутої бруківки."
+      },
+      "ru": {
+        "highlight": "Сопоставьте фотографии улицы в витринах с письмами и одеждой, затем посмотрите на масштаб спуска снаружи.",
+        "tip": "Начните от Контрактовой площади внизу, чтобы обойти большую часть крутой брусчатки."
+      }
+    }
+  },
+  "national-history-museum": {
+    "kind": "venue",
+    "area": "upper",
+    "addresses": {
+      "zh": "弗拉基米尔街 2 号",
+      "uk": "вул. Володимирська, 2",
+      "ru": "Владимирская улица, 2"
+    },
+    "text": {
+      "zh": {
+        "highlight": "先站在旧基辅山的主馆前看建筑的高地位置，再把馆内考古陈列与山坡上的老城地形联系起来。",
+        "tip": "导航选弗拉基米尔街 2 号的主馆；佩切尔斯克修道院的珍宝馆另有入口。"
+      },
+      "en": {
+        "highlight": "See the main building on its hilltop before connecting the archaeology displays with the upper town’s terrain.",
+        "tip": "Use the main building at 2 Volodymyrska for navigation. The Treasury at the Lavra has a separate entrance."
+      },
+      "uk": {
+        "highlight": "Спочатку огляньте головний корпус на пагорбі, а потім зіставте археологічні експонати з рельєфом Верхнього міста.",
+        "tip": "Для навігації обирайте Володимирську, 2. Скарбниця в Лаврі має окремий вхід."
+      },
+      "ru": {
+        "highlight": "Сначала осмотрите главный корпус на холме, затем сопоставьте археологические экспонаты с рельефом Верхнего города.",
+        "tip": "Для навигации выбирайте Владимирскую, 2. У Сокровищницы в Лавре отдельный вход."
+      }
+    }
+  },
+  "poshtova-square": {
+    "kind": "outdoor",
+    "area": "podil",
+    "addresses": {
+      "zh": "邮政广场、河运码头一侧",
+      "uk": "Поштова площа, біля річкового вокзалу",
+      "ru": "Почтовая площадь, у речного вокзала"
+    },
+    "text": {
+      "zh": {
+        "highlight": "旧邮政站、缆车下站和河运码头分别对应邮路、坡地通勤与河运，站在广场就能读出这三个方向。",
+        "tip": "先走广场层再下到河岸，返程坐地铁或转去缆车时回到同一层。"
+      },
+      "en": {
+        "highlight": "The old post station, lower funicular station and river terminal show three routes meeting at the square: mail, uphill travel and river transport.",
+        "tip": "Explore the square level before going down to the river. Return to the same level for the metro or funicular."
+      },
+      "uk": {
+        "highlight": "Поштова станція, нижня станція фунікулера й річковий вокзал показують три напрямки руху: пошту, підйом і річкове сполучення.",
+        "tip": "Спочатку огляньте площу, потім спустіться до води. Для метро чи фунікулера поверніться на рівень площі."
+      },
+      "ru": {
+        "highlight": "Почтовая станция, нижняя станция фуникулёра и речной вокзал показывают три направления движения: почту, подъём и речное сообщение.",
+        "tip": "Сначала осмотрите площадь, затем спуститесь к воде. Для метро или фуникулёра вернитесь на уровень площади."
+      }
+    }
+  },
+  "pharmacy-museum": {
+    "kind": "venue",
+    "area": "podil",
+    "addresses": {
+      "zh": "普里蒂斯科-米基尔斯卡街 7 号",
+      "uk": "вул. Притисько-Микільська, 7",
+      "ru": "Притисско-Никольская улица, 7"
+    },
+    "text": {
+      "zh": {
+        "highlight": "从柜台与药瓶看售卖一端，再通过药具和处方陈列辨认配药工序，旧药房的空间因此更容易读懂。",
+        "tip": "带孩子先讲柜台、药瓶和研钵各自做什么，再看更细的标签和藏品。"
+      },
+      "en": {
+        "highlight": "Start at the counter and bottles, then use the tools and prescriptions to follow how medicines were prepared.",
+        "tip": "With children, begin with what the counter, bottles and mortar were for before reading smaller labels."
+      },
+      "uk": {
+        "highlight": "Почніть із прилавка й пляшечок, а за приладами та рецептами простежте, як готували ліки.",
+        "tip": "З дітьми спочатку поясніть призначення прилавка, пляшечок і ступки, а тоді читайте дрібні підписи."
+      },
+      "ru": {
+        "highlight": "Начните с прилавка и бутылочек, а по инструментам и рецептам проследите, как готовили лекарства.",
+        "tip": "С детьми сперва объясните назначение прилавка, бутылочек и ступки, затем читайте мелкие подписи."
+      }
+    }
+  },
+  "pyrohoshcha-church": {
+    "kind": "worship",
+    "area": "podil",
+    "addresses": {
+      "zh": "契约广场 1 号一侧",
+      "uk": "Контрактова площа, біля будинку 1",
+      "ru": "Контрактовая площадь, у дома 1"
+    },
+    "text": {
+      "zh": {
+        "highlight": "先看重建教堂的砖拱和单一主穹顶，再转身观察契约广场的开阔尺度，教堂与街市的关系很直观。",
+        "tip": "礼拜期间把行程留在广场外侧，等出入人流散开再拍入口。"
+      },
+      "en": {
+        "highlight": "Look at the rebuilt church’s brick arches and central dome, then turn toward the open square to see its place in the trading district.",
+        "tip": "During services, stay on the square side and wait for the doorway to clear before photographing it."
+      },
+      "uk": {
+        "highlight": "Огляньте цегляні арки й центральний купол відбудованої церкви, а тоді поверніться до площі, щоб зрозуміти її місце в торговому районі.",
+        "tip": "Під час служби залишайтеся з боку площі й дочекайтеся, поки біля входу стане вільно."
+      },
+      "ru": {
+        "highlight": "Осмотрите кирпичные арки и центральный купол восстановленной церкви, затем повернитесь к площади, чтобы увидеть её место в торговом районе.",
+        "tip": "Во время службы оставайтесь со стороны площади и дождитесь, пока вход освободится."
+      }
+    }
+  },
+  "bulgakov-museum": {
+    "kind": "venue",
+    "area": "podil",
+    "addresses": {
+      "zh": "安德烈坡道 13A 号",
+      "uk": "Андріївський узвіз, 13А",
+      "ru": "Андреевский спуск, 13А"
+    },
+    "text": {
+      "zh": {
+        "highlight": "从斜坡上看临街立面如何跨过高差，再把展览里的家庭生活与门外的坡道街景连起来。",
+        "tip": "从圣安德烈教堂向下走较省力，进馆前为坡道上的拍照停留留出时间。"
+      },
+      "en": {
+        "highlight": "Read the slope against the street façade, then connect the household stories inside with the street outside.",
+        "tip": "Walk downhill from St Andrew’s Church and allow time for photo stops along the descent."
+      },
+      "uk": {
+        "highlight": "Подивіться, як фасад стоїть на схилі, а потім зіставте музейні родинні історії з вулицею зовні.",
+        "tip": "Спускайтеся від Андріївської церкви й залиште час на фотографії на узвозі."
+      },
+      "ru": {
+        "highlight": "Посмотрите, как фасад стоит на склоне, затем сопоставьте семейные истории музея с улицей снаружи.",
+        "tip": "Спускайтесь от Андреевской церкви и оставьте время для фотографий на спуске."
+      }
+    }
+  },
+  "hetmanship-museum": {
+    "kind": "venue",
+    "area": "podil",
+    "addresses": {
+      "zh": "斯帕斯卡街 16B 号",
+      "uk": "вул. Спаська, 16Б",
+      "ru": "Спасская улица, 16Б"
+    },
+    "text": {
+      "zh": {
+        "highlight": "先看白色门廊和低层窗饰，再按展陈年代辨认盖特曼时期的政治与生活线索。",
+        "tip": "周五闭馆，想把博物馆和契约广场放在同一天时，把馆内参观排在前面。"
+      },
+      "en": {
+        "highlight": "Start with the white portico and lower window details, then follow the displays to distinguish themes of public and daily life in the Hetmanate.",
+        "tip": "The museum closes on Fridays. On a combined day with Kontraktova Square, make the indoor stop first."
+      },
+      "uk": {
+        "highlight": "Спочатку огляньте білий портик і нижні вікна, а в експозиції розрізняйте історії державного й повсякденного життя Гетьманщини.",
+        "tip": "У п’ятницю музей зачинений. Якщо поєднуєте його з Контрактовою площею, починайте з музею."
+      },
+      "ru": {
+        "highlight": "Сначала осмотрите белый портик и нижние окна, а в экспозиции различайте темы государственного и повседневного уклада Гетманщины.",
+        "tip": "По пятницам музей закрыт. Если совмещаете его с Контрактовой площадью, начинайте с музея."
+      }
+    }
+  },
+  "podil-intercession-church": {
+    "kind": "worship",
+    "area": "podil",
+    "addresses": {
+      "zh": "波克罗夫斯卡街 7 号",
+      "uk": "вул. Покровська, 7",
+      "ru": "Покровская улица, 7"
+    },
+    "text": {
+      "zh": {
+        "highlight": "围墙、教堂主体和钟楼形成不同高度的层次，沿公共街角移动比只站在正门前更容易看清。",
+        "tip": "与 6 号楼钟楼分开看，先按门牌确认自己面对哪一处建筑。"
+      },
+      "en": {
+        "highlight": "The wall, church and bell tower form three levels. Walk to the public corner for a clearer view than the gate alone offers.",
+        "tip": "See No. 6 separately and use the street numbers to identify each building."
+      },
+      "uk": {
+        "highlight": "Мур, храм і дзвіниця утворюють три рівні. З громадського рогу їх видно краще, ніж лише від брами.",
+        "tip": "Огляньте будинок 6 окремо й орієнтуйтеся за номерами."
+      },
+      "ru": {
+        "highlight": "Стена, храм и колокольня образуют три уровня. С общественного угла их видно лучше, чем только от ворот.",
+        "tip": "Осмотрите дом 6 отдельно и сверяйтесь с номерами домов."
+      }
+    }
+  },
+  "st-nicholas-on-water": {
+    "kind": "worship",
+    "area": "podil",
+    "addresses": {
+      "zh": "滨河赫雷夏蒂茨卡街 8A 号",
+      "uk": "вул. Набережно-Хрещатицька, 8А",
+      "ru": "Набережно-Крещатицкая улица, 8А"
+    },
+    "text": {
+      "zh": {
+        "highlight": "短桥与支撑把教堂从岸边引向水面，沿堤岸移动几步便能分辨桥、平台和塔身的位置。",
+        "tip": "步行游把河岸作为主线，用公共堤岸看全景，过桥或入内按现场安排。"
+      },
+      "en": {
+        "highlight": "The short bridge and supports carry the church out from the bank. Move along the embankment to separate the bridge, platform and tower visually.",
+        "tip": "Use the public embankment for the overview, and follow the posted rules for crossing or entering."
+      },
+      "uk": {
+        "highlight": "Короткий місток та опори виносять храм над воду. Пройдіть набережною, щоб окремо роздивитися місток, майданчик і вежу.",
+        "tip": "Для загального огляду залишайтеся на набережній. Перехід і вхід — за правилами на місці."
+      },
+      "ru": {
+        "highlight": "Короткий мостик и опоры выводят храм над водой. Пройдите по набережной, чтобы различить мостик, площадку и башню.",
+        "tip": "Для общего вида оставайтесь на набережной. Переход и вход — по правилам на месте."
+      }
+    }
+  },
+  "st-nicholas-dobryi-bell-tower": {
+    "kind": "exterior",
+    "area": "podil",
+    "addresses": {
+      "zh": "波克罗夫斯卡街 6 号",
+      "uk": "вул. Покровська, 6",
+      "ru": "Покровская улица, 6"
+    },
+    "text": {
+      "zh": {
+        "highlight": "从南侧拱廊一路看到八角塔顶，留意独立建筑的层层收窄，与街对面的教堂院落有明显区别。",
+        "tip": "这是街边外观停留点，走向旧契约大楼时留在人行道，不把钟楼与 7 号教堂混作同一站。"
+      },
+      "en": {
+        "highlight": "Look up from the south arcade to the octagonal roof and notice how the freestanding tower tapers above the street.",
+        "tip": "Treat this as a pavement stop on the way to the Old Contracts House. No. 7 is a separate church."
+      },
+      "uk": {
+        "highlight": "Погляньте від південної аркади до восьмигранного даху й зверніть увагу, як звужується окрема вежа над вулицею.",
+        "tip": "Заплануйте огляд із тротуару дорогою до Старого Контрактового будинку. Храм за номером 7 — окрема зупинка."
+      },
+      "ru": {
+        "highlight": "Посмотрите от южной аркады до восьмигранной крыши и обратите внимание, как сужается отдельно стоящая башня.",
+        "tip": "Осмотрите её с тротуара по дороге к Старому Контрактовому дому. Храм под номером 7 — отдельная остановка."
+      }
+    }
+  },
+  "samson-fountain": {
+    "kind": "outdoor",
+    "area": "podil",
+    "addresses": {
+      "zh": "契约广场 1 号一侧",
+      "uk": "Контрактова площа, біля будинку 1",
+      "ru": "Контрактовая площадь, у дома 1"
+    },
+    "text": {
+      "zh": {
+        "highlight": "巴洛克圆亭用柱间开口把视线引到参孙和狮子。绕半圈便能同时看到雕塑和小亭的空间层次。",
+        "tip": "把喷泉用作会合地标；经过时顺路看圆亭，不把水景是否运行作为此站的前提。"
+      },
+      "en": {
+        "highlight": "The openings of the Baroque rotunda draw the eye toward Samson and the lion. A half-circle walk reveals both statue and pavilion.",
+        "tip": "Use the fountain as a meeting point and look at the rotunda even when the water is off."
+      },
+      "uk": {
+        "highlight": "Отвори барокової ротонди спрямовують погляд до Самсона й лева. Обхід півколом показує скульптуру й павільйон разом.",
+        "tip": "Домовтеся зустрітися біля фонтана й огляньте ротонду незалежно від роботи води."
+      },
+      "ru": {
+        "highlight": "Проёмы барочной ротонды направляют взгляд к Самсону и льву. Полукруг вокруг павильона показывает и скульптуру, и сооружение.",
+        "tip": "Назначьте встречу у фонтана и осмотрите ротонду независимо от работы воды."
+      }
+    }
+  },
+  "podil-contract-house": {
+    "kind": "exterior",
+    "area": "podil",
+    "addresses": {
+      "zh": "梅日希尔斯卡街 1 号",
+      "uk": "вул. Межигірська, 1",
+      "ru": "Межигорская улица, 1"
+    },
+    "text": {
+      "zh": {
+        "highlight": "从广场正对门廊看四柱与三角山花，再沿街侧移，门廊后方的建筑进深会更清楚。",
+        "tip": "导航认准梅日希尔斯卡街 1 号。想比较两代建筑，再步行去波克罗夫斯卡街 4 号。"
+      },
+      "en": {
+        "highlight": "Face the square-side portico for its four columns and triangular pediment, then move sideways to see its depth.",
+        "tip": "Use 1 Mezhyhirska for this house, then walk to 4 Pokrovska to compare the older building."
+      },
+      "uk": {
+        "highlight": "Огляньте чотири колони й трикутний фронтон із площі, а тоді змістіться вбік, щоб побачити глибину портика.",
+        "tip": "Введіть Межигірську, 1, а потім пройдіть до Покровської, 4, щоб порівняти старішу будівлю."
+      },
+      "ru": {
+        "highlight": "Осмотрите четыре колонны и треугольный фронтон с площади, затем сместитесь вбок, чтобы увидеть глубину портика.",
+        "tip": "Введите Межигорскую, 1, затем пройдите к Покровской, 4, чтобы сравнить более раннее здание."
+      }
+    }
+  },
+  "mohyla-old-academic-building": {
+    "kind": "exterior",
+    "area": "podil",
+    "addresses": {
+      "zh": "斯科沃罗达街 2 号",
+      "uk": "вул. Григорія Сковороди, 2",
+      "ru": "улица Григория Сковороды, 2"
+    },
+    "text": {
+      "zh": {
+        "highlight": "观察底层拱廊和后来增建的上层，能从同一栋楼看出学院空间如何一段段扩展。",
+        "tip": "先按校园入口安排参观，随后从契约广场的公共街面续走，不在教学出入口停留。"
+      },
+      "en": {
+        "highlight": "Compare the lower arcade and added upper storey to see how the academy’s space grew in stages.",
+        "tip": "Follow campus entry arrangements, then continue on public streets around Kontraktova Square without blocking teaching entrances."
+      },
+      "uk": {
+        "highlight": "Порівняйте нижню аркаду з надбудованим поверхом, щоб побачити, як академія розширювала простір.",
+        "tip": "Дотримуйтеся правил кампусу, а далі йдіть громадськими вулицями біля Контрактової площі, не затримуючись у проходах."
+      },
+      "ru": {
+        "highlight": "Сравните нижнюю аркаду с надстроенным этажом, чтобы увидеть, как расширялось пространство академии.",
+        "tip": "Следуйте правилам кампуса, затем идите по общественным улицам у Контрактовой площади, не задерживаясь в проходах."
+      }
+    }
+  },
+  "podil-old-contract-house": {
+    "kind": "exterior",
+    "area": "podil",
+    "addresses": {
+      "zh": "波克罗夫斯卡街 4 号",
+      "uk": "вул. Покровська, 4",
+      "ru": "Покровская улица, 4"
+    },
+    "text": {
+      "zh": {
+        "highlight": "三层窗列记录了建筑从商贸用房到学校的改造。站到街角更容易同时看正立面与转折。",
+        "tip": "这里仍是学校，沿公共人行道走完外观线路即可，给教学出入口留足空间。"
+      },
+      "en": {
+        "highlight": "Three rows of windows show the change from trading house to school. The corner reveals the façade and its turn together.",
+        "tip": "It remains a school. Use the public pavement and keep the entrance clear."
+      },
+      "uk": {
+        "highlight": "Три ряди вікон відображають перетворення торгового будинку на школу. З рогу видно фасад і його поворот.",
+        "tip": "Тут і далі працює школа. Оглядайте з громадського тротуару, залишаючи вхід вільним."
+      },
+      "ru": {
+        "highlight": "Три ряда окон отражают превращение торгового дома в школу. С угла видны фасад и его поворот.",
+        "tip": "Здесь по-прежнему работает школа. Осматривайте с общественного тротуара, оставляя вход свободным."
+      }
+    }
+  },
+  "podil-st-elijah-church": {
+    "kind": "worship",
+    "area": "podil",
+    "addresses": {
+      "zh": "波恰伊宁斯卡街 2 号",
+      "uk": "вул. Почайнинська, 2",
+      "ru": "Почайнинская улица, 2"
+    },
+    "text": {
+      "zh": {
+        "highlight": "先辨认 1692 年教堂主体，再看后来加入的钟楼和院门，便能把沿河的建筑轮廓分层读清。",
+        "tip": "沿公共人行道找角度，拍到门与钟楼即可，不在车道上取景。"
+      },
+      "en": {
+        "highlight": "Identify the 1692 church first, then the later tower and gate to read the waterfront silhouette in layers.",
+        "tip": "Find an angle on the public pavement for both gate and tower and stay out of the roadway."
+      },
+      "uk": {
+        "highlight": "Спочатку знайдіть церкву 1692 року, а потім пізніші дзвіницю та браму, щоб прочитати силует набережної по ярусах.",
+        "tip": "Шукайте кут на громадському тротуарі, щоб зняти браму й дзвіницю без виходу на дорогу."
+      },
+      "ru": {
+        "highlight": "Сначала найдите церковь 1692 года, затем более поздние колокольню и ворота, чтобы прочитать силуэт набережной по уровням.",
+        "tip": "Ищите ракурс на общественном тротуаре, чтобы снять ворота и колокольню, не выходя на дорогу."
+      }
+    }
+  },
+  "florivskyi-monastery": {
+    "kind": "worship",
+    "area": "podil",
+    "addresses": {
+      "zh": "弗罗利夫斯卡街 8 号",
+      "uk": "вул. Фролівська, 8",
+      "ru": "Фроловская улица, 8"
+    },
+    "text": {
+      "zh": {
+        "highlight": "圣门、钟楼、主教堂把院落从街面一步步引向内部，比较各建筑的高度，能读出修道院的空间次序。",
+        "tip": "这是一座仍在使用的女修道院；从公共街边开始，获准进入后保持安静。"
+      },
+      "en": {
+        "highlight": "The Holy Gate, bell tower and cathedral give the active convent a sequence from street to courtyard. Compare their heights to read the layout.",
+        "tip": "Start from the public street and keep voices low in areas open to visitors."
+      },
+      "uk": {
+        "highlight": "Свята брама, дзвіниця й собор ведуть від вулиці до подвір’я діючого монастиря. Порівняйте їхню висоту, щоб зрозуміти планування.",
+        "tip": "Почніть із громадської вулиці й зберігайте тишу у відкритих для відвідувачів місцях."
+      },
+      "ru": {
+        "highlight": "Святые ворота, колокольня и собор ведут от улицы ко двору действующего монастыря. Сравните их высоту, чтобы понять планировку.",
+        "tip": "Начинайте с общественной улицы и сохраняйте тишину в зонах, открытых для посетителей."
+      }
+    }
+  },
+  "zhytnyi-market": {
+    "kind": "market",
+    "area": "podil",
+    "addresses": {
+      "zh": "上瓦尔街 16 号",
+      "uk": "вул. Верхній Вал, 16",
+      "ru": "улица Верхний Вал, 16"
+    },
+    "text": {
+      "zh": {
+        "highlight": "横向延展的市场大厅和折线屋面说明二十世纪市场建筑怎样把摊位集中到室内，金属浮雕又为街面保留了贸易主题。",
+        "tip": "想拍屋顶轮廓时先到马路对侧的公共人行道，想购物则先看市场当天公告。"
+      },
+      "en": {
+        "highlight": "The broad hall and folded roof show how a twentieth-century market gathered stalls indoors. The metal relief keeps the theme of trade visible on the street.",
+        "tip": "Cross at a designated crossing for the roof view. Check the day’s market notice if you plan to shop."
+      },
+      "uk": {
+        "highlight": "Широка зала й ламаний дах показують, як ринок XX століття зібрав торгові ряди під одним накриттям. Металеве панно зберігає тему торгівлі на фасаді.",
+        "tip": "Для огляду даху скористайтеся переходом. Для покупок перевірте оголошення ринку на день візиту."
+      },
+      "ru": {
+        "highlight": "Широкий зал и ломаная крыша показывают, как рынок XX века собрал торговые ряды в помещении. Металлическое панно сохраняет тему торговли на фасаде.",
+        "tip": "Для обзора крыши воспользуйтесь переходом. Для покупок проверьте объявления рынка на день визита."
+      }
+    }
+  },
+  "eternal-glory-park": {
+    "kind": "outdoor",
+    "area": "pechersk",
+    "addresses": {
+      "zh": "拉夫拉街公园入口",
+      "uk": "вхід із Лаврської вулиці",
+      "ru": "вход с Лаврской улицы"
+    },
+    "text": {
+      "zh": {
+        "highlight": "上层露台、方尖碑和下方河谷形成纵深，同一视线里能看出佩切尔斯克高地与第聂伯河的高差。",
+        "tip": "先走上层园路再决定是否往坡下走；把纪念馆的入馆时间单独安排。"
+      },
+      "en": {
+        "highlight": "The upper terrace, obelisk and river valley form three layers that show the height of Pechersk above the Dnipro.",
+        "tip": "Start on the upper paths before deciding whether to head downhill. Schedule the museum as a separate stop."
+      },
+      "uk": {
+        "highlight": "Верхня тераса, обеліск і долина річки утворюють три плани й показують висоту Печерська над Дніпром.",
+        "tip": "Почніть із верхніх доріжок і лише тоді вирішіть, чи спускатися. На відвідування музею виділіть окремий час."
+      },
+      "ru": {
+        "highlight": "Верхняя терраса, обелиск и речная долина образуют три плана и показывают высоту Печерска над Днепром.",
+        "tip": "Начните с верхних дорожек, прежде чем спускаться. На музей выделите отдельное время."
+      }
+    }
+  },
+  "askolds-grave": {
+    "kind": "outdoor",
+    "area": "pechersk",
+    "addresses": {
+      "zh": "公园路与第聂伯坡道交会处",
+      "uk": "перехрестя Паркової дороги й Дніпровського узвозу",
+      "ru": "перекрёсток Парковой дороги и Днепровского спуска"
+    },
+    "text": {
+      "zh": {
+        "highlight": "圆形教堂与坡地树线形成清晰的地标组合，顺着园路移动，比单从坡顶看更容易辨认柱廊。",
+        "tip": "此处兼具安葬与纪念功能，路线以园路为主，拍摄时把悼念者留在画面之外。"
+      },
+      "en": {
+        "highlight": "The rotunda and hillside trees form a distinct landmark. A change of angle along the path makes the colonnade easier to see.",
+        "tip": "It is also a burial and memorial site. Use the park paths and keep people who are mourning out of photographs."
+      },
+      "uk": {
+        "highlight": "Ротонда й дерева на схилі утворюють впізнаваний силует. Зміна ракурсу на доріжці дає змогу краще роздивитися колонаду.",
+        "tip": "Це також місце поховань і пам’яті. Залишайтеся на доріжках і не знімайте людей у жалобі."
+      },
+      "ru": {
+        "highlight": "Ротонда и деревья на склоне образуют узнаваемый силуэт. Смена ракурса с дорожки помогает лучше увидеть колоннаду.",
+        "tip": "Это также место захоронений и памяти. Оставайтесь на дорожках и не снимайте скорбящих."
+      }
+    }
+  },
+  "mystetskyi-arsenal": {
+    "kind": "venue",
+    "area": "pechersk",
+    "addresses": {
+      "zh": "伊万·马泽帕街 28–30 号",
+      "uk": "вул. Івана Мазепи, 28–30",
+      "ru": "улица Ивана Мазепы, 28–30"
+    },
+    "text": {
+      "zh": {
+        "highlight": "老兵工厂的砖拱、厚墙和长立面构成展览的建筑背景，先看入口再进入选定展厅，能把旧用途与今天的文化活动联系起来。",
+        "tip": "大型节庆与常设地址使用同一场地，买票时看清日期、场次及入场口。"
+      },
+      "en": {
+        "highlight": "Brick arches, thick walls and the long frontage set the exhibitions within a former arsenal. Look at the entry before going inside.",
+        "tip": "For festivals and exhibitions, check the event date, session and designated entrance on the ticket page."
+      },
+      "uk": {
+        "highlight": "Цегляні арки, товсті стіни й довгий фасад дають відчути колишнє призначення арсеналу. Огляньте вхід перед виставкою.",
+        "tip": "Для фестивалю чи виставки звірте дату, сеанс і вхід на сторінці квитків."
+      },
+      "ru": {
+        "highlight": "Кирпичные арки, толстые стены и длинный фасад напоминают о прежнем назначении арсенала. Осмотрите вход перед выставкой.",
+        "tip": "Для фестиваля или выставки сверяйте дату, сеанс и вход на странице билетов."
+      }
+    }
+  },
+  "hryshko-botanical-garden": {
+    "kind": "venue",
+    "area": "pechersk",
+    "addresses": {
+      "zh": "萨多沃-博塔尼奇纳街 1 号",
+      "uk": "вул. Садово-Ботанічна, 1",
+      "ru": "Садово-Ботаническая улица, 1"
+    },
+    "text": {
+      "zh": {
+        "highlight": "坡地园区把活体植物收藏与城市远景放在同一条游线上。先选露天园路，再决定是否安排温室。",
+        "tip": "园区面积大且有上下坡，先定折返时间；温室按单独时刻和票务安排。"
+      },
+      "en": {
+        "highlight": "The hillside brings plant collections and city views onto the same visit. Choose an outdoor path first, then decide whether to add the greenhouses.",
+        "tip": "Allow for walking uphill as well as downhill and set a turnaround time. Greenhouses have separate schedules and tickets."
+      },
+      "uk": {
+        "highlight": "На схилах саду поєднуються живі колекції та краєвиди міста. Спочатку оберіть відкритий маршрут, а потім вирішіть, чи йти до оранжерей.",
+        "tip": "Врахуйте підйоми й спуски та визначте час повернення. Оранжереї мають окремий графік і квитки."
+      },
+      "ru": {
+        "highlight": "На склонах сада сочетаются живые коллекции и виды города. Сначала выберите открытый маршрут, затем решите, идти ли в оранжереи.",
+        "tip": "Учтите подъёмы и спуски и назначьте время возвращения. У оранжерей отдельный график и билеты."
+      }
+    }
+  },
+  "chocolate-house": {
+    "kind": "restricted",
+    "area": "centre",
+    "addresses": {
+      "zh": "绍夫科维奇纳街 17/2 号",
+      "uk": "вул. Шовковична, 17/2",
+      "ru": "Шелковичная улица, 17/2"
+    },
+    "text": {
+      "zh": {
+        "highlight": "深棕墙面配合有层次的窗框与浮雕，斜侧看比贴着建筑更容易辨认这栋新文艺复兴宅邸的立面节奏。",
+        "tip": "只沿开放路段观察外立面，把画廊参观安排与街区步行分开计划。"
+      },
+      "en": {
+        "highlight": "The brown façade, window surrounds and reliefs read best at an angle, where the Neo-Renaissance frontage has more depth.",
+        "tip": "Use streets open to pedestrians. Plan any gallery visit separately from the exterior walk."
+      },
+      "uk": {
+        "highlight": "Коричневий фасад, обрамлення вікон і рельєфи краще видно під кутом, коли неоренесансний особняк набуває глибини.",
+        "tip": "Ідіть лише відкритими вулицями. Відвідування галереї плануйте окремо від огляду фасаду."
+      },
+      "ru": {
+        "highlight": "Коричневый фасад, обрамления окон и рельефы лучше видны под углом, когда неоренессансный особняк приобретает глубину.",
+        "tip": "Идите только по открытым улицам. Посещение галереи планируйте отдельно от осмотра фасада."
+      }
+    }
+  },
+  "house-with-chimaeras": {
+    "kind": "restricted",
+    "area": "centre",
+    "addresses": {
+      "zh": "班科瓦街 10 号",
+      "uk": "вул. Банкова, 10",
+      "ru": "Банковая улица, 10"
+    },
+    "text": {
+      "zh": {
+        "highlight": "檐口的奇兽雕塑表现新艺术建筑的装饰性，坡地又让同一栋房子从不同方向呈现不同楼层高度。",
+        "tip": "遇到封闭街段就沿开放人行道折返；把它当作市中心线路的可选外观停靠。"
+      },
+      "en": {
+        "highlight": "Animals at the cornice show the house’s Art Nouveau decoration, while the slope changes how many floors you see from each side.",
+        "tip": "Turn back on open pavements if a street is closed. Treat it as an optional exterior stop on a central walk."
+      },
+      "uk": {
+        "highlight": "Скульптури на карнизі показують декор модерну, а через схил із різних боків видно різну кількість поверхів.",
+        "tip": "Біля перекритої вулиці поверніться відкритим тротуаром. Залиште будинок додатковою зупинкою в центрі."
+      },
+      "ru": {
+        "highlight": "Скульптуры на карнизе показывают декор модерна, а склон меняет число видимых этажей с разных сторон.",
+        "tip": "У закрытой улицы вернитесь по открытому тротуару. Оставьте дом дополнительной остановкой в центре."
+      }
+    }
+  },
+  "national-art-museum": {
+    "kind": "venue",
+    "area": "centre",
+    "addresses": {
+      "zh": "赫鲁舍夫斯基街 6 号",
+      "uk": "вул. Михайла Грушевського, 6",
+      "ru": "улица Михаила Грушевского, 6"
+    },
+    "text": {
+      "zh": {
+        "highlight": "门前石狮与古典式正立面可作为外观起点。入馆后选一项展览读清它的年代、媒介与馆藏关系，比逐厅匆匆走更有收获。",
+        "tip": "临时展与讲座的票务不同，先看当期展讯，按馆方公布的入口进馆。"
+      },
+      "en": {
+        "highlight": "Start with the stone lions and Classical frontage. Inside, pick one exhibition and follow its period, medium and connection to the collection.",
+        "tip": "Exhibitions and lectures have separate admission arrangements. Check the current programme and use the announced entrance."
+      },
+      "uk": {
+        "highlight": "Почніть із кам’яних левів і класицистичного фасаду. У музеї оберіть одну виставку й простежте її період, техніку та зв’язок із колекцією.",
+        "tip": "Для виставок і лекцій умови входу різні. Звірте програму й користуйтеся оголошеним входом."
+      },
+      "ru": {
+        "highlight": "Начните с каменных львов и классицистического фасада. Внутри выберите одну выставку, проследите её период, технику и связь с коллекцией.",
+        "tip": "У выставок и лекций разные условия входа. Сверьте программу и пользуйтесь объявленным входом."
+      }
+    }
+  },
+  "kyiv-history-museum": {
+    "kind": "venue",
+    "area": "centre",
+    "addresses": {
+      "zh": "博赫丹·赫梅利尼茨基街 7 号",
+      "uk": "вул. Богдана Хмельницького, 7",
+      "ru": "улица Богдана Хмельницкого, 7"
+    },
+    "text": {
+      "zh": {
+        "highlight": "先在市中心展馆看一项城市生活主题，再到周边街道找相应的建筑或旧街名线索，让博物馆与街区互相印证。",
+        "tip": "把现址展览和其他分馆分开查票，地图选剧院站附近的博赫丹·赫梅利尼茨基街 7 号。"
+      },
+      "en": {
+        "highlight": "Choose one city-life exhibition, then look for related buildings or street names outside to connect what you saw with the surrounding city.",
+        "tip": "This venue and the branches run separate programmes. Use 7 Bohdana Khmelnytskoho near Teatralna in Maps."
+      },
+      "uk": {
+        "highlight": "Оберіть одну виставку про міське життя, а потім знайдіть на вулицях пов’язані будівлі чи назви, щоб зіставити експозицію з містом.",
+        "tip": "У центру й філій різні програми. Обирайте Богдана Хмельницького, 7, біля «Театральної»."
+      },
+      "ru": {
+        "highlight": "Выберите одну выставку о городской жизни, затем найдите на улицах связанные здания или названия, чтобы сопоставить экспозицию с городом.",
+        "tip": "У центра и филиалов разные программы. Выбирайте Богдана Хмельницкого, 7, у «Театральной»."
+      }
+    }
+  },
+  "kyiv-passage": {
+    "kind": "outdoor",
+    "area": "centre",
+    "addresses": {
+      "zh": "赫雷夏蒂克大街 15 号",
+      "uk": "вул. Хрещатик, 15",
+      "ru": "Крещатик, 15"
+    },
+    "text": {
+      "zh": {
+        "highlight": "帕萨日不是单一室内商场，而是夹在建筑之间的步行廊街；从内侧回望拱门，能同时看到底层商铺与上层住宅的安排。",
+        "tip": "步行线路从主街拐进廊街再折返，拍拱门时给通行留出位置。"
+      },
+      "en": {
+        "highlight": "The Passage is a pedestrian lane between buildings. Looking back at the arch from inside reveals shops below and homes above.",
+        "tip": "Turn in from the main street and retrace to exit. Leave room for people walking through while photographing the arch."
+      },
+      "uk": {
+        "highlight": "Пасаж — пішохідний прохід між будинками. Погляд на арку зсередини показує крамниці внизу й житло вище.",
+        "tip": "Зайдіть із головної вулиці та поверніться так само. Під час зйомки залишайте прохід вільним."
+      },
+      "ru": {
+        "highlight": "Пассаж — пешеходный проход между зданиями. Взгляд на арку изнутри показывает магазины внизу и жильё выше.",
+        "tip": "Зайдите с главной улицы и вернитесь тем же путём. Во время съёмки оставляйте проход свободным."
+      }
+    }
+  },
+  "kyiv-hydropark": {
+    "kind": "outdoor",
+    "area": "river",
+    "addresses": {
+      "zh": "第聂伯河水上公园地铁站一侧",
+      "uk": "біля метро «Гідропарк», острови Дніпра",
+      "ru": "у метро «Гидропарк», острова Днепра"
+    },
+    "text": {
+      "zh": {
+        "highlight": "河湾、桥梁与岛内步道相接，沿开放岸线走一小段即可看清基辅如何利用岛屿形成城市休闲空间。",
+        "tip": "把河岸散步与游泳分开安排；水边活动遵照现场开放区，回程以地铁站作折返点。"
+      },
+      "en": {
+        "highlight": "The inlets, bridges and island paths show how Kyiv uses the Dnipro islands for recreation. Start with a short stretch of accessible waterfront.",
+        "tip": "Plan a walk separately from swimming. Follow posted waterfront access rules and use the metro as your turnaround point."
+      },
+      "uk": {
+        "highlight": "Затоки, мости й острівні доріжки показують, як Київ використовує острови Дніпра для відпочинку. Почніть із короткої ділянки відкритого берега.",
+        "tip": "Розділіть прогулянку й купання. Біля води виконуйте правила на місці, а для повернення орієнтуйтеся на метро."
+      },
+      "ru": {
+        "highlight": "Заливы, мосты и островные дорожки показывают, как Киев использует острова Днепра для отдыха. Начните с короткого открытого участка берега.",
+        "tip": "Планируйте прогулку отдельно от купания. У воды следуйте местным правилам, а на обратном пути ориентируйтесь на метро."
+      }
+    }
+  },
+  "kyiv-fortress": {
+    "kind": "venue",
+    "area": "pechersk",
+    "addresses": {
+      "zh": "霍斯皮塔尔纳街 24A 号",
+      "uk": "вул. Госпітальна, 24А",
+      "ru": "Госпитальная улица, 24А"
+    },
+    "text": {
+      "zh": {
+        "highlight": "斜堡不是孤立的建筑：沿开放步道看它与土垒的夹角，便能理解防御工事怎样借山坡布置。",
+        "tip": "先定位 24A 号博物馆入口，再决定是否走室外段；不要翻越围挡去寻找捷径。"
+      },
+      "en": {
+        "highlight": "The caponier is part of a defensive line. From the open path, see how its angle meets the earthworks and makes use of the slope.",
+        "tip": "Locate the museum entrance at 24A first. Choose only the open outdoor paths and keep outside barriers."
+      },
+      "uk": {
+        "highlight": "Капонір є частиною оборонної лінії. З відкритої доріжки видно його кут до валів і те, як укріплення використовує схил.",
+        "tip": "Спочатку знайдіть музейний вхід за номером 24А. Ходіть лише відкритими доріжками й не обходьте огорожі."
+      },
+      "ru": {
+        "highlight": "Капонир — часть оборонительной линии. С открытой дорожки видно его угол к валам и то, как укрепление использует склон.",
+        "tip": "Сначала найдите вход в музей у дома 24А. Идите только по открытым дорожкам и не обходите ограждения."
+      }
+    }
+  },
+  "holodomor-museum": {
+    "kind": "venue",
+    "area": "pechersk",
+    "addresses": {
+      "zh": "伊万·马泽帕街 15A 号",
+      "uk": "вул. Івана Мазепи, 15А",
+      "ru": "улица Ивана Мазепы, 15А"
+    },
+    "text": {
+      "zh": {
+        "highlight": "室外纪念轴线通向记忆烛塔，纪念厅的档案与证言将纪念空间接回到具体的历史与个人经历。",
+        "tip": "先在入口辨认两座天使像，给纪念厅留出从容阅读的时间，拍摄不打扰悼念者。"
+      },
+      "en": {
+        "highlight": "The outdoor memorial axis leads to the Candle of Remembrance, and records in the Hall link the site to individual lives and historical evidence.",
+        "tip": "Find the two angels at the entrance and allow time to read inside. Keep photography clear of people who are mourning."
+      },
+      "uk": {
+        "highlight": "Відкрита меморіальна вісь веде до Свічі пам’яті, а документи в залі пов’язують місце з особистими історіями й історичними свідченнями.",
+        "tip": "Знайдіть двох ангелів при вході й залиште час на читання в залі. Не знімайте людей у жалобі."
+      },
+      "ru": {
+        "highlight": "Открытая мемориальная ось ведёт к Свече памяти, а документы в зале связывают место с личными историями и историческими свидетельствами.",
+        "tip": "Найдите двух ангелов у входа и оставьте время на чтение в зале. Не снимайте скорбящих."
+      }
+    }
+  }
+}
