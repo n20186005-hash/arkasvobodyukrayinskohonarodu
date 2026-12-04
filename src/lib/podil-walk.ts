@@ -2,6 +2,68 @@ import type { Place } from './places';
 
 export const podilWalk: Place[] = [
   {
+    slug: 'podil-st-elijah-church',
+    photo: '/places/podil-st-elijah-church.jpg',
+    photoSource: 'https://travels.in.ua/en-US/object/127/saint-elijah-church',
+    photographer: 'Travels in Ukraine',
+    source: 'https://knmc.kyivcity.gov.ua/illinska-tserkva/',
+    map: 'https://www.google.com/maps/search/?api=1&query=St+Elijah+Church+2+Pochaynynska+Street+Kyiv',
+    text: {
+      zh: {
+        name: '波迪尔圣以利亚教堂',
+        description: '从第聂伯河岸走到波恰伊宁斯卡街 2 号，看 1692 年建成的石砌教堂和后来的钟楼。',
+        history: '现在的教堂建于 1692 年，位于早期木教堂的旧址。十八世纪的钟楼、院门和围墙与教堂主体一起构成河岸建筑群。',
+        visit: '从邮政广场沿河岸向北，走到波恰伊宁斯卡街口后，从人行道看教堂院墙、门楼和钟楼。想把河岸建筑串起来，接着去附近的水上圣尼古拉教堂，拍照时留在人行道上。',
+        faq: [
+          ['地图上搜哪里？', '搜索 St Elijah Church, 2 Pochaynynska Street, Kyiv。'],
+          ['现在看到的教堂是哪一年的？', '现存石砌教堂建于 1692 年。'],
+          ['外观有什么看点？', '从街角同时看教堂主体、钟楼和院门，再比较它们的高度。'],
+          ['怎么看外观？', '从公共人行道观看免费。入内和拍摄按教堂现场安排。'],
+          ['下一站去哪？', '走向滨河赫雷夏蒂茨卡街 8A 号的水上圣尼古拉教堂。'],
+        ],
+      },
+      en: {
+        name: 'Podil St Elijah Church',
+        description: 'Walk from the Dnipro embankment to 2 Pochaynynska Street for a masonry church built in 1692 and its later bell tower.',
+        history: 'The present church was built in 1692 on the site of an earlier wooden church. An eighteenth-century bell tower, gate and walls form the waterfront ensemble with the church.',
+        visit: 'From Poshtova Square, follow the waterfront north to Pochaynynska Street. View the walls, gate and bell tower from the pavement. Continue to nearby St Nicholas Church on the Water for another riverside stop, and stay on the pavement when taking photos.',
+        faq: [
+          ['How do I find it in Maps?', 'Search St Elijah Church, 2 Pochaynynska Street, Kyiv.'],
+          ['How old is the church I see today?', 'The present masonry church dates to 1692.'],
+          ['What should I look for outside?', 'Use the street corner to see the church, bell tower and gateway together and compare their heights.'],
+          ['Can I see the exterior for free?', 'Yes, from the public pavement. Follow the church’s directions on entry and photography.'],
+          ['Where should I walk next?', 'Continue to St Nicholas Church on the Water at 8A Naberezhno-Khreshchatytska Street.'],
+        ],
+      },
+      uk: {
+        name: 'Іллінська церква на Подолі',
+        description: 'Від набережної Дніпра пройдіть до Почайнинської, 2, щоб побачити мурований храм 1692 року та пізнішу дзвіницю.',
+        history: 'Нинішню церкву збудували 1692 року на місці давнішої дерев’яної. Дзвіниця, брама та мури XVIII століття разом із храмом утворюють ансамбль біля Дніпра.',
+        visit: 'Від Поштової площі йдіть набережною на північ до Почайнинської. З тротуару огляньте мури, браму й дзвіницю. Далі пройдіть до церкви Миколи на воді. Під час зйомки залишайтеся на тротуарі.',
+        faq: [
+          ['Що шукати на карті?', 'Іллінська церква, Почайнинська, 2, Київ.'],
+          ['Коли збудували нинішню церкву?', 'Мурована церква датується 1692 роком.'],
+          ['Що роздивитися зовні?', 'З рогу вулиць огляньте храм, дзвіницю й браму разом та порівняйте їхню висоту.'],
+          ['Чи безкоштовний огляд фасаду?', 'Так, із громадського тротуару. Вхід і зйомка — за правилами церкви.'],
+          ['Куди йти далі?', 'До церкви Миколи на воді, Набережно-Хрещатицька, 8А.'],
+        ],
+      },
+      ru: {
+        name: 'Ильинская церковь на Подоле',
+        description: 'От набережной Днепра пройдите к Почайнинской, 2, чтобы увидеть каменный храм 1692 года и более позднюю колокольню.',
+        history: 'Нынешнюю церковь построили в 1692 году на месте более ранней деревянной. Колокольня, ворота и стены XVIII века вместе с храмом образуют ансамбль у Днепра.',
+        visit: 'От Почтовой площади идите на север по набережной до Почайнинской. С тротуара осмотрите стены, ворота и колокольню. Дальше пройдите к церкви Николая на воде. Во время съёмки оставайтесь на тротуаре.',
+        faq: [
+          ['Что искать на карте?', 'Ильинская церковь, Почайнинская, 2, Киев.'],
+          ['Когда построили нынешнюю церковь?', 'Каменная церковь датируется 1692 годом.'],
+          ['Что осмотреть снаружи?', 'С угла улиц посмотрите на храм, колокольню и ворота вместе и сравните их высоту.'],
+          ['Осмотр фасада бесплатный?', 'Да, с общественного тротуара. Вход и съёмка — по правилам церкви.'],
+          ['Куда идти дальше?', 'К церкви Николая на воде, Набережно-Крещатицкая, 8А.'],
+        ],
+      },
+    },
+  },
+  {
     slug: 'podil-old-contract-house',
     photo: '/places/podil-old-contract-house.jpg',
     photoSource: 'https://guide.kyivcity.gov.ua/en/places/staryy-kontraktovyy-budynok',
@@ -832,6 +894,7 @@ export const podilWalkLinks: Record<string, string[]> = {
   'hetmanship-museum': ['kontraktova-square', 'pharmacy-museum', 'poshtova-square'],
   'pyrohoshcha-church': ['samson-fountain', 'kontraktova-square', 'pharmacy-museum', 'andriivskyi-descent'],
   'kyiv-funicular': ['poshtova-square', 'national-history-museum'],
-  'poshtova-square': ['st-nicholas-on-water', 'kyiv-funicular', 'kontraktova-square'],
-  'st-nicholas-on-water': ['poshtova-square', 'kontraktova-square'],
+  'podil-st-elijah-church': ['poshtova-square', 'st-nicholas-on-water'],
+  'poshtova-square': ['podil-st-elijah-church', 'st-nicholas-on-water', 'kyiv-funicular', 'kontraktova-square'],
+  'st-nicholas-on-water': ['podil-st-elijah-church', 'poshtova-square', 'kontraktova-square'],
 };

@@ -14,6 +14,16 @@ export const visitLabels = {
 } as const;
 
 export const visitDetails: Record<string, VisitDetails | undefined> = {
+  'podil-st-elijah-church': {
+    address: '2 Pochaynynska St., Kyiv',
+    website: 'https://knmc.kyivcity.gov.ua/illinska-tserkva/',
+    text: {
+      zh: [null, '从邮政广场地铁站沿河岸向北走到波恰伊宁斯卡街口。', '从公共人行道看外观免费，入内按现场安排。'],
+      en: [null, 'Walk north from Poshtova Ploshcha metro along the waterfront to Pochaynynska Street.', 'Viewing from the public pavement is free. Follow on-site directions for entry.'],
+      uk: [null, 'Від метро «Поштова площа» йдіть на північ набережною до Почайнинської.', 'Огляд із тротуару безкоштовний. Вхід — за правилами на місці.'],
+      ru: [null, 'От метро «Почтовая площадь» идите на север по набережной до Почайнинской.', 'Осмотр с тротуара бесплатный. Вход — по правилам на месте.'],
+    },
+  },
   'podil-old-contract-house': {
     address: '4 Pokrovska St., Kyiv',
     website: 'https://guide.kyivcity.gov.ua/en/places/staryy-kontraktovyy-budynok',
