@@ -14,6 +14,16 @@ export const visitLabels = {
 } as const;
 
 export const visitDetails: Record<string, VisitDetails | undefined> = {
+  'podil-intercession-church': {
+    address: '7 Pokrovska St., Kyiv',
+    website: 'https://guide.kyivcity.gov.ua/en/places/pokrovska-tserkva',
+    text: {
+      zh: [null, '从契约广场地铁站步行至波克罗夫斯卡街 7 号。', '街上看外观免费。入内参观按教堂现场安排。'],
+      en: [null, 'Walk from Kontraktova Ploshcha metro to 7 Pokrovska Street.', 'The street view is free. Follow the church’s directions for entry.'],
+      uk: [null, 'Від метро «Контрактова площа» пройдіть до Покровської, 7.', 'Огляд із вулиці вільний. Вхід — за правилами церкви.'],
+      ru: [null, 'От метро «Контрактовая площадь» пройдите на Покровскую, 7.', 'Осмотр с улицы бесплатный. Вход — по правилам церкви.'],
+    },
+  },
   'hetmanship-museum': {
     address: '16B Spaska St., Kyiv',
     website: 'https://kyivcity.gov.ua/kultura_sport__dozvillia/muzei/muzei_hetmanstva/',
