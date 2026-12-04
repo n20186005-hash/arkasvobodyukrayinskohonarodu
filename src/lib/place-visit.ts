@@ -14,6 +14,16 @@ export const visitLabels = {
 } as const;
 
 export const visitDetails: Record<string, VisitDetails | undefined> = {
+  'st-nicholas-dobryi-bell-tower': {
+    address: '6 Pokrovska St., Kyiv',
+    website: 'https://app.visit.kyiv.ua/en/locations/bell-tower-of-the-church-of-st-nicholas-dobryi/',
+    text: {
+      zh: ['圣尼古拉希腊礼天主教堂区', '从契约广场地铁站步行至波克罗夫斯卡街 6 号。', '从公共人行道看外观免费。礼拜期间请保持安静。'],
+      en: ['Greek Catholic parish of St Nicholas', 'Walk from Kontraktova Ploshcha metro to 6 Pokrovska Street.', 'Viewing from the pavement is free. Keep voices low during worship.'],
+      uk: ['Греко-католицька парафія святого Миколая', 'Від метро «Контрактова площа» ідіть до Покровської, 6.', 'Огляд із тротуару безкоштовний. Під час богослужіння зберігайте тишу.'],
+      ru: ['Грекокатолический приход Святого Николая', 'От метро «Контрактовая площадь» идите на Покровскую, 6.', 'Осмотр с тротуара бесплатный. Во время службы соблюдайте тишину.'],
+    },
+  },
   'st-nicholas-on-water': {
     address: '8A Naberezhno-Khreshchatytska St., Kyiv',
     website: 'https://travels.in.ua/en-us/object/1194/nicholas-the-wonderworker-church-church-on-the-water',
