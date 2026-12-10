@@ -3,8 +3,8 @@ import { cityGuides } from './kyiv-surroundings';
 import data from './expanded-nearby-visitor-data.json';
 
 type Localized = Record<PlaceLocale, string>;
-type VisitKind = 'outdoor' | 'venue' | 'worship' | 'exterior' | 'market' | 'restricted';
-type Area = 'podil' | 'upper' | 'pechersk' | 'centre' | 'river' | 'north' | 'east' | 'west';
+export type VisitKind = 'outdoor' | 'venue' | 'worship' | 'exterior' | 'market' | 'restricted';
+export type Area = 'podil' | 'upper' | 'pechersk' | 'centre' | 'river' | 'north' | 'east' | 'west';
 type VisitorEntry = {
   kind: VisitKind;
   area: Area;
@@ -83,7 +83,51 @@ export const accessByKind: Record<VisitKind, { hours: Localized; price: Localize
 };
 
 type Schedule = { hours?: Localized; price?: Localized; url?: string; ticketUrl?: string };
+const sophiaTickets = 'https://tickets.sofiia-kyivska.ua/';
+const sophiaHours = {
+  zh: '圣索菲亚博物馆 10:00–18:00，17:30 停止入场，院区开放至 19:00。',
+  en: 'Saint Sophia Museum 10:00–18:00, last admission 17:30. The grounds close at 19:00.',
+  uk: 'Софійський музей 10:00–18:00, вхід до 17:30. Територія відкрита до 19:00.',
+  ru: 'Софийский музей 10:00–18:00, вход до 17:30. Территория открыта до 19:00.',
+};
+const reservePrices = {
+  zh: '按购票页选择要参观的建筑与票种，票价在选票时显示。',
+  en: 'Choose the building and ticket type. The booking page shows the applicable price.',
+  uk: 'Оберіть споруду й тип квитка. Ціну показано на сторінці бронювання.',
+  ru: 'Выберите здание и тип билета. Цена указана на странице бронирования.',
+};
+
 export const visitorSchedules: Record<string, Schedule | undefined> = {
+  'saint-sophia-cathedral': { hours: sophiaHours, price: reservePrices, url: sophiaTickets, ticketUrl: sophiaTickets },
+  'sophia-bell-tower': {
+    price: reservePrices, url: sophiaTickets, ticketUrl: sophiaTickets,
+  },
+  'golden-gate': {
+    hours: { zh: '博物馆 10:00–18:00，17:30 停止入场。周一闭馆，冬季仅周六和周日开放。', en: 'Museum 10:00–18:00, last admission 17:30. Closed Mondays. Winter visits are on Saturdays and Sundays only.', uk: 'Музей 10:00–18:00, вхід до 17:30. Понеділок — вихідний. Узимку музей працює в суботу й неділю.', ru: 'Музей 10:00–18:00, вход до 17:30. По понедельникам закрыто. Зимой музей открыт в субботу и воскресенье.' },
+    price: reservePrices, url: sophiaTickets, ticketUrl: sophiaTickets,
+  },
+  'st-andrews-church': {
+    hours: { zh: '博物馆 10:00–18:00，17:30 停止入场，周一闭馆。', en: 'Museum 10:00–18:00, last admission 17:30. Closed Mondays.', uk: 'Музей 10:00–18:00, вхід до 17:30. Понеділок — вихідний.', ru: 'Музей 10:00–18:00, вход до 17:30. По понедельникам закрыто.' },
+    price: reservePrices, url: sophiaTickets, ticketUrl: sophiaTickets,
+  },
+  'kyiv-pechersk-lavra': {
+    hours: { zh: '冬季院区 09:00–17:00，售票至 16:30。周一、周二适合自助走访院区或参加导览。', en: 'Winter grounds hours 09:00–17:00, ticket offices until 16:30. On Mondays and Tuesdays, plan an independent grounds visit or a tour.', uk: 'Узимку територія відкрита 09:00–17:00, каси до 16:30. У понеділок і вівторок оберіть самостійну прогулянку територією або екскурсію.', ru: 'Зимой территория открыта 09:00–17:00, кассы до 16:30. В понедельник и вторник планируйте самостоятельную прогулку по территории или экскурсию.' },
+    url: 'https://kyivlavra.com/',
+  },
+  'kyiv-funicular': {
+    hours: { zh: '从运营方当日时刻表查首末班及运行状态。', en: 'Use the operator’s daily schedule for first and last departures and service status.', uk: 'Перший і останній рейс та стан роботи дивіться у розкладі перевізника на день.', ru: 'Первый и последний рейс и состояние движения смотрите в расписании перевозчика на день.' },
+    price: { zh: '搭乘按基辅公共交通公司的现行票价支付，从公共街面看站房无需购票。', en: 'Pay the operator’s current fare to ride. Viewing the station exterior from the public street is free.', uk: 'Для поїздки сплатіть чинний тариф перевізника. Огляд станції з вулиці безкоштовний.', ru: 'Для поездки оплатите действующий тариф перевозчика. Осмотр станции с улицы бесплатный.' },
+    url: 'https://beta.kpt.kyiv.ua/schedule/funicular',
+  },
+  'khanenko-museum': {
+    hours: { zh: '周三、周五至周日 10:30–17:30，最晚 17:00 入场；周四 12:00–19:30，最晚 19:00 入场。', en: 'Wednesday and Friday–Sunday 10:30–17:30, last entry 17:00. Thursday 12:00–19:30, last entry 19:00.', uk: 'Середа та п’ятниця–неділя 10:30–17:30, вхід до 17:00. Четвер 12:00–19:30, вхід до 19:00.', ru: 'Среда и пятница–воскресенье 10:30–17:30, вход до 17:00. Четверг 12:00–19:30, вход до 19:00.' },
+    price: { zh: '按当天展览或活动选票，可在馆内售票处或网上购买。', en: 'Buy tickets for your exhibition or event at the museum box office or online.', uk: 'Квиток на обрану виставку чи подію можна придбати в касі музею або онлайн.', ru: 'Билет на выбранную выставку или мероприятие можно купить в кассе или онлайн.' },
+    url: 'https://khanenko.museum/vidvidaty-muzej/', ticketUrl: 'https://khanenkomuseum.event.net.ua/',
+  },
+  'national-opera': {
+    hours: { zh: '9 号入口售票处周三至周六 11:00–18:00，周日 11:00 至开演，12:30–13:30 休息。演出时间见票面。', en: 'Box office at entrance 9: Wednesday–Saturday 11:00–18:00, Sunday 11:00 until curtain, with a 12:30–13:30 break. Performance times are on the ticket.', uk: 'Каса біля входу № 9: середа–субота 11:00–18:00, неділя з 11:00 до вистави, перерва 12:30–13:30. Початок вистави — у квитку.', ru: 'Касса у входа № 9: среда–суббота 11:00–18:00, воскресенье с 11:00 до спектакля, перерыв 12:30–13:30. Начало указано в билете.' },
+    url: 'https://www.opera.com.ua/contacts', ticketUrl: 'https://www.opera.com.ua/',
+  },
   'one-street-museum': {
     hours: { zh: '每日 12:00–18:00。', en: 'Daily 12:00–18:00.', uk: 'Щодня 12:00–18:00.', ru: 'Ежедневно 12:00–18:00.' },
     price: { zh: '现场售票，备好现金。', en: 'Buy tickets at the museum and bring cash.', uk: 'Квитки продають на місці. Візьміть готівку.', ru: 'Билеты продают на месте. Возьмите наличные.' },
