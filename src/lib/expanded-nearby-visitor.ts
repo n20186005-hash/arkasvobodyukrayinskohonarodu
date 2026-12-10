@@ -1,9 +1,10 @@
 import type { PlaceLocale } from './places';
+import cityGuides from './kyiv-city-guides.json';
 import data from './expanded-nearby-visitor-data.json';
 
 type Localized = Record<PlaceLocale, string>;
 type VisitKind = 'outdoor' | 'venue' | 'worship' | 'exterior' | 'market' | 'restricted';
-type Area = 'podil' | 'upper' | 'pechersk' | 'centre' | 'river';
+type Area = 'podil' | 'upper' | 'pechersk' | 'centre' | 'river' | 'north' | 'east' | 'west';
 type VisitorEntry = {
   kind: VisitKind;
   area: Area;
@@ -11,7 +12,19 @@ type VisitorEntry = {
   text: Record<PlaceLocale, { highlight: string; tip: string }>;
 };
 
-export const expandedVisitors = data as Record<string, VisitorEntry | undefined>;
+const cityVisitors = Object.fromEntries(cityGuides.map(place => [
+  place.slug,
+  {
+    kind: place.kind as VisitKind,
+    area: place.area as Area,
+    addresses: { zh: place.address, uk: place.address, ru: place.address },
+    text: Object.fromEntries(Object.entries(place.text).map(([locale, content]) => [
+      locale, { highlight: content.history, tip: content.focus },
+    ])) as VisitorEntry['text'],
+  },
+]));
+
+export const expandedVisitors: Record<string, VisitorEntry | undefined> = { ...(data as Record<string, VisitorEntry>), ...cityVisitors };
 
 export const visitorSections = {
   zh: { intro: '探索', suggestion: '游览建议', feature: '景区特色', merit: '值得细看的地方', finalMap: '交通指南与地图', kind: '景点类型', venueLink: '查看开放与票务', reviewLink: '查看评分与游客评价', faqAccess: '到场后先从哪里开始？', faqTip: '怎样把这一站排进当天行程？' },
@@ -34,6 +47,9 @@ export const lodgingAreas: Record<Area, Localized> = {
   upper: { zh: '住圣索菲亚广场一带，可以先逛上城区，再沿安德烈坡道下去。带大件行李时，选靠近有车行出入口的住宿。', en: 'Stay near Sophia Square to explore the upper town before descending Andriivskyi Descent. With large luggage, choose accommodation with street vehicle access.', uk: 'Зупиніться біля Софійської площі, щоб спочатку оглянути Верхнє місто, а потім спуститися узвозом. З валізами шукайте житло з автомобільним під’їздом.', ru: 'Остановитесь у Софийской площади, чтобы сначала осмотреть Верхний город, а затем спуститься по спуску. С чемоданами ищите жильё с автомобильным подъездом.' },
   pechersk: { zh: '住兵工厂站附近，方便把纪念公园、修道院和艺术场馆安排在一条线上。若两天主要往返植物园或要塞，可比较佩切尔斯卡站周边。', en: 'Stay near Arsenalna for the memorial park, Lavra and art venues on one route. Compare options around Pecherska if the botanical garden or fortress is a major part of the stay.', uk: 'Житло біля «Арсенальної» зручне для меморіального парку, лаври й мистецьких закладів. Якщо основні цілі — ботсад або фортеця, порівняйте варіанти біля «Печерської».', ru: 'Жильё у «Арсенальной» удобно для мемориального парка, лавры и художественных площадок. Если главные цели — ботсад или крепость, сравните варианты у «Печерской».' },
   centre: { zh: '住剧院站或赫雷夏蒂克大街附近，白天可串联展馆和步行街，晚间从地铁站步行回住处。参观政府区建筑时优先选临开放主街的住处。', en: 'Stay near Teatralna or Khreshchatyk to combine galleries and pedestrian streets by day and walk back from the metro. For government-quarter exteriors, look for access from an open main street.', uk: 'Зупиніться біля «Театральної» або Хрещатика для виставок і пішохідних вулиць. Для огляду урядового кварталу обирайте житло з виходом на відкриту головну вулицю.', ru: 'Остановитесь у «Театральной» или Крещатика для выставок и пешеходных улиц. Для осмотра правительственного квартала выбирайте жильё с выходом на открытую главную улицу.' },
+  north: { zh: '想在清晨走奥博隆河岸，可选奥博隆地铁站附近的住宿。兼顾老城时，可住同线的契约广场。', en: 'Stay near Obolon metro for an early river walk or near Kontraktova Square on the same line if you are also exploring the old town.', uk: 'Для ранньої прогулянки набережною зупиніться біля метро «Оболонь», а для поєднання з Подолом — біля «Контрактової площі» на тій самій лінії.', ru: 'Для ранней прогулки по набережной живите у метро «Оболонь», а для совмещения с Подолом — у «Контрактовой площади» на той же линии.' },
+  east: { zh: '可住红线上的市中心地铁站附近，早上搭地铁到切尔尼希夫斯卡，散步后从利索瓦站返回。', en: 'Stay near a central station on the red metro line, ride to Chernihivska in the morning, and return from Lisova after the walk.', uk: 'Зупиніться біля станції червоної лінії в центрі. Вранці їдьте до «Чернігівської», а після прогулянки повертайтеся з «Лісової».', ru: 'Остановитесь у станции красной линии в центре. Утром езжайте до «Черниговской», а после прогулки возвращайтесь с «Лесной».' },
+  west: { zh: '从绿线市中心站直达多罗霍日奇，住宿可选金门站步行范围内。', en: 'A stay within walking distance of Zoloti Vorota gives direct green-line access to Dorohozhychi.', uk: 'Житло біля «Золотих воріт» дає змогу доїхати до «Дорогожичів» зеленою лінією без пересадки.', ru: 'Жильё у «Золотых ворот» позволяет доехать до «Дорогожичей» по зелёной линии без пересадки.' },
   river: { zh: '把水上公园安排成地铁往返的半日游。住在同一条地铁线的市中心，散步后可直接搭车回去，再安排街区晚餐。', en: 'Make Hydropark a half-day metro outing. Stay in the centre on the same metro line so you can return directly after the waterfront walk.', uk: 'Заплануйте гідропарк як поїздку на пів дня на метро. Житло в центрі на цій самій лінії дає змогу повернутися без пересадки.', ru: 'Запланируйте гидропарк как поездку на полдня на метро. Жильё в центре на той же линии позволит вернуться без пересадок.' },
 };
 
@@ -102,7 +118,11 @@ export const visitorSchedules: Record<string, Schedule | undefined> = {
   },
 };
 
-export const expandedVisitorRatings: Record<string, { score: string; count: number; url: string } | undefined> = {
+export type VisitorRating = { score: string | number; count: number; url: string; checked?: string };
+export const expandedVisitorRatings: Record<string, VisitorRating | undefined> = {
+  'ivan-franko-theater': { score: '4.7', count: 30, url: 'https://www.tripadvisor.com/Attraction_Review-g294474-d3728138-Reviews-Ivan_Franko_National_Academic_Drama_Theatre-Kyiv.html', checked: '2026-12-10' },
+  'kyiv-funicular': { score: '4.3', count: 1466, url: 'https://www.tripadvisor.com.sg/Attraction_Review-g294474-d2283869-Reviews-Kiev_Funicular-Kyiv.html', checked: '2026-12-10' },
+  'kyiv-planetarium': { score: '4.1', count: 76, url: 'https://www.tripadvisor.com/Attractions-g294474-Activities-c49-t40-Kyiv.html', checked: '2026-12-10' },
   'one-street-museum': { score: '4.4', count: 114, url: 'https://www.tripadvisor.com/Attraction_Review-g294474-d2249403-Reviews-One_Street_Museum-Kyiv.html' },
   'podil-st-elijah-church': { score: '3.9', count: 11, url: 'https://www.tripadvisor.com/Attraction_Review-g294474-d3242086-Reviews-St_Elijah_Church-Kyiv.html' },
   'hryshko-botanical-garden': { score: '4.5', count: 353, url: 'https://www.tripadvisor.com/Attraction_Review-g294474-d2233528-Reviews-Grishko_Central_Botanical_Garden-Kyiv.html' },

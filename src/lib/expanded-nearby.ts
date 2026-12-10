@@ -1,8 +1,9 @@
 import type { PlaceLocale } from './places';
+import { cityGuideDetails, cityGuideSlugs } from './kyiv-surroundings';
 import tips from './nearby-photo-tips.json';
 
 const photoTips: Record<string, Record<PlaceLocale, string> | undefined> = tips;
-export const expandedNearbySlugs = new Set(Object.keys(tips));
+export const expandedNearbySlugs = new Set([...Object.keys(tips), ...cityGuideSlugs]);
 
 export const expandedNearbyLabels = {
   "zh": {
@@ -93,5 +94,5 @@ export const nearbyOperators: Record<string, { names: Record<PlaceLocale, string
 };
 
 export function expandedNearbyPhoto(slug: string, locale: PlaceLocale) {
-  return photoTips[slug]?.[locale];
+  return photoTips[slug]?.[locale] ?? cityGuideDetails[slug]?.text[locale].focus;
 }

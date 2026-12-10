@@ -1,7 +1,8 @@
 import type { ReactNode } from 'react';
 import { getPlace, type Place, type PlaceLocale } from '@/lib/places';
 import { expandedNearbyLabels, expandedNearbyPhoto, nearbyOperators } from '@/lib/expanded-nearby';
-import { accessByKind, attractionKinds, expandedVisitors, lodgingAreas, visitorSchedules, visitorSections } from '@/lib/expanded-nearby-visitor';
+import { accessByKind, attractionKinds, expandedVisitors, lodgingAreas, visitorSchedules, visitorSections, type VisitorRating } from '@/lib/expanded-nearby-visitor';
+import { cityGuideDetails } from '@/lib/kyiv-surroundings';
 import { guideLabels } from '@/lib/nearby-guide-details';
 import { itineraryLabels } from '@/lib/nearby-itineraries';
 import { podilWalkLinks } from '@/lib/podil-walk';
@@ -14,7 +15,7 @@ type VisitorGuideProps = {
   manager?: string | null;
   questions: [string, string][];
   mapLabel: string;
-  rating?: { score: string | number; count: number; url: string };
+  rating?: VisitorRating;
   children: ReactNode;
 };
 
@@ -32,10 +33,13 @@ export default function ExpandedVisitorGuide({ place, locale, manager, questions
   const [, arrival, admission] = details.text[locale];
   const schedule = visitorSchedules[place.slug];
   const access = accessByKind[data.kind];
+  const cityGuide = cityGuideDetails[place.slug];
+  const accessDescription = cityGuide?.visitType === 'closed' ? admission : undefined;
+  const freeAdmission = cityGuide?.visitType === 'gallery' ? admission : undefined;
   const address = locale === 'en' ? details.address : data.addresses[locale];
   const photoTip = expandedNearbyPhoto(place.slug, locale);
   const nearby = (podilWalkLinks[place.slug] ?? []).map(getPlace).filter((stop): stop is Place => Boolean(stop));
-  const operatorSource = nearbyOperators[place.slug]?.source;
+  const operatorSource = nearbyOperators[place.slug]?.source ?? (cityGuide?.manager ? ('managementSource' in cityGuide ? cityGuide.managementSource : cityGuide.website) : undefined);
   const headingClass = 'font-display text-2xl font-semibold mb-4';
   const mapLink = <a className="underline" href={place.map} target="_blank" rel="noopener noreferrer">{mapLabel}</a>;
 
@@ -76,13 +80,13 @@ export default function ExpandedVisitorGuide({ place, locale, manager, questions
 
         <section id="visitor-hours">
           <h2 className={headingClass}>{hoursLabel}</h2>
-          <p>{schedule?.hours?.[locale] ?? access.hours[locale]}</p>
+          <p>{schedule?.hours?.[locale] ?? accessDescription ?? access.hours[locale]}</p>
           <a className="underline inline-block mt-2" href={schedule?.url ?? details.website}>{labels.venueLink}</a>
         </section>
 
         <section>
           <h2 className={headingClass}>{priceLabel}</h2>
-          <p>{schedule?.price?.[locale] ?? access.price[locale]}</p>
+          <p>{schedule?.price?.[locale] ?? accessDescription ?? freeAdmission ?? access.price[locale]}</p>
           {schedule?.ticketUrl && <a className="underline inline-block mt-2" href={schedule.ticketUrl}>{labels.venueLink}</a>}
         </section>
 
@@ -131,6 +135,7 @@ export default function ExpandedVisitorGuide({ place, locale, manager, questions
           <a className="underline" href={rating?.url ?? place.map} target="_blank" rel="noopener noreferrer">
             {rating ? `Tripadvisor ${rating.score}/5 (${rating.count})` : labels.reviewLink}
           </a>
+          {rating?.checked && <p className="mt-2 text-sm">{ui[locale].checked}{' · '}<time dateTime={rating.checked}>{rating.checked}</time></p>}
         </section>
 
         <section>

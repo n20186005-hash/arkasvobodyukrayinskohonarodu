@@ -1,5 +1,8 @@
 import type { Place, PlaceLocale } from './places';
-import entries from './kyiv-surroundings-data.json';
+import previousEntries from './kyiv-surroundings-data.json';
+import cityGuides from './kyiv-city-guides.json';
+
+const entries = [...previousEntries, ...cityGuides];
 
 const questions: Record<PlaceLocale, [string, string, string, string, string]> = {
   zh: ['导航地址是什么？', '从哪里走过去？', '到场后先看什么？', '开放和门票怎么安排？', '这处景点有什么历史？'],
@@ -17,9 +20,9 @@ export const surroundingsPlaces: Place[] = entries.map(place => ({
   photo: `/places/${place.slug}.jpg`,
   photoSource: place.photoSource,
   photographer: place.photographer,
-  photoLicense: place.photoLicense,
+  photoLicense: 'photoLicense' in place ? place.photoLicense : undefined,
   source: place.source,
-  map: `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${place.text.en.name}, ${place.address}`)}`,
+  map: ('map' in place ? place.map : undefined) ?? `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${place.text.en.name}, ${place.address}`)}`,
   text: localize<Place['text'][PlaceLocale]>(locale => {
     const content = place.text[locale];
     const answers = [place.address, content.arrival, content.focus, content.admission, content.history];
@@ -40,7 +43,7 @@ export const surroundingsVisits = Object.fromEntries(entries.map(place => [
     website: place.website,
     text: localize<[string | null, string, string]>(locale => {
       const content = place.text[locale];
-      return [place.operator ? content.name : null, content.arrival, content.admission];
+      return ['manager' in place ? place.manager?.[locale] ?? null : 'operator' in place && place.operator ? content.name : null, content.arrival, content.admission];
     }),
   },
 ]));
@@ -50,3 +53,8 @@ for (const { slug, nearby } of entries) {
   (surroundingsLinks[slug] ??= []).push(nearby);
   (surroundingsLinks[nearby] ??= []).push(slug);
 }
+
+export const cityGuideSlugs = new Set(cityGuides.map(({ slug }) => slug));
+
+export const cityGuideDetails = Object.fromEntries(cityGuides.map(place => [place.slug, place])) as
+  Record<string, (typeof cityGuides)[number] | undefined>;

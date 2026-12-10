@@ -11,7 +11,9 @@ import { aboutTitle, nearbyAbout } from '@/lib/nearby-about';
 import { itineraryLabels, nearbyItineraries } from '@/lib/nearby-itineraries';
 import { guideLabels, nearbyGuides, venueReviews } from '@/lib/nearby-guide-details';
 import { nearbyAccess } from '@/lib/nearby-access';
+import { legacyVisit } from '@/lib/kyiv-legacy-visit';
 import { visitDetails, visitLabels } from '@/lib/place-visit';
+import { SITE } from '@/lib/seo';
 import { pageMetadata, ui } from '@/lib/place-ui';
 
 export function generateStaticParams() { return places.map(p=>({slug:p.slug})); }
@@ -50,7 +52,8 @@ export default async function PlacePage({params}:{params:Params}) {
      new Intl.ListFormat(locale).format(nearbyNames),
    ]);
  }
- const siteOperator = nearbyOperators[slug];
+ const legacy = legacyVisit(slug, locale);
+ const siteOperator = nearbyOperators[slug] ?? legacy?.operator;
  const manager = siteOperator?.names[locale] ?? details?.text[locale][0];
  if (visitorData) {
    const labels = visitorSections[locale];
@@ -61,6 +64,32 @@ export default async function PlacePage({params}:{params:Params}) {
  const visitSteps = [...new Set([details?.text[locale][1], t.visit].filter((step): step is string => Boolean(step)))];
  const [information, address, operator, arrival, tickets, website] = visitLabels[locale];
  const faq={'@context':'https://schema.org','@type':'FAQPage',mainEntity:questions.map(([q,a])=>({'@type':'Question',name:q,acceptedAnswer:{'@type':'Answer',text:a}}))};
+ const localeBase = `${SITE.baseUrl}/${locale}`;
+ const placeUrl = `${localeBase}/places/${slug}`;
+ const locationAddress = localizedAddress ?? details?.address ?? legacy?.address ?? accessText?.[0];
+ const structuredData = {
+   '@context': 'https://schema.org',
+   '@graph': [
+     {
+       '@type': 'TouristAttraction',
+       '@id': `${placeUrl}#attraction`,
+       name: t.name,
+       description: t.description,
+       url: placeUrl,
+       image: `${SITE.baseUrl}${p.photo}`,
+       hasMap: p.map,
+       ...(locationAddress && { address: locationAddress }),
+     },
+     {
+       '@type': 'BreadcrumbList',
+       itemListElement: [
+         { '@type': 'ListItem', position: 1, name: labels.home, item: localeBase },
+         { '@type': 'ListItem', position: 2, name: labels.index, item: `${localeBase}/places` },
+         { '@type': 'ListItem', position: 3, name: t.name, item: placeUrl },
+       ],
+     },
+   ],
+ };
  const sources = (<section className="text-sm"><p><a className="underline" href={p.source} target="_blank" rel="noopener noreferrer">{labels.sources}: {(p.source.includes('philarmonia.com.ua') || p.source.includes('pinchukartcentre.org')) ? t.name : p.source.includes('/trips/') ? 'Kyiv city route' : (p.source.includes('vm.ukma.edu.ua') || p.source.includes('kyivhistorymuseum.org.ua') || p.source.includes('apteka-museum.com') || p.source.includes('nmiu.org') || p.source.includes('onestreet.kiev.ua')) ? t.name : (p.source.includes('visitkyiv.com') || p.source.includes('app.visit.kyiv.ua')) ? 'Visit Kyiv' : p.source.includes('unesco.org') ? 'UNESCO' : p.source.includes('kplavra.kyiv.ua') ? 'Kyiv-Pechersk Lavra National Preserve' : p.source.includes('travels.in.ua') ? 'Travels in Ukraine' : p.source.includes('knuba.edu.ua') ? 'Kyiv National University of Construction and Architecture' : 'Kyiv city guide'}</a>{p.extraSource && <> · <a className="underline" href={p.extraSource} target="_blank" rel="noopener noreferrer">{p.extraSource.includes('visitkyiv.com') ? 'Visit Kyiv' : p.extraSource.includes('khanenko.museum') ? 'Khanenko Museum' : p.extraSource.includes('opera.com.ua') ? 'National Opera of Ukraine' : p.extraSource.includes('warmuseum.kyiv.ua') ? 'National Museum of the History of Ukraine in the Second World War' : p.extraSource.includes('/trips/') ? 'Kyiv city route' : 'Kyiv city guide'}</a></>}</p><p className="mt-2">{labels.photo}: <a className="underline" href={p.photoSource} target="_blank" rel="noopener noreferrer">{p.photographer}</a>{p.slug !== 'pinchuk-art-centre' && p.photographer !== 'Visit Kyiv' && p.photographer !== 'Kyiv City Guide' && p.photographer !== 'Travels in Ukraine' && <> · {!p.photoLicense && <>{labels.edited} · </>}<a className="underline" href={p.photoLicense ?? (p.photoSource.includes("unsplash.com") ? "https://unsplash.com/license" : "https://www.pexels.com/license/")}>{p.photoLicense ? (p.photoLicense.includes("/by-sa/") ? (p.photoLicense.includes("/3.0/") ? "CC BY-SA 3.0" : "CC BY-SA 4.0") : "CC BY 4.0") : p.photoSource.includes("unsplash.com") ? "Unsplash License" : "Pexels License"}</a></>}</p></section>);
  return <><Header/><main><div className="relative min-h-[420px] flex items-end px-6 pb-14 pt-28 text-white" style={{background:'#24313e'}}><img src={p.photo} alt={t.name} className="absolute inset-0 w-full h-full object-cover opacity-50" style={{objectFit:['kyiv-founders-monument','berestove-church','shevchenko-park','national-opera'].includes(p.slug) ? 'contain' : 'cover',objectPosition:p.slug === 'volodymyrska-hill' ? 'center 40%' : p.slug === 'kyiv-funicular' ? 'center 53%' : ['sophia-square','trinity-gate-church'].includes(p.slug) ? 'center 30%' : p.slug === 'trukhaniv-island' ? 'center 40%' : ['motherland-monument','sophia-bell-tower'].includes(p.slug) ? 'center 25%' : ['golden-gate','volodymyr-monument'].includes(p.slug) ? 'center 0%' : 'center 72%'}}/><div className="relative max-w-5xl w-full mx-auto"><p className="mb-3"><a href={`/${locale}`}>{labels.home}</a> › <a href={`/${locale}/places`}>{labels.index}</a></p><h1 className="font-display text-4xl sm:text-5xl font-semibold [overflow-wrap:anywhere]">{t.name}</h1><p className="mt-4 max-w-2xl">{t.description}</p>{(review || expandedRating) ? <a className="inline-block mt-2 underline" href="#visitor-reviews">Tripadvisor {(review ?? expandedRating)?.score}/5 ({(review ?? expandedRating)?.count})</a> : visitorData && <a className="inline-block mt-2 underline" href="#visitor-reviews">{visitorSections[locale].reviewLink}</a>}
  {heroHours ? <p className="mt-2">{heroHours}</p> : visitorData && <a className="block mt-2 underline" href="#visitor-hours">{hoursLabel}</a>}<a href={p.map} className="inline-block mt-4 underline" target="_blank" rel="noopener noreferrer">{mapLabel}</a></div></div>
@@ -81,10 +110,23 @@ export default async function PlacePage({params}:{params:Params}) {
      {details && <p><strong>{expandedLabels.visiting}</strong>{' · '}{details.text[locale][2]}</p>}
    </section>
  )}
- {about && !photoTip && (
+ {(about || manager) && !photoTip && (
    <section className="rounded-xl p-6" style={{ background: 'var(--bg-secondary)' }}>
      <h2 className="font-display text-2xl font-semibold mb-4">{aboutTitle[locale]}</h2>
-     <p className="leading-relaxed">{about}</p>
+     {manager && <p className="mb-3"><strong>{expandedLabels.management}</strong>{' · '}
+       {siteOperator ? <a className="underline" href={siteOperator.source}>{manager}</a> : manager}
+     </p>}
+     <p className="leading-relaxed">{about ?? t.history}</p>
+   </section>
+ )}
+ {legacy && !access && !details && (
+   <section>
+     <h2 className="font-display text-2xl font-semibold mb-4">{information}</h2>
+     <dl className="grid gap-4">
+       <div><dt className="font-semibold">{address}</dt><dd>{legacy.address}</dd></div>
+       <div><dt className="font-semibold">{arrival}</dt><dd>{legacy.arrival}</dd></div>
+       <div><dt className="font-semibold">{tickets}</dt><dd><a className="underline" href={siteOperator?.source ?? p.source}>{website}</a></dd></div>
+     </dl>
    </section>
  )}
  {access && accessText && (
@@ -137,9 +179,10 @@ export default async function PlacePage({params}:{params:Params}) {
  {!review && (
    <section className="space-y-4" id="visitor-reviews">
      <h2 className="font-display text-2xl font-semibold">{reviewsLabel}</h2>
-     <a className="underline" href={p.map} target="_blank" rel="noopener noreferrer">
-       {{ uk: 'Відгуки на Google Maps', ru: 'Отзывы на Google Maps', en: 'Reviews on Google Maps', zh: '在 Google 地图查看游客评价' }[locale]}
+     <a className="underline" href={expandedRating?.url ?? p.map} target="_blank" rel="noopener noreferrer">
+       {expandedRating ? `Tripadvisor ${expandedRating.score}/5 (${expandedRating.count})` : { uk: 'Відгуки на Google Maps', ru: 'Отзывы на Google Maps', en: 'Reviews on Google Maps', zh: '在 Google 地图查看游客评价' }[locale]}
      </a>
+     {expandedRating?.checked && <p className="text-sm">{labels.checked}{' · '}<time dateTime={expandedRating.checked}>{expandedRating.checked}</time></p>}
    </section>
  )}
  {review && extras && (
@@ -198,5 +241,5 @@ export default async function PlacePage({params}:{params:Params}) {
        <span key={stop}>{index > 0 && ' · '}<a className="underline" href={`/${locale}/places/${stop}`}>{getPlace(stop)?.text[locale].name}</a></span>
      ))}
    </p>
- )}<a className="inline-block mt-4 underline" href={p.map} target="_blank" rel="noopener noreferrer">{mapLabel}</a></section><section><h2 className="font-display text-2xl font-semibold mb-4">{labels.faq}</h2><div className="space-y-4">{questions.map(([q,a])=><div key={q}><h3 className="font-semibold">{q}</h3><p>{a}</p></div>)}</div></section>{sources}</div></article>}</main><Footer/><script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(faq).replace(/</g,'\\u003c')}}/></>;
+ )}<a className="inline-block mt-4 underline" href={p.map} target="_blank" rel="noopener noreferrer">{mapLabel}</a></section><section><h2 className="font-display text-2xl font-semibold mb-4">{labels.faq}</h2><div className="space-y-4">{questions.map(([q,a])=><div key={q}><h3 className="font-semibold">{q}</h3><p>{a}</p></div>)}</div></section>{sources}</div></article>}</main><Footer/><script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(faq).replace(/</g,'\\u003c')}}/><script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData).replace(/</g, '\\u003c') }}/></>;
 }
