@@ -1,6 +1,9 @@
 import type { Place, PlaceLocale } from './places';
 import previousEntries from './kyiv-surroundings-data.json';
-import cityGuides from './kyiv-city-guides.json';
+import centralGuides from './kyiv-city-guides.json';
+import northGuides from './kyiv-north-guides.json';
+
+export const cityGuides = [...centralGuides, ...northGuides];
 
 const entries = [...previousEntries, ...cityGuides];
 

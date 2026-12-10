@@ -1,0 +1,1692 @@
+[
+  {
+    "slug": "petro-sahaidachny-street",
+    "address": "Petra Sahaidachnoho Street, Kyiv",
+    "source": "https://app.visit.kyiv.ua/en/locations/petro-sahaidachny-street/",
+    "photoSource": "https://travels.in.ua/uk-UA/object/126",
+    "photographer": "Travels in Ukraine",
+    "website": "https://app.visit.kyiv.ua/en/locations/petro-sahaidachny-street/",
+    "nearby": "river-station",
+    "map": "https://www.google.com/maps/search/?api=1&query=%D0%B2%D1%83%D0%BB%D0%B8%D1%86%D1%8F%20%D0%9F%D0%B5%D1%82%D1%80%D0%B0%20%D0%A1%D0%B0%D0%B3%D0%B0%D0%B9%D0%B4%D0%B0%D1%87%D0%BD%D0%BE%D0%B3%D0%BE%2C%20%D0%9F%D0%BE%D0%B4%D1%96%D0%BB%2C%20%D0%9A%D0%B8%D1%97%D0%B2",
+    "manager": {
+      "zh": "波迪尔区市政道路养护局（道路养护）",
+      "en": "Podil District Municipal Road Maintenance Enterprise (road upkeep)",
+      "uk": "КП ШЕУ Подільського району (утримання дороги)",
+      "ru": "КП ШЭУ Подольского района (содержание дороги)"
+    },
+    "managementSource": "https://podil.kyivcity.gov.ua/news/trivae-remont-dorig-ta-vulits-v-podilskomu-rayoni-foto-174",
+    "kind": "outdoor",
+    "visitType": "outdoor",
+    "area": "podil",
+    "text": {
+      "zh": {
+        "name": "萨海达奇内街",
+        "history": "老街连接邮政广场和契约广场，历史上是通往上城道路的一段。",
+        "focus": "从邮政广场向契约广场走，在路口斜拍转角街屋，沿途留意不同年代的店面。",
+        "arrival": "搭地铁到邮政广场站，按本页地图步行或接驳至景点。",
+        "admission": "白天安排步行，按当天现场标示选择可通行的入口。 公共区域免费步行。",
+        "hours": "白天安排步行，按当天现场标示选择可通行的入口。",
+        "price": "公共区域免费步行。"
+      },
+      "en": {
+        "name": "Petro Sahaidachny Street",
+        "history": "The street links Poshtova and Kontraktova squares and once formed part of a longer ascent to Upper Town.",
+        "focus": "Walk from Poshtova to Kontraktova Square. Frame corner buildings diagonally from crossings and compare storefronts along the street.",
+        "arrival": "Take the metro to Poshtova Ploshcha, then follow the place pin on foot or by surface transit.",
+        "admission": "Plan a daylight visit using the open public approaches. Access to the public area is free.",
+        "hours": "Plan a daylight visit using the open public approaches.",
+        "price": "Access to the public area is free."
+      },
+      "uk": {
+        "name": "Вулиця Петра Сагайдачного",
+        "history": "Вулиця сполучає Поштову й Контрактову площі та колись була частиною шляху до Верхнього міста.",
+        "focus": "Ідіть від Поштової до Контрактової. З переходів знімайте наріжні будинки навскіс і порівнюйте вітрини.",
+        "arrival": "Їдьте метро до станції «Поштова площа», а далі за позначкою пішки або наземним транспортом.",
+        "admission": "Плануйте прогулянку у світлу пору та користуйтеся відкритими підходами. Прохід громадською територією безкоштовний.",
+        "hours": "Плануйте прогулянку у світлу пору та користуйтеся відкритими підходами.",
+        "price": "Прохід громадською територією безкоштовний."
+      },
+      "ru": {
+        "name": "Улица Петра Сагайдачного",
+        "history": "Улица соединяет Почтовую и Контрактовую площади и когда-то была частью пути в Верхний город.",
+        "focus": "Идите от Почтовой площади к Контрактовой. С переходов снимайте угловые дома по диагонали и сравнивайте витрины.",
+        "arrival": "Доезжайте до метро «Почтовая площадь», затем следуйте по отметке пешком или наземным транспортом.",
+        "admission": "Гуляйте днём и пользуйтесь открытыми подходами. Проход по общественной территории бесплатный.",
+        "hours": "Гуляйте днём и пользуйтесь открытыми подходами.",
+        "price": "Проход по общественной территории бесплатный."
+      }
+    }
+  },
+  {
+    "slug": "cross-exaltation-church",
+    "address": "1 Vozdvyzhenska Street, Kyiv",
+    "source": "https://app.visit.kyiv.ua/en/locations/cross-exaltation-church/",
+    "photoSource": "https://app.visit.kyiv.ua/en/locations/cross-exaltation-church/",
+    "photographer": "Visit Kyiv",
+    "website": "https://krest-podol.church.ua/kontakty/",
+    "nearby": "zamkova-hora",
+    "map": "https://maps.app.goo.gl/4fScWwwsg1GiSFbE8",
+    "manager": {
+      "zh": "波迪尔举扬圣架教堂堂区（乌克兰正教会 UOC）",
+      "en": "Podil Cross Exaltation Parish, Ukrainian Orthodox Church",
+      "uk": "Хрестовоздвиженська парафія Української православної церкви",
+      "ru": "Крестовоздвиженский приход Украинской православной церкви"
+    },
+    "managementSource": "https://krest-podol.church.ua/kontakty/",
+    "kind": "worship",
+    "visitType": "worship",
+    "area": "podil",
+    "text": {
+      "zh": {
+        "name": "波迪尔举扬圣架教堂",
+        "history": "木教堂毁于 1811 年大火，石造教堂按安德里·梅伦斯基的设计分期建成。",
+        "focus": "从上瓦尔街拐进沃兹德维任斯卡街，在路口抬头看钟楼与坡地住宅。",
+        "arrival": "搭地铁到契约广场站，按本页地图步行或接驳至景点。",
+        "admission": "开放按堂区或会堂公布的礼拜与访问安排。 跟随堂区或会堂的访客安排。",
+        "hours": "开放按堂区或会堂公布的礼拜与访问安排。",
+        "price": "跟随堂区或会堂的访客安排。"
+      },
+      "en": {
+        "name": "Cross Exaltation Church",
+        "history": "The wooden church burned in the 1811 fire. The stone church rose in stages from Andrii Melenskyi’s design.",
+        "focus": "Turn off Verkhnii Val into Vozdvyzhenska and look up from the corner to frame the tower with the hillside houses.",
+        "arrival": "Take the metro to Kontraktova Ploshcha, then follow the place pin on foot or by surface transit.",
+        "admission": "Entry follows the congregation’s service and visitor schedule. Follow the congregation’s visitor arrangements.",
+        "hours": "Entry follows the congregation’s service and visitor schedule.",
+        "price": "Follow the congregation’s visitor arrangements."
+      },
+      "uk": {
+        "name": "Хрестовоздвиженська церква",
+        "history": "Дерев’яний храм згорів під час пожежі 1811 року. Мурований звели поетапно за проєктом Андрія Меленського.",
+        "focus": "З Верхнього Валу зверніть на Воздвиженську й з наріжжя подивіться на дзвіницю на тлі будинків схилу.",
+        "arrival": "Їдьте метро до станції «Контрактова площа», а далі за позначкою пішки або наземним транспортом.",
+        "admission": "Вхід — за розкладом богослужінь і відвідувань громади. Дотримуйтеся правил відвідування громади.",
+        "hours": "Вхід — за розкладом богослужінь і відвідувань громади.",
+        "price": "Дотримуйтеся правил відвідування громади."
+      },
+      "ru": {
+        "name": "Крестовоздвиженская церковь",
+        "history": "Деревянный храм сгорел в 1811 году. Каменный строили поэтапно по проекту Андрея Меленского.",
+        "focus": "С Верхнего Вала сверните на Воздвиженскую и с угла рассмотрите колокольню на фоне домов на склоне.",
+        "arrival": "Доезжайте до метро «Контрактовая площадь», затем следуйте по отметке пешком или наземным транспортом.",
+        "admission": "Вход по расписанию богослужений и посещений общины. Следуйте правилам посещения общины.",
+        "hours": "Вход по расписанию богослужений и посещений общины.",
+        "price": "Следуйте правилам посещения общины."
+      }
+    }
+  },
+  {
+    "slug": "museum-the-house-of-the-kyiv-voyt",
+    "address": "6/8 Kostiantynivska Street, Kyiv",
+    "source": "https://app.visit.kyiv.ua/en/locations/museum-the-house-of-the-kyiv-voyt/",
+    "photoSource": "https://app.visit.kyiv.ua/en/locations/museum-the-house-of-the-kyiv-voyt/",
+    "photographer": "Visit Kyiv",
+    "website": "https://doks.kyivcity.gov.ua/events/muzei-ta-ekskursii",
+    "nearby": "hostynnyi-dvir",
+    "map": "https://maps.app.goo.gl/H4ecHyTJGjeroDmY6",
+    "manager": {
+      "zh": "古基辅国家历史建筑保护区",
+      "en": "Ancient Kyiv State Historical and Architectural Reserve",
+      "uk": "Державний історико-архітектурний заповідник «Стародавній Київ»",
+      "ru": "Государственный историко-архитектурный заповедник «Древний Киев»"
+    },
+    "managementSource": "https://doks.kyivcity.gov.ua/events/muzei-ta-ekskursii",
+    "kind": "venue",
+    "visitType": "venue",
+    "area": "podil",
+    "text": {
+      "zh": {
+        "name": "基辅市长石屋博物馆",
+        "history": "这座波迪尔石屋始建于 18 世纪末，厚墙、抬高的底层和室内砖拱反映老城住宅的构造。",
+        "focus": "在契约广场附近找科斯蒂安蒂尼夫斯卡街 6 号，从人行道拍下底层窗位，入馆前查看保护区公告。",
+        "arrival": "搭地铁到契约广场站，按本页地图步行或接驳至景点。",
+        "admission": "出发前查看馆方当期展览或活动的开放安排。 门票或预约以当前展览和活动公告为准。",
+        "hours": "出发前查看馆方当期展览或活动的开放安排。",
+        "price": "门票或预约以当前展览和活动公告为准。"
+      },
+      "en": {
+        "name": "House of the Kyiv Voyt Museum",
+        "history": "The late-eighteenth-century Podil house preserves thick walls, a raised basement and interior vaulting typical of early masonry dwellings.",
+        "focus": "Find number 6 just off Kontraktova Square. Photograph the basement windows from the pavement and consult the reserve before entering.",
+        "arrival": "Take the metro to Kontraktova Ploshcha, then follow the place pin on foot or by surface transit.",
+        "admission": "Check visitor hours for the current exhibition or event before leaving. See the current exhibition or event listing for tickets or reservations.",
+        "hours": "Check visitor hours for the current exhibition or event before leaving.",
+        "price": "See the current exhibition or event listing for tickets or reservations."
+      },
+      "uk": {
+        "name": "Музей «Кам’яниця київського війта»",
+        "history": "Кам’яниця кінця XVIII століття зберегла товсті стіни, високий підвал і склепіння старого житла.",
+        "focus": "Знайдіть будинок № 6 біля Контрактової. З тротуару зніміть вікна підвалу, а перед входом подивіться оголошення заповідника.",
+        "arrival": "Їдьте метро до станції «Контрактова площа», а далі за позначкою пішки або наземним транспортом.",
+        "admission": "Перед виходом звірте години обраної виставки або події. Квитки або бронювання — за оголошенням виставки чи події.",
+        "hours": "Перед виходом звірте години обраної виставки або події.",
+        "price": "Квитки або бронювання — за оголошенням виставки чи події."
+      },
+      "ru": {
+        "name": "Музей «Каменица киевского войта»",
+        "history": "Каменица конца XVIII века сохранила толстые стены, высокий подвал и своды старого жилого дома.",
+        "focus": "Найдите дом № 6 у Контрактовой. С тротуара снимите окна подвала, а перед входом проверьте объявления заповедника.",
+        "arrival": "Доезжайте до метро «Контрактовая площадь», затем следуйте по отметке пешком или наземным транспортом.",
+        "admission": "Перед выходом сверьте часы выбранной выставки или события. Билеты или бронирование — по объявлению выставки либо события.",
+        "hours": "Перед выходом сверьте часы выбранной выставки или события.",
+        "price": "Билеты или бронирование — по объявлению выставки либо события."
+      }
+    }
+  },
+  {
+    "slug": "st-nicholas-pritiska-church",
+    "address": "5 Khoryva Street, Kyiv",
+    "source": "https://app.visit.kyiv.ua/en/locations/st-nicholas-pritiska-church/",
+    "photoSource": "https://app.visit.kyiv.ua/en/locations/st-nicholas-pritiska-church/",
+    "photographer": "Visit Kyiv",
+    "website": "https://app.visit.kyiv.ua/en/locations/st-nicholas-pritiska-church/",
+    "nearby": "florivskyi-monastery",
+    "map": "https://maps.app.goo.gl/qWwkdNsyuHmfDkij8",
+    "manager": {
+      "zh": "乌克兰正教会（OCU，堂区使用）",
+      "en": "Orthodox Church of Ukraine (parish use)",
+      "uk": "Православна церква України (парафіяльне користування)",
+      "ru": "Православная церковь Украины (приходское пользование)"
+    },
+    "managementSource": "https://vechirniy.kyiv.ua/news/117332/",
+    "kind": "worship",
+    "visitType": "worship",
+    "area": "podil",
+    "text": {
+      "zh": {
+        "name": "普里蒂斯卡圣尼古拉教堂",
+        "history": "这座历史教堂以单穹顶、十字平面和厚实的白墙表现乌克兰巴洛克的外部比例。",
+        "focus": "从霍里瓦街与普里蒂斯科－米基利斯卡街交会处斜看教堂，留意钟楼与主殿间的形体变化。",
+        "arrival": "搭地铁到契约广场站，按本页地图步行或接驳至景点。",
+        "admission": "开放按堂区或会堂公布的礼拜与访问安排。 跟随堂区或会堂的访客安排。",
+        "hours": "开放按堂区或会堂公布的礼拜与访问安排。",
+        "price": "跟随堂区或会堂的访客安排。"
+      },
+      "en": {
+        "name": "Saint Nicholas Prytyska Church",
+        "history": "A single dome, cross-shaped plan and thick white walls give the historic church its Ukrainian Baroque proportions.",
+        "focus": "Look diagonally from the junction of Khoryva and Prytysko-Mykilska to pick out the tower and the main body of the church.",
+        "arrival": "Take the metro to Kontraktova Ploshcha, then follow the place pin on foot or by surface transit.",
+        "admission": "Entry follows the congregation’s service and visitor schedule. Follow the congregation’s visitor arrangements.",
+        "hours": "Entry follows the congregation’s service and visitor schedule.",
+        "price": "Follow the congregation’s visitor arrangements."
+      },
+      "uk": {
+        "name": "Церква Миколи Притиска",
+        "history": "Одна баня, хрещатий план і масивні білі стіни формують барокові пропорції храму.",
+        "focus": "Від перехрестя Хорива й Притисько-Микільської погляньте навскіс на дзвіницю та головний об’єм церкви.",
+        "arrival": "Їдьте метро до станції «Контрактова площа», а далі за позначкою пішки або наземним транспортом.",
+        "admission": "Вхід — за розкладом богослужінь і відвідувань громади. Дотримуйтеся правил відвідування громади.",
+        "hours": "Вхід — за розкладом богослужінь і відвідувань громади.",
+        "price": "Дотримуйтеся правил відвідування громади."
+      },
+      "ru": {
+        "name": "Церковь Николы Притиска",
+        "history": "Один купол, крестообразный план и массивные белые стены формируют барочные пропорции храма.",
+        "focus": "С перекрёстка Хорива и Притиско-Никольской посмотрите по диагонали на колокольню и основной объём церкви.",
+        "arrival": "Доезжайте до метро «Контрактовая площадь», затем следуйте по отметке пешком или наземным транспортом.",
+        "admission": "Вход по расписанию богослужений и посещений общины. Следуйте правилам посещения общины.",
+        "hours": "Вход по расписанию богослужений и посещений общины.",
+        "price": "Следуйте правилам посещения общины."
+      }
+    }
+  },
+  {
+    "slug": "saints-constantine-and-helen-church",
+    "address": "6/8 Shchekavytska Street, Kyiv",
+    "source": "https://app.visit.kyiv.ua/en/locations/saints-constantine-and-helen-church/",
+    "photoSource": "https://app.visit.kyiv.ua/en/locations/saints-constantine-and-helen-church/",
+    "photographer": "Visit Kyiv",
+    "website": "https://app.visit.kyiv.ua/en/locations/saints-constantine-and-helen-church/",
+    "nearby": "podil-synagogue",
+    "map": "https://maps.app.goo.gl/cQDQzYUg8zChGi4M6",
+    "manager": null,
+    "managementSource": null,
+    "kind": "worship",
+    "visitType": "worship",
+    "area": "podil",
+    "text": {
+      "zh": {
+        "name": "君士坦丁与海伦教堂",
+        "history": "这里曾有主殿、钟楼和冬天使用的食堂教堂。旧宗教建筑群历经火灾和后来的拆除。",
+        "focus": "站在谢卡维茨卡街的人行道上看现存建筑，按教堂入口张贴的安排入内。",
+        "arrival": "搭地铁到契约广场站，按本页地图步行或接驳至景点。",
+        "admission": "开放按堂区或会堂公布的礼拜与访问安排。 跟随堂区或会堂的访客安排。",
+        "hours": "开放按堂区或会堂公布的礼拜与访问安排。",
+        "price": "跟随堂区或会堂的访客安排。"
+      },
+      "en": {
+        "name": "Saints Constantine and Helen Church",
+        "history": "The former complex included a main church, a bell tower and a heated refectory church. Fire and later demolition altered the ensemble.",
+        "focus": "View the surviving building from the pavement on Shchekavytska and follow the notices at the church entrance for access.",
+        "arrival": "Take the metro to Kontraktova Ploshcha, then follow the place pin on foot or by surface transit.",
+        "admission": "Entry follows the congregation’s service and visitor schedule. Follow the congregation’s visitor arrangements.",
+        "hours": "Entry follows the congregation’s service and visitor schedule.",
+        "price": "Follow the congregation’s visitor arrangements."
+      },
+      "uk": {
+        "name": "Церква Костянтина та Єлени",
+        "history": "До колишнього ансамблю належали головний храм, дзвіниця й тепла трапезна церква. Пожежа та пізніше знесення змінили комплекс.",
+        "focus": "Огляньте збережену споруду з тротуару Щекавицької, а для входу дотримуйтеся оголошень біля храму.",
+        "arrival": "Їдьте метро до станції «Контрактова площа», а далі за позначкою пішки або наземним транспортом.",
+        "admission": "Вхід — за розкладом богослужінь і відвідувань громади. Дотримуйтеся правил відвідування громади.",
+        "hours": "Вхід — за розкладом богослужінь і відвідувань громади.",
+        "price": "Дотримуйтеся правил відвідування громади."
+      },
+      "ru": {
+        "name": "Церковь Константина и Елены",
+        "history": "В ансамбль входили главный храм, колокольня и тёплая трапезная церковь. Пожар и последующий снос изменили комплекс.",
+        "focus": "Осмотрите сохранившееся здание с тротуара Щекавицкой, а для входа следуйте объявлениям у храма.",
+        "arrival": "Доезжайте до метро «Контрактовая площадь», затем следуйте по отметке пешком или наземным транспортом.",
+        "admission": "Вход по расписанию богослужений и посещений общины. Следуйте правилам посещения общины.",
+        "hours": "Вход по расписанию богослужений и посещений общины.",
+        "price": "Следуйте правилам посещения общины."
+      }
+    }
+  },
+  {
+    "slug": "church-of-the-nativity-of-christ",
+    "address": "2 Poshtova Square, Kyiv",
+    "source": "https://app.visit.kyiv.ua/en/locations/church-of-the-nativity-of-christ/",
+    "photoSource": "https://app.visit.kyiv.ua/en/locations/church-of-the-nativity-of-christ/",
+    "photographer": "Visit Kyiv",
+    "website": "https://app.visit.kyiv.ua/en/locations/church-of-the-nativity-of-christ/",
+    "nearby": "river-station",
+    "map": "https://maps.app.goo.gl/wDBiQDMwU5v21ttGA",
+    "manager": {
+      "zh": "乌克兰正教会（OCU，堂区使用）",
+      "en": "Orthodox Church of Ukraine (parish use)",
+      "uk": "Православна церква України (парафіяльне користування)",
+      "ru": "Православная церковь Украины (приходское пользование)"
+    },
+    "managementSource": "https://vechirniy.kyiv.ua/news/117332/",
+    "kind": "worship",
+    "visitType": "worship",
+    "area": "podil",
+    "text": {
+      "zh": {
+        "name": "基督降生教堂",
+        "history": "1861 年，舍甫琴科灵柩运往卡尼夫途中曾停在这里。现存教堂于 21 世纪初按古典主义形式重建。",
+        "focus": "从邮政广场站出来先辨认柱廊和圆顶，站在广场侧拍整座外观，避开礼拜进出人流。",
+        "arrival": "搭地铁到邮政广场站，按本页地图步行或接驳至景点。",
+        "admission": "开放按堂区或会堂公布的礼拜与访问安排。 跟随堂区或会堂的访客安排。",
+        "hours": "开放按堂区或会堂公布的礼拜与访问安排。",
+        "price": "跟随堂区或会堂的访客安排。"
+      },
+      "en": {
+        "name": "Church of the Nativity of Christ",
+        "history": "Shevchenko’s coffin rested here in 1861 en route to Kaniv. The church was rebuilt in its classical form in the early twenty-first century.",
+        "focus": "Find the portico and dome as you leave the metro. Frame the whole church from the square, keeping the entrance clear for worshippers.",
+        "arrival": "Take the metro to Poshtova Ploshcha, then follow the place pin on foot or by surface transit.",
+        "admission": "Entry follows the congregation’s service and visitor schedule. Follow the congregation’s visitor arrangements.",
+        "hours": "Entry follows the congregation’s service and visitor schedule.",
+        "price": "Follow the congregation’s visitor arrangements."
+      },
+      "uk": {
+        "name": "Церква Різдва Христового",
+        "history": "У 1861 році тут зупинялася домовина Шевченка дорогою до Канева. На початку XXI століття храм відбудували в класичних формах.",
+        "focus": "Вийшовши з метро, знайдіть портик і баню. З площі зніміть увесь храм, залишаючи вхід вільним для вірян.",
+        "arrival": "Їдьте метро до станції «Поштова площа», а далі за позначкою пішки або наземним транспортом.",
+        "admission": "Вхід — за розкладом богослужінь і відвідувань громади. Дотримуйтеся правил відвідування громади.",
+        "hours": "Вхід — за розкладом богослужінь і відвідувань громади.",
+        "price": "Дотримуйтеся правил відвідування громади."
+      },
+      "ru": {
+        "name": "Церковь Рождества Христова",
+        "history": "В 1861 году здесь останавливался гроб Шевченко по пути в Канев. Храм восстановили в классических формах в начале XXI века.",
+        "focus": "Выйдя из метро, найдите портик и купол. С площади снимите весь храм, оставляя вход свободным для прихожан.",
+        "arrival": "Доезжайте до метро «Почтовая площадь», затем следуйте по отметке пешком или наземным транспортом.",
+        "admission": "Вход по расписанию богослужений и посещений общины. Следуйте правилам посещения общины.",
+        "hours": "Вход по расписанию богослужений и посещений общины.",
+        "price": "Следуйте правилам посещения общины."
+      }
+    }
+  },
+  {
+    "slug": "brodsky-mill",
+    "address": "13 Borychiv Descent, Kyiv",
+    "source": "https://app.visit.kyiv.ua/en/locations/brodsky-mill/",
+    "photoSource": "https://app.visit.kyiv.ua/en/locations/brodsky-mill/",
+    "photographer": "Visit Kyiv",
+    "website": "https://app.visit.kyiv.ua/en/locations/brodsky-mill/",
+    "nearby": "river-station",
+    "map": "https://maps.app.goo.gl/uP3HLCmC2Sw8HKj4A",
+    "manager": {
+      "zh": "智者雅罗斯拉夫乌克兰国家图书馆（馆藏使用）",
+      "en": "Yaroslav the Wise National Library of Ukraine (repository use)",
+      "uk": "Національна бібліотека України імені Ярослава Мудрого (книгосховище)",
+      "ru": "Национальная библиотека Украины имени Ярослава Мудрого (книгохранилище)"
+    },
+    "managementSource": "https://app.visit.kyiv.ua/en/locations/brodsky-mill/",
+    "kind": "exterior",
+    "visitType": "exterior",
+    "area": "podil",
+    "text": {
+      "zh": {
+        "name": "布罗茨基面粉厂旧址",
+        "history": "现存红砖粮仓是面粉厂群的一部分，1907 年改建后的建筑如今存放国家图书馆藏书。",
+        "focus": "从广场朝博雷奇夫坡道方向抬头，找仓楼的垂直砖窗和轮廓。留在人行道上取景。",
+        "arrival": "搭地铁到邮政广场站，按本页地图步行或接驳至景点。",
+        "admission": "白天从公共人行道看外立面。 公共区域免费步行。",
+        "hours": "白天从公共人行道看外立面。",
+        "price": "公共区域免费步行。"
+      },
+      "en": {
+        "name": "Brodsky Mill",
+        "history": "The surviving brick grain elevator is part of the former mill. Rebuilt in 1907, the structure now holds national library collections.",
+        "focus": "Look up towards Borychiv Descent from the square for the elevator’s tall brick window bays and roofline. Photograph from the public pavement.",
+        "arrival": "Take the metro to Poshtova Ploshcha, then follow the place pin on foot or by surface transit.",
+        "admission": "See the exterior from public pavement in daylight. Access to the public area is free.",
+        "hours": "See the exterior from public pavement in daylight.",
+        "price": "Access to the public area is free."
+      },
+      "uk": {
+        "name": "Млин Бродського",
+        "history": "Збережений цегляний елеватор є частиною млина. Після перебудови 1907 року споруда дійшла до нас і нині слугує книгосховищем.",
+        "focus": "З площі погляньте в бік Боричевого узвозу на вертикальні вікна й силует елеватора. Знімайте з тротуару.",
+        "arrival": "Їдьте метро до станції «Поштова площа», а далі за позначкою пішки або наземним транспортом.",
+        "admission": "Оглядайте фасад удень з громадського тротуару. Прохід громадською територією безкоштовний.",
+        "hours": "Оглядайте фасад удень з громадського тротуару.",
+        "price": "Прохід громадською територією безкоштовний."
+      },
+      "ru": {
+        "name": "Мельница Бродского",
+        "history": "Сохранившийся кирпичный элеватор входит в бывший мельничный комплекс. Перестроенное в 1907 году здание служит книгохранилищем.",
+        "focus": "С площади посмотрите в сторону Боричева спуска на вертикальные окна и силуэт элеватора. Снимайте с тротуара.",
+        "arrival": "Доезжайте до метро «Почтовая площадь», затем следуйте по отметке пешком или наземным транспортом.",
+        "admission": "Осматривайте фасад днём с общественного тротуара. Проход по общественной территории бесплатный.",
+        "hours": "Осматривайте фасад днём с общественного тротуара.",
+        "price": "Проход по общественной территории бесплатный."
+      }
+    }
+  },
+  {
+    "slug": "kyiv-tram-central-power-station",
+    "address": "2 Naberezhne Highway, Kyiv",
+    "source": "https://app.visit.kyiv.ua/en/locations/kyiv-tram-central-power-station/",
+    "photoSource": "https://app.visit.kyiv.ua/en/locations/kyiv-tram-central-power-station/",
+    "photographer": "Visit Kyiv",
+    "website": "https://app.visit.kyiv.ua/en/locations/kyiv-tram-central-power-station/",
+    "nearby": "brodsky-mill",
+    "map": "https://maps.app.goo.gl/XyEb6xqF6xVdN7Tk7",
+    "manager": {
+      "zh": "基辅公共交通公司（馆舍使用）",
+      "en": "Kyivpastrans (building occupant)",
+      "uk": "КП «Київпастранс» (користувач будівлі)",
+      "ru": "КП «Киевпастранс» (пользователь здания)"
+    },
+    "managementSource": "https://app.visit.kyiv.ua/en/locations/kyiv-tram-central-power-station/",
+    "kind": "exterior",
+    "visitType": "exterior",
+    "area": "podil",
+    "text": {
+      "zh": {
+        "name": "基辅电车中央发电站旧址",
+        "history": "现存发电站在 20 世纪初为城市电车供电，由工程师弗拉基米尔·别兹斯梅尔特内设计，砖饰强调窗拱和檐线。",
+        "focus": "从邮政广场按地图走到公共街边，沿外墙看砖砌拱窗，和邻近面粉厂的高仓楼比较。",
+        "arrival": "搭地铁到邮政广场站，按本页地图步行或接驳至景点。",
+        "admission": "白天从公共人行道看外立面。 公共区域免费步行。",
+        "hours": "白天从公共人行道看外立面。",
+        "price": "公共区域免费步行。"
+      },
+      "en": {
+        "name": "Kyiv Tram Central Power Station",
+        "history": "Designed by Volodymyr Bezsmertnyi, the early-twentieth-century station powered Kyiv’s trams. Brickwork emphasises window arches and the cornice.",
+        "focus": "Use the map from Poshtova Square and study the brick arches from the public street. Compare the façade with the taller mill elevator nearby.",
+        "arrival": "Take the metro to Poshtova Ploshcha, then follow the place pin on foot or by surface transit.",
+        "admission": "See the exterior from public pavement in daylight. Access to the public area is free.",
+        "hours": "See the exterior from public pavement in daylight.",
+        "price": "Access to the public area is free."
+      },
+      "uk": {
+        "name": "Центральна електростанція київського трамвая",
+        "history": "На початку XX століття станція за проєктом Володимира Безсмертного живила трамваї. Цегляний декор підкреслює арки й карниз.",
+        "focus": "Від Поштової йдіть за картою до відкритої вулиці. Зіставте цегляні арки станції з вищим сусіднім елеватором.",
+        "arrival": "Їдьте метро до станції «Поштова площа», а далі за позначкою пішки або наземним транспортом.",
+        "admission": "Оглядайте фасад удень з громадського тротуару. Прохід громадською територією безкоштовний.",
+        "hours": "Оглядайте фасад удень з громадського тротуару.",
+        "price": "Прохід громадською територією безкоштовний."
+      },
+      "ru": {
+        "name": "Центральная электростанция киевского трамвая",
+        "history": "В начале XX века станция по проекту Владимира Бессмертного питала трамваи. Кирпичный декор подчёркивает арки и карниз.",
+        "focus": "От Почтовой следуйте по карте к открытой улице. Сравните кирпичные арки станции с более высоким соседним элеватором.",
+        "arrival": "Доезжайте до метро «Почтовая площадь», затем следуйте по отметке пешком или наземным транспортом.",
+        "admission": "Осматривайте фасад днём с общественного тротуара. Проход по общественной территории бесплатный.",
+        "hours": "Осматривайте фасад днём с общественного тротуара.",
+        "price": "Проход по общественной территории бесплатный."
+      }
+    }
+  },
+  {
+    "slug": "river-station",
+    "address": "3 Poshtova Square, Kyiv",
+    "source": "https://app.visit.kyiv.ua/en/locations/river-station/",
+    "photoSource": "https://app.visit.kyiv.ua/en/locations/river-station/",
+    "photographer": "Visit Kyiv",
+    "website": "https://app.visit.kyiv.ua/en/locations/river-station/",
+    "nearby": "column-of-magdeburg-rights",
+    "map": "https://maps.app.goo.gl/uoijviMCqAEUYqq69",
+    "manager": {
+      "zh": "基辅河运客站有限责任公司（该址登记单位）",
+      "en": "Kyiv River Station LLC (entity registered at this address)",
+      "uk": "ТОВ «Київський річковий вокзал» (підприємство, зареєстроване за цією адресою)",
+      "ru": "ООО «Киевский речной вокзал» (предприятие, зарегистрированное по этому адресу)"
+    },
+    "managementSource": "https://opendatabot.ua/c/40654985",
+    "kind": "exterior",
+    "visitType": "exterior",
+    "area": "podil",
+    "text": {
+      "zh": {
+        "name": "基辅河运客站",
+        "history": "河运客站面向第聂伯河，带有船舶意象的外形呼应水上交通。室内马赛克记录河流与贸易题材。",
+        "focus": "从广场上方拍整个轮廓，再走向开放的河岸步道。入内参观以场地当日安排为准。",
+        "arrival": "搭地铁到邮政广场站，按本页地图步行或接驳至景点。",
+        "admission": "白天从公共人行道看外立面。 公共区域免费步行。",
+        "hours": "白天从公共人行道看外立面。",
+        "price": "公共区域免费步行。"
+      },
+      "en": {
+        "name": "Kyiv River Station",
+        "history": "The station faces the Dnipro with a ship-like profile. Its interior mosaics depict themes of river travel and trade.",
+        "focus": "Frame the silhouette from the upper square, then follow the open embankment path. Indoor access follows the venue’s current programme.",
+        "arrival": "Take the metro to Poshtova Ploshcha, then follow the place pin on foot or by surface transit.",
+        "admission": "See the exterior from public pavement in daylight. Access to the public area is free.",
+        "hours": "See the exterior from public pavement in daylight.",
+        "price": "Access to the public area is free."
+      },
+      "uk": {
+        "name": "Київський річковий вокзал",
+        "history": "Вокзал виходить до Дніпра й нагадує судно силуетом. Внутрішні мозаїки присвячені річковим шляхам і торгівлі.",
+        "focus": "З верхньої частини площі зніміть силует, а потім ідіть відкритою набережною. Вхід усередину залежить від програми майданчика.",
+        "arrival": "Їдьте метро до станції «Поштова площа», а далі за позначкою пішки або наземним транспортом.",
+        "admission": "Оглядайте фасад удень з громадського тротуару. Прохід громадською територією безкоштовний.",
+        "hours": "Оглядайте фасад удень з громадського тротуару.",
+        "price": "Прохід громадською територією безкоштовний."
+      },
+      "ru": {
+        "name": "Киевский речной вокзал",
+        "history": "Вокзал обращён к Днепру и напоминает судно силуэтом. Интерьерные мозаики посвящены речным путям и торговле.",
+        "focus": "С верхней части площади снимите силуэт, затем пройдите по открытой набережной. Вход внутрь зависит от программы площадки.",
+        "arrival": "Доезжайте до метро «Почтовая площадь», затем следуйте по отметке пешком или наземным транспортом.",
+        "admission": "Осматривайте фасад днём с общественного тротуара. Проход по общественной территории бесплатный.",
+        "hours": "Осматривайте фасад днём с общественного тротуара.",
+        "price": "Проход по общественной территории бесплатный."
+      }
+    }
+  },
+  {
+    "slug": "column-of-magdeburg-rights",
+    "address": "Naberezhne Highway, foot of Volodymyrskyi Descent, Kyiv",
+    "source": "https://app.visit.kyiv.ua/en/locations/column-of-magdeburg-rights/",
+    "photoSource": "https://app.visit.kyiv.ua/en/locations/column-of-magdeburg-rights/",
+    "photographer": "Visit Kyiv",
+    "website": "https://app.visit.kyiv.ua/en/locations/column-of-magdeburg-rights/",
+    "nearby": "river-station",
+    "map": "https://maps.app.goo.gl/pgNrd9GCKnWUR57D8",
+    "manager": null,
+    "managementSource": null,
+    "kind": "outdoor",
+    "visitType": "outdoor",
+    "area": "podil",
+    "text": {
+      "zh": {
+        "name": "马格德堡权利纪念柱",
+        "history": "19 世纪初的托斯卡纳式柱纪念基辅取得的城市自治权，柱顶有球体和十字架。",
+        "focus": "从邮政广场沿河走到弗拉基米尔坡道下方，利用公共步道拍柱身和基座，勿横穿车道。",
+        "arrival": "搭地铁到邮政广场站，按本页地图步行或接驳至景点。",
+        "admission": "白天安排步行，按当天现场标示选择可通行的入口。 公共区域免费步行。",
+        "hours": "白天安排步行，按当天现场标示选择可通行的入口。",
+        "price": "公共区域免费步行。"
+      },
+      "en": {
+        "name": "Column of Magdeburg Rights",
+        "history": "The early-nineteenth-century Tuscan column marks Kyiv’s historic municipal rights and is topped by a globe and cross.",
+        "focus": "Follow the embankment from Poshtova to the foot of the descent. Frame the shaft and base from the path and use marked crossings.",
+        "arrival": "Take the metro to Poshtova Ploshcha, then follow the place pin on foot or by surface transit.",
+        "admission": "Plan a daylight visit using the open public approaches. Access to the public area is free.",
+        "hours": "Plan a daylight visit using the open public approaches.",
+        "price": "Access to the public area is free."
+      },
+      "uk": {
+        "name": "Колона Магдебурзького права",
+        "history": "Тосканська колона початку XIX століття нагадує про міське самоврядування Києва. Угорі — куля й хрест.",
+        "focus": "Від Поштової ідіть набережною до підніжжя узвозу. Знімайте стовбур і основу з доріжки, дорогу переходьте позначеними переходами.",
+        "arrival": "Їдьте метро до станції «Поштова площа», а далі за позначкою пішки або наземним транспортом.",
+        "admission": "Плануйте прогулянку у світлу пору та користуйтеся відкритими підходами. Прохід громадською територією безкоштовний.",
+        "hours": "Плануйте прогулянку у світлу пору та користуйтеся відкритими підходами.",
+        "price": "Прохід громадською територією безкоштовний."
+      },
+      "ru": {
+        "name": "Колонна Магдебургского права",
+        "history": "Тосканская колонна начала XIX века напоминает о городском самоуправлении Киева. Наверху установлены шар и крест.",
+        "focus": "От Почтовой идите по набережной к подножию спуска. Снимайте ствол и основание с дорожки, дорогу переходите по обозначенным переходам.",
+        "arrival": "Доезжайте до метро «Почтовая площадь», затем следуйте по отметке пешком или наземным транспортом.",
+        "admission": "Гуляйте днём и пользуйтесь открытыми подходами. Проход по общественной территории бесплатный.",
+        "hours": "Гуляйте днём и пользуйтесь открытыми подходами.",
+        "price": "Проход по общественной территории бесплатный."
+      }
+    }
+  },
+  {
+    "slug": "artists-alley",
+    "address": "Andriivskyi Descent, path by Saint Andrew’s Church, Kyiv",
+    "source": "https://app.visit.kyiv.ua/en/locations/artists-alley/",
+    "photoSource": "https://app.visit.kyiv.ua/en/locations/artists-alley/",
+    "photographer": "Visit Kyiv",
+    "website": "https://app.visit.kyiv.ua/en/locations/artists-alley/",
+    "nearby": "st-andrews-church",
+    "map": "https://maps.app.goo.gl/oeoHRvPahLCrJWgDA",
+    "manager": null,
+    "managementSource": null,
+    "kind": "outdoor",
+    "visitType": "outdoor",
+    "area": "podil",
+    "text": {
+      "zh": {
+        "name": "基辅艺术家小径",
+        "history": "露天画摊延续安德烈斜坡的展卖习惯。从教堂旁的坡地步道可以连看画摊与波迪尔屋顶。",
+        "focus": "从圣安德烈教堂旁找小径，站在步道宽处看景。拍摄作品或摊主前先询问。",
+        "arrival": "搭地铁到契约广场站，按本页地图步行或接驳至景点。",
+        "admission": "白天安排步行，按当天现场标示选择可通行的入口。 公共区域免费步行。",
+        "hours": "白天安排步行，按当天现场标示选择可通行的入口。",
+        "price": "公共区域免费步行。"
+      },
+      "en": {
+        "name": "Kyiv Artists’ Alley",
+        "history": "Open-air stalls continue the art market tradition of Andriivskyi Descent. The hillside path by the church looks towards Podil’s roofs.",
+        "focus": "Find the path beside Saint Andrew’s Church and stop on a wider section for the view. Ask before photographing artwork or stallholders.",
+        "arrival": "Take the metro to Kontraktova Ploshcha, then follow the place pin on foot or by surface transit.",
+        "admission": "Plan a daylight visit using the open public approaches. Access to the public area is free.",
+        "hours": "Plan a daylight visit using the open public approaches.",
+        "price": "Access to the public area is free."
+      },
+      "uk": {
+        "name": "Алея художників",
+        "history": "Відкриті ятки продовжують виставкову традицію Андріївського узвозу. З доріжки біля церкви видно дахи Подолу.",
+        "focus": "Вийдіть на алею біля Андріївської церкви й зупиніться на ширшій ділянці. Питайте дозволу, перш ніж знімати картини або продавців.",
+        "arrival": "Їдьте метро до станції «Контрактова площа», а далі за позначкою пішки або наземним транспортом.",
+        "admission": "Плануйте прогулянку у світлу пору та користуйтеся відкритими підходами. Прохід громадською територією безкоштовний.",
+        "hours": "Плануйте прогулянку у світлу пору та користуйтеся відкритими підходами.",
+        "price": "Прохід громадською територією безкоштовний."
+      },
+      "ru": {
+        "name": "Аллея художников",
+        "history": "Открытые прилавки продолжают выставочную традицию Андреевского спуска. С дорожки у церкви видны крыши Подола.",
+        "focus": "Выйдите на аллею у Андреевской церкви и остановитесь на широком участке. Перед съёмкой картин или продавцов спросите разрешения.",
+        "arrival": "Доезжайте до метро «Контрактовая площадь», затем следуйте по отметке пешком или наземным транспортом.",
+        "admission": "Гуляйте днём и пользуйтесь открытыми подходами. Проход по общественной территории бесплатный.",
+        "hours": "Гуляйте днём и пользуйтесь открытыми подходами.",
+        "price": "Проход по общественной территории бесплатный."
+      }
+    }
+  },
+  {
+    "slug": "artprychal",
+    "address": "Naberezhno-Khreshchatytska Street, Berths 1–2, Kyiv",
+    "source": "https://visitkyiv.com/uk/robota-i-biznes/artprychal/",
+    "photoSource": "https://visitkyiv.com/uk/robota-i-biznes/artprychal/",
+    "photographer": "Visit Kyiv",
+    "website": "https://visitkyiv.com/uk/robota-i-biznes/artprychal/",
+    "nearby": "river-station",
+    "map": "https://maps.app.goo.gl/bRo69LjL3fQN5xQi6",
+    "manager": {
+      "zh": "艺术码头活动空间",
+      "en": "ArtPrychal",
+      "uk": "АртПричал",
+      "ru": "АртПричал"
+    },
+    "managementSource": "https://visitkyiv.com/uk/robota-i-biznes/artprychal/",
+    "kind": "venue",
+    "visitType": "venue",
+    "area": "podil",
+    "text": {
+      "zh": {
+        "name": "艺术码头活动空间",
+        "history": "第聂伯河畔的艺术码头是独立活动场地，承办展览、讲座等活动，河岸和室内空间随节目使用。",
+        "focus": "从邮政广场沿河寻找二号码头对应的活动入口。按活动公告入内，街岸侧可以拍场地与河面的关系。",
+        "arrival": "搭地铁到邮政广场站，按本页地图步行或接驳至景点。",
+        "admission": "出发前查看馆方当期展览或活动的开放安排。 门票或预约以当前展览和活动公告为准。",
+        "hours": "出发前查看馆方当期展览或活动的开放安排。",
+        "price": "门票或预约以当前展览和活动公告为准。"
+      },
+      "en": {
+        "name": "ArtPrychal",
+        "history": "This independent Dnipro event venue hosts exhibitions and talks and uses both waterfront and indoor spaces depending on the programme.",
+        "focus": "Follow the river from Poshtova to the entrance at berth 2. Use the event listing for access and frame the venue against the river from public space.",
+        "arrival": "Take the metro to Poshtova Ploshcha, then follow the place pin on foot or by surface transit.",
+        "admission": "Check visitor hours for the current exhibition or event before leaving. See the current exhibition or event listing for tickets or reservations.",
+        "hours": "Check visitor hours for the current exhibition or event before leaving.",
+        "price": "See the current exhibition or event listing for tickets or reservations."
+      },
+      "uk": {
+        "name": "АртПричал",
+        "history": "Окремий майданчик над Дніпром приймає виставки й лекції. За програмою використовують зал і простір біля води.",
+        "focus": "Від Поштової йдіть уздовж річки до входу біля причалу № 2. Для входу звірте афішу, майданчик на тлі води зніміть із відкритої ділянки.",
+        "arrival": "Їдьте метро до станції «Поштова площа», а далі за позначкою пішки або наземним транспортом.",
+        "admission": "Перед виходом звірте години обраної виставки або події. Квитки або бронювання — за оголошенням виставки чи події.",
+        "hours": "Перед виходом звірте години обраної виставки або події.",
+        "price": "Квитки або бронювання — за оголошенням виставки чи події."
+      },
+      "ru": {
+        "name": "АртПричал",
+        "history": "Отдельная площадка у Днепра принимает выставки и лекции. Задействуют зал и пространство у воды в зависимости от программы.",
+        "focus": "От Почтовой идите вдоль реки до входа у причала № 2. Для входа сверьте афишу, площадку на фоне воды снимайте с открытого участка.",
+        "arrival": "Доезжайте до метро «Почтовая площадь», затем следуйте по отметке пешком или наземным транспортом.",
+        "admission": "Перед выходом сверьте часы выбранной выставки или события. Билеты или бронирование — по объявлению выставки либо события.",
+        "hours": "Перед выходом сверьте часы выбранной выставки или события.",
+        "price": "Билеты или бронирование — по объявлению выставки либо события."
+      }
+    }
+  },
+  {
+    "slug": "pochaina-flea-market",
+    "address": "19 Verbova Street, Kyiv",
+    "source": "https://visitkyiv.com/activities-and-leisure/pochaina-flea-market/",
+    "photoSource": "https://visitkyiv.com/activities-and-leisure/pochaina-flea-market/",
+    "photographer": "Visit Kyiv",
+    "website": "https://visitkyiv.com/activities-and-leisure/pochaina-flea-market/",
+    "nearby": "blockbuster-mall",
+    "map": "https://www.google.com/maps/place/Flea+Market/@50.486932,30.488399,16z/data=!4m6!3m5!1s0x40d4cdfca72e2c81:0xba5a51d2d563e81a!8m2!3d50.4869315!4d30.488399!16s%2Fg%2F11c57m_f6j?hl=en&entry=ttu&g_ep=EgoyMDI1MDgxMy4wIKXMDSoASAFQAw%3D%3D",
+    "manager": null,
+    "managementSource": null,
+    "kind": "market",
+    "visitType": "market",
+    "area": "north",
+    "text": {
+      "zh": {
+        "name": "波恰伊纳跳蚤市场",
+        "history": "以旧书、唱片、工具和家用器皿为特色的露天集市，摊位以周末交易为主。",
+        "focus": "从波恰伊纳站按地图找韦尔博瓦街旁的市场位置。早些到，拍摊位前先征求摊主同意。",
+        "arrival": "搭地铁到波恰伊纳站，按本页地图步行或接驳至景点。",
+        "admission": "把采购安排在周末早些时候，按当天摊位营业情况逛。 逛摊免费，购买价格和支付方式现场问卖家。",
+        "hours": "把采购安排在周末早些时候，按当天摊位营业情况逛。",
+        "price": "逛摊免费，购买价格和支付方式现场问卖家。"
+      },
+      "en": {
+        "name": "Pochaina Flea Market",
+        "history": "This open-air flea market focuses on second-hand books, records, tools and household objects, with most trading on weekends.",
+        "focus": "From Pochaina metro, follow the pin towards Verbova Street. Arrive early and ask sellers before photographing a stall.",
+        "arrival": "Take the metro to Pochaina, then follow the place pin on foot or by surface transit.",
+        "admission": "Plan to arrive earlier in the day on a weekend, when most stalls trade. Browsing is free. Ask the seller for prices and payment options.",
+        "hours": "Plan to arrive earlier in the day on a weekend, when most stalls trade.",
+        "price": "Browsing is free. Ask the seller for prices and payment options."
+      },
+      "uk": {
+        "name": "Барахолка на Почайній",
+        "history": "На відкритій барахолці продають уживані книжки, платівки, інструменти й посуд. Основна торгівля припадає на вихідні.",
+        "focus": "Від метро «Почайна» йдіть за позначкою до Вербової. Приходьте раніше й питайте продавців перед зйомкою яток.",
+        "arrival": "Їдьте метро до станції «Почайна», а далі за позначкою пішки або наземним транспортом.",
+        "admission": "Краще прийти раніше на вихідних, коли працює більшість яток. Огляд яток безкоштовний. Ціни й спосіб оплати запитайте у продавця.",
+        "hours": "Краще прийти раніше на вихідних, коли працює більшість яток.",
+        "price": "Огляд яток безкоштовний. Ціни й спосіб оплати запитайте у продавця."
+      },
+      "ru": {
+        "name": "Барахолка на Почайной",
+        "history": "На открытой барахолке продают подержанные книги, пластинки, инструменты и посуду. Основная торговля бывает по выходным.",
+        "focus": "От метро «Почайна» идите по отметке к Вербовой. Приходите пораньше и спрашивайте разрешения у продавцов перед съёмкой.",
+        "arrival": "Доезжайте до метро «Почайна», затем следуйте по отметке пешком или наземным транспортом.",
+        "admission": "Лучше прийти пораньше в выходные, когда работает большинство прилавков. Осмотр прилавков бесплатный. Цены и способ оплаты уточняйте у продавца.",
+        "hours": "Лучше прийти пораньше в выходные, когда работает большинство прилавков.",
+        "price": "Осмотр прилавков бесплатный. Цены и способ оплаты уточняйте у продавца."
+      }
+    }
+  },
+  {
+    "slug": "ya-gallery",
+    "address": "49B Khoryva Street, Kyiv",
+    "source": "https://visitkyiv.com/activities-and-leisure/ya-gallery/",
+    "photoSource": "https://visitkyiv.com/activities-and-leisure/ya-gallery/",
+    "photographer": "Visit Kyiv",
+    "website": "https://visitkyiv.com/activities-and-leisure/ya-gallery/",
+    "nearby": "samosad",
+    "map": "https://maps.app.goo.gl/6H6vHjp5mRvbdG1t8",
+    "manager": {
+      "zh": "雅画廊",
+      "en": "Ya Gallery",
+      "uk": "Я Галерея",
+      "ru": "Я Галерея"
+    },
+    "managementSource": "https://visitkyiv.com/activities-and-leisure/ya-gallery/",
+    "kind": "venue",
+    "visitType": "gallery",
+    "area": "podil",
+    "text": {
+      "zh": {
+        "name": "雅画廊",
+        "history": "这座波迪尔艺术中心自 2007 年开展当代艺术活动，除了轮换展也举办讲座和工作坊。",
+        "focus": "从霍里瓦街找画廊入口，按当期展览选日子。想拍单件作品时先看现场规则。",
+        "arrival": "搭地铁到契约广场站，按本页地图步行或接驳至景点。",
+        "admission": "按当期开放展览安排到访。 参观条件以对应展览及活动公告为准。",
+        "hours": "按当期开放展览安排到访。",
+        "price": "参观条件以对应展览及活动公告为准。"
+      },
+      "en": {
+        "name": "Ya Gallery",
+        "history": "The Podil art centre has run contemporary-art programmes since 2007, with changing exhibitions, talks and workshops.",
+        "focus": "Find the entrance on Khoryva and choose a date based on the current exhibition. Check the venue’s rules before photographing individual works.",
+        "arrival": "Take the metro to Kontraktova Ploshcha, then follow the place pin on foot or by surface transit.",
+        "admission": "Plan your visit during the current exhibition. See the exhibition or event listing for admission arrangements.",
+        "hours": "Plan your visit during the current exhibition.",
+        "price": "See the exhibition or event listing for admission arrangements."
+      },
+      "uk": {
+        "name": "Я Галерея",
+        "history": "Подільський артцентр працює із сучасним мистецтвом з 2007 року й проводить змінні виставки, лекції та майстер-класи.",
+        "focus": "Знайдіть вхід із Хорива й оберіть день за актуальною виставкою. Перед зйомкою окремих робіт звірте правила.",
+        "arrival": "Їдьте метро до станції «Контрактова площа», а далі за позначкою пішки або наземним транспортом.",
+        "admission": "Плануйте візит у дні чинної виставки. Умови входу дивіться в оголошенні виставки або події.",
+        "hours": "Плануйте візит у дні чинної виставки.",
+        "price": "Умови входу дивіться в оголошенні виставки або події."
+      },
+      "ru": {
+        "name": "Я Галерея",
+        "history": "Подольский арт-центр работает с современным искусством с 2007 года и проводит сменные выставки, лекции и мастер-классы.",
+        "focus": "Найдите вход с Хорива и выберите день по текущей выставке. Перед съёмкой отдельных работ сверьте правила.",
+        "arrival": "Доезжайте до метро «Контрактовая площадь», затем следуйте по отметке пешком или наземным транспортом.",
+        "admission": "Планируйте визит в дни текущей выставки. Условия входа смотрите в объявлении выставки или мероприятия.",
+        "hours": "Планируйте визит в дни текущей выставки.",
+        "price": "Условия входа смотрите в объявлении выставки или мероприятия."
+      }
+    }
+  },
+  {
+    "slug": "obolon-arena",
+    "address": "26 Pivnichna Street, Kyiv",
+    "source": "https://visitkyiv.com/activities-and-leisure/obolon-arena/",
+    "photoSource": "https://visitkyiv.com/activities-and-leisure/obolon-arena/",
+    "photographer": "Visit Kyiv",
+    "website": "https://visitkyiv.com/activities-and-leisure/obolon-arena/",
+    "nearby": "dream-mall",
+    "map": "https://maps.app.goo.gl/VH9EAssPa85ZesVt6",
+    "manager": {
+      "zh": "奥博隆足球俱乐部（主场使用）",
+      "en": "FC Obolon (home ground)",
+      "uk": "ФК «Оболонь» (домашня арена)",
+      "ru": "ФК «Оболонь» (домашняя арена)"
+    },
+    "managementSource": "https://visitkyiv.com/activities-and-leisure/obolon-arena/",
+    "kind": "venue",
+    "visitType": "show",
+    "area": "north",
+    "text": {
+      "zh": {
+        "name": "奥博隆竞技场",
+        "history": "球场于 2002 年启用，是奥博隆足球俱乐部的主场。场地后来扩建以承办更多赛事。",
+        "focus": "从第聂伯英雄站沿北街走，按票面找看台入口。平日可从公共人行道拍球场外观。",
+        "arrival": "搭地铁到第聂伯英雄站，按本页地图步行或接驳至景点。",
+        "admission": "按赛事日历和票面入场时间安排。 按比赛购票，选择座区并核对入口。",
+        "hours": "按赛事日历和票面入场时间安排。",
+        "price": "按比赛购票，选择座区并核对入口。"
+      },
+      "en": {
+        "name": "Obolon Arena",
+        "history": "Opened in 2002, the stadium is FC Obolon’s home ground. Later expansion allowed it to accommodate more matches and events.",
+        "focus": "Walk from Heroiv Dnipra along Pivnichna and match your ticket to the stand entrance. On non-match days, frame the exterior from public pavement.",
+        "arrival": "Take the metro to Heroiv Dnipra, then follow the place pin on foot or by surface transit.",
+        "admission": "Match your visit to the fixture schedule and entry time on the ticket. Buy tickets for the fixture and check the section and entrance.",
+        "hours": "Match your visit to the fixture schedule and entry time on the ticket.",
+        "price": "Buy tickets for the fixture and check the section and entrance."
+      },
+      "uk": {
+        "name": "Оболонь-Арена",
+        "history": "Стадіон відкрили 2002 року, це домашня арена ФК «Оболонь». Згодом її розширили для матчів та інших подій.",
+        "focus": "Від «Героїв Дніпра» йдіть Північною й звірте вхід до сектора з квитком. У дні без матчів фасад видно з тротуару.",
+        "arrival": "Їдьте метро до станції «Героїв Дніпра», а далі за позначкою пішки або наземним транспортом.",
+        "admission": "Орієнтуйтеся на календар матчів і час входу у квитку. Придбайте квиток на матч і звірте сектор та вхід.",
+        "hours": "Орієнтуйтеся на календар матчів і час входу у квитку.",
+        "price": "Придбайте квиток на матч і звірте сектор та вхід."
+      },
+      "ru": {
+        "name": "Оболонь-Арена",
+        "history": "Стадион открыли в 2002 году, это домашняя арена ФК «Оболонь». Позже её расширили для матчей и других событий.",
+        "focus": "От «Героев Днепра» идите по Северной и сверьте вход в сектор с билетом. В дни без матчей фасад можно снять с тротуара.",
+        "arrival": "Доезжайте до метро «Героев Днепра», затем следуйте по отметке пешком или наземным транспортом.",
+        "admission": "Ориентируйтесь на календарь матчей и время входа в билете. Купите билет на матч и сверьте сектор и вход.",
+        "hours": "Ориентируйтесь на календарь матчей и время входа в билете.",
+        "price": "Купите билет на матч и сверьте сектор и вход."
+      }
+    }
+  },
+  {
+    "slug": "azov-wave-bridge",
+    "address": "Natalka Park to Obolonskyi Island, Kyiv",
+    "source": "https://visitkyiv.com/sights-and-landmarks/azov-wave-bridge/",
+    "photoSource": "https://visitkyiv.com/sights-and-landmarks/azov-wave-bridge/",
+    "photographer": "Visit Kyiv",
+    "website": "https://visitkyiv.com/sights-and-landmarks/azov-wave-bridge/",
+    "nearby": "obolonskyi-island",
+    "map": "https://maps.app.goo.gl/hPgQhAFqAug6eZDB7",
+    "manager": null,
+    "managementSource": null,
+    "kind": "outdoor",
+    "visitType": "outdoor",
+    "area": "north",
+    "text": {
+      "zh": {
+        "name": "亚速之浪步行桥",
+        "history": "164 米长的步行桥以波浪形侧线连接纳塔尔卡公园与奥博隆岛，是跨水通道。",
+        "focus": "先从公园一侧斜拍桥体曲线，再走到岛上。桥面上停留时给通行者让路。",
+        "arrival": "搭地铁到明斯卡站，按本页地图步行或接驳至景点。",
+        "admission": "白天安排步行，按当天现场标示选择可通行的入口。 公共区域免费步行。",
+        "hours": "白天安排步行，按当天现场标示选择可通行的入口。",
+        "price": "公共区域免费步行。"
+      },
+      "en": {
+        "name": "Azov Wave Bridge",
+        "history": "The 164-metre footbridge uses a wave-shaped profile to connect Natalka Park and Obolonskyi Island.",
+        "focus": "Frame the curves diagonally from the park bank before crossing to the island. Keep the bridge deck clear for other users when stopping.",
+        "arrival": "Take the metro to Minska, then follow the place pin on foot or by surface transit.",
+        "admission": "Plan a daylight visit using the open public approaches. Access to the public area is free.",
+        "hours": "Plan a daylight visit using the open public approaches.",
+        "price": "Access to the public area is free."
+      },
+      "uk": {
+        "name": "Міст «Хвиля Азову»",
+        "history": "Пішохідний міст завдовжки 164 метри має хвилястий профіль і з’єднує парк «Наталка» з Оболонським островом.",
+        "focus": "З берега парку зніміть вигин мосту навскіс, а тоді перейдіть на острів. Якщо зупиняєтеся на мосту, залиште прохід.",
+        "arrival": "Їдьте метро до станції «Мінська», а далі за позначкою пішки або наземним транспортом.",
+        "admission": "Плануйте прогулянку у світлу пору та користуйтеся відкритими підходами. Прохід громадською територією безкоштовний.",
+        "hours": "Плануйте прогулянку у світлу пору та користуйтеся відкритими підходами.",
+        "price": "Прохід громадською територією безкоштовний."
+      },
+      "ru": {
+        "name": "Мост «Волна Азова»",
+        "history": "Пешеходный мост длиной 164 метра имеет волнистый профиль и соединяет парк «Наталка» с Оболонским островом.",
+        "focus": "С берега парка снимите изгиб моста по диагонали, затем перейдите на остров. Останавливаясь на мосту, оставьте проход.",
+        "arrival": "Доезжайте до метро «Минская», затем следуйте по отметке пешком или наземным транспортом.",
+        "admission": "Гуляйте днём и пользуйтесь открытыми подходами. Проход по общественной территории бесплатный.",
+        "hours": "Гуляйте днём и пользуйтесь открытыми подходами.",
+        "price": "Проход по общественной территории бесплатный."
+      }
+    }
+  },
+  {
+    "slug": "dream-mall",
+    "address": "1B and 21B Obolonskyi Avenue, Kyiv",
+    "source": "https://visitkyiv.com/activities-and-leisure/dream-mall/",
+    "photoSource": "https://visitkyiv.com/activities-and-leisure/dream-mall/",
+    "photographer": "Visit Kyiv",
+    "website": "https://visitkyiv.com/activities-and-leisure/dream-mall/",
+    "nearby": "obolon-arena",
+    "map": "https://www.google.com/maps/search/?api=1&query=DREAM%20yellow%2C%201%D0%91%20%D0%9E%D0%B1%D0%BE%D0%BB%D0%BE%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9%20%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82%2C%20%D0%9A%D0%B8%D1%97%D0%B2",
+    "manager": {
+      "zh": "梦想购物中心",
+      "en": "DREAM Mall",
+      "uk": "ТРЦ DREAM",
+      "ru": "ТРЦ DREAM"
+    },
+    "managementSource": "https://visitkyiv.com/activities-and-leisure/dream-mall/",
+    "kind": "venue",
+    "visitType": "mall",
+    "area": "north",
+    "text": {
+      "zh": {
+        "name": "梦想购物中心",
+        "history": "原 Dream Town 于 2021 年改用 DREAM 名称，两座楼沿奥博隆大道分布，共同构成一个商业和娱乐综合体。",
+        "focus": "先在商场导览里找店铺所在楼，再选奥博隆、明斯卡或第聂伯英雄站出站，避免沿大道来回走。",
+        "arrival": "搭地铁到明斯卡站，按本页地图步行或接驳至景点。",
+        "admission": "各店和娱乐设施按商场公布的当天时段开放。 进入商场无需门票，收费项目各自售票。",
+        "hours": "各店和娱乐设施按商场公布的当天时段开放。",
+        "price": "进入商场无需门票，收费项目各自售票。"
+      },
+      "en": {
+        "name": "DREAM Mall",
+        "history": "The former Dream Town rebranded in 2021. Its two buildings along Obolonskyi Avenue make up one shopping and entertainment complex.",
+        "focus": "Find your destination’s building in the mall directory before choosing Obolon, Minska or Heroiv Dnipra metro, so you can skip an extra walk along the avenue.",
+        "arrival": "Take the metro to Minska, then follow the place pin on foot or by surface transit.",
+        "admission": "Stores and attractions follow the day’s published mall hours. Mall entry is free. Individual attractions may sell tickets.",
+        "hours": "Stores and attractions follow the day’s published mall hours.",
+        "price": "Mall entry is free. Individual attractions may sell tickets."
+      },
+      "uk": {
+        "name": "ТРЦ DREAM",
+        "history": "Колишній Dream Town змінив назву 2021 року. Дві будівлі на Оболонському проспекті утворюють один торговельно-розважальний комплекс.",
+        "focus": "Спочатку знайдіть потрібний корпус у довіднику комплексу, а тоді оберіть метро «Оболонь», «Мінська» або «Героїв Дніпра».",
+        "arrival": "Їдьте метро до станції «Мінська», а далі за позначкою пішки або наземним транспортом.",
+        "admission": "Магазини й розваги працюють за опублікованим графіком. Вхід до ТРЦ вільний. На окремі розваги продають квитки.",
+        "hours": "Магазини й розваги працюють за опублікованим графіком.",
+        "price": "Вхід до ТРЦ вільний. На окремі розваги продають квитки."
+      },
+      "ru": {
+        "name": "ТРЦ DREAM",
+        "history": "Бывший Dream Town сменил название в 2021 году. Два здания на Оболонском проспекте образуют единый торгово-развлекательный комплекс.",
+        "focus": "Сначала найдите нужный корпус в справочнике ТРЦ, затем выберите метро «Оболонь», «Минская» или «Героев Днепра».",
+        "arrival": "Доезжайте до метро «Минская», затем следуйте по отметке пешком или наземным транспортом.",
+        "admission": "Магазины и развлечения работают по опубликованному графику. Вход в ТРЦ свободный. На отдельные развлечения продают билеты.",
+        "hours": "Магазины и развлечения работают по опубликованному графику.",
+        "price": "Вход в ТРЦ свободный. На отдельные развлечения продают билеты."
+      }
+    }
+  },
+  {
+    "slug": "blockbuster-mall",
+    "address": "36 Stepan Bandera Avenue, Kyiv",
+    "source": "https://visitkyiv.com/activities-and-leisure/blockbuster-mall/",
+    "photoSource": "https://visitkyiv.com/activities-and-leisure/blockbuster-mall/",
+    "photographer": "Visit Kyiv",
+    "website": "https://visitkyiv.com/activities-and-leisure/blockbuster-mall/",
+    "nearby": "pochaina-flea-market",
+    "map": "https://maps.app.goo.gl/M1HBEFseKF5nheAQ7",
+    "manager": {
+      "zh": "Blockbuster 购物中心",
+      "en": "Blockbuster Mall",
+      "uk": "ТРЦ Blockbuster Mall",
+      "ru": "ТРЦ Blockbuster Mall"
+    },
+    "managementSource": "https://visitkyiv.com/activities-and-leisure/blockbuster-mall/",
+    "kind": "venue",
+    "visitType": "mall",
+    "area": "north",
+    "text": {
+      "zh": {
+        "name": "Blockbuster 购物中心",
+        "history": "大型室内综合体位于斯捷潘·班德拉大道，购物区与餐饮、娱乐设施各有入口和营业安排。",
+        "focus": "从波恰伊纳站规划到大道一侧的步行或接驳路线，沿有标志的过街设施走，到场先看楼层导览。",
+        "arrival": "搭地铁到波恰伊纳站，按本页地图步行或接驳至景点。",
+        "admission": "各店和娱乐设施按商场公布的当天时段开放。 进入商场无需门票，收费项目各自售票。",
+        "hours": "各店和娱乐设施按商场公布的当天时段开放。",
+        "price": "进入商场无需门票，收费项目各自售票。"
+      },
+      "en": {
+        "name": "Blockbuster Mall",
+        "history": "The large indoor complex stands on Stepan Bandera Avenue. Shopping, dining and entertainment have their own access points and schedules.",
+        "focus": "Plan a walk or surface connection from Pochaina towards the avenue. Use marked crossings and start with the floor directory.",
+        "arrival": "Take the metro to Pochaina, then follow the place pin on foot or by surface transit.",
+        "admission": "Stores and attractions follow the day’s published mall hours. Mall entry is free. Individual attractions may sell tickets.",
+        "hours": "Stores and attractions follow the day’s published mall hours.",
+        "price": "Mall entry is free. Individual attractions may sell tickets."
+      },
+      "uk": {
+        "name": "ТРЦ Blockbuster Mall",
+        "history": "Великий критий комплекс стоїть на проспекті Степана Бандери. Магазини, заклади харчування й розваги мають окремі входи та графіки.",
+        "focus": "Сплануйте шлях або наземний транспорт від «Почайни», користуйтеся позначеними переходами й почніть зі схеми поверхів.",
+        "arrival": "Їдьте метро до станції «Почайна», а далі за позначкою пішки або наземним транспортом.",
+        "admission": "Магазини й розваги працюють за опублікованим графіком. Вхід до ТРЦ вільний. На окремі розваги продають квитки.",
+        "hours": "Магазини й розваги працюють за опублікованим графіком.",
+        "price": "Вхід до ТРЦ вільний. На окремі розваги продають квитки."
+      },
+      "ru": {
+        "name": "ТРЦ Blockbuster Mall",
+        "history": "Крупный крытый комплекс расположен на проспекте Степана Бандеры. У магазинов, ресторанов и развлечений свои входы и часы работы.",
+        "focus": "Спланируйте путь или наземный транспорт от «Почайны», пользуйтесь обозначенными переходами и начните со схемы этажей.",
+        "arrival": "Доезжайте до метро «Почайна», затем следуйте по отметке пешком или наземным транспортом.",
+        "admission": "Магазины и развлечения работают по опубликованному графику. Вход в ТРЦ свободный. На отдельные развлечения продают билеты.",
+        "hours": "Магазины и развлечения работают по опубликованному графику.",
+        "price": "Вход в ТРЦ свободный. На отдельные развлечения продают билеты."
+      }
+    }
+  },
+  {
+    "slug": "verkhnii-val",
+    "address": "Verkhnii Val Street, Kyiv",
+    "source": "https://visitkyiv.com/sights-and-landmarks/verkhnii-val/",
+    "photoSource": "https://visitkyiv.com/sights-and-landmarks/verkhnii-val/",
+    "photographer": "Visit Kyiv",
+    "website": "https://visitkyiv.com/sights-and-landmarks/verkhnii-val/",
+    "nearby": "cross-exaltation-church",
+    "map": "https://maps.app.goo.gl/MiMYnMFeH1m7xzAG9",
+    "manager": null,
+    "managementSource": null,
+    "kind": "outdoor",
+    "visitType": "outdoor",
+    "area": "podil",
+    "text": {
+      "zh": {
+        "name": "波迪尔上瓦尔街",
+        "history": "街名保留旧防御土垒的记忆。旧街屋、市场和后来开设的咖啡馆并列，是从契约广场进入波迪尔西侧街区的一条主线。",
+        "focus": "从契约广场朝日特尼市场走，在有横道的街口拍两侧立面。继续往西可转入沃兹德维任卡。",
+        "arrival": "搭地铁到契约广场站，按本页地图步行或接驳至景点。",
+        "admission": "白天安排步行，按当天现场标示选择可通行的入口。 公共区域免费步行。",
+        "hours": "白天安排步行，按当天现场标示选择可通行的入口。",
+        "price": "公共区域免费步行。"
+      },
+      "en": {
+        "name": "Verkhnii Val Street",
+        "history": "The name recalls former defensive earthworks. Old buildings, market activity and newer cafés line this route west from Kontraktova Square.",
+        "focus": "Walk from Kontraktova towards Zhytnii Market. Frame both sides from marked crossings. Further west, turn into Vozdvyzhenka.",
+        "arrival": "Take the metro to Kontraktova Ploshcha, then follow the place pin on foot or by surface transit.",
+        "admission": "Plan a daylight visit using the open public approaches. Access to the public area is free.",
+        "hours": "Plan a daylight visit using the open public approaches.",
+        "price": "Access to the public area is free."
+      },
+      "uk": {
+        "name": "Вулиця Верхній Вал",
+        "history": "Назва нагадує про давні оборонні вали. Історичні будинки, ринок і нові кав’ярні стоять уздовж маршруту від Контрактової на захід.",
+        "focus": "Від Контрактової йдіть до Житнього ринку. Знімайте фасади біля переходів, а далі зверніть у бік Воздвиженки.",
+        "arrival": "Їдьте метро до станції «Контрактова площа», а далі за позначкою пішки або наземним транспортом.",
+        "admission": "Плануйте прогулянку у світлу пору та користуйтеся відкритими підходами. Прохід громадською територією безкоштовний.",
+        "hours": "Плануйте прогулянку у світлу пору та користуйтеся відкритими підходами.",
+        "price": "Прохід громадською територією безкоштовний."
+      },
+      "ru": {
+        "name": "Улица Верхний Вал",
+        "history": "Название напоминает о старых оборонительных валах. Исторические дома, рынок и новые кофейни стоят вдоль маршрута от Контрактовой на запад.",
+        "focus": "От Контрактовой идите к Житнему рынку. Снимайте фасады у переходов, затем сверните к Воздвиженке.",
+        "arrival": "Доезжайте до метро «Контрактовая площадь», затем следуйте по отметке пешком или наземным транспортом.",
+        "admission": "Гуляйте днём и пользуйтесь открытыми подходами. Проход по общественной территории бесплатный.",
+        "hours": "Гуляйте днём и пользуйтесь открытыми подходами.",
+        "price": "Проход по общественной территории бесплатный."
+      }
+    }
+  },
+  {
+    "slug": "samosad",
+    "address": "Spaska and Voloska Streets, Kyiv",
+    "source": "https://visitkyiv.com/activities-and-leisure/samosad/",
+    "photoSource": "https://visitkyiv.com/activities-and-leisure/samosad/",
+    "photographer": "Visit Kyiv",
+    "website": "https://samosad.kyiv.ua/",
+    "nearby": "ya-gallery",
+    "map": "https://maps.app.goo.gl/1Gph4RNxs8sz6u1SA",
+    "manager": {
+      "zh": "萨莫萨德社区花园志愿者",
+      "en": "Samosad Community Garden volunteers",
+      "uk": "Волонтери громадського саду «Самосад»",
+      "ru": "Волонтёры общественного сада «Самосад»"
+    },
+    "managementSource": "https://samosad.kyiv.ua/",
+    "kind": "outdoor",
+    "visitType": "outdoor",
+    "area": "podil",
+    "text": {
+      "zh": {
+        "name": "萨莫萨德社区花园",
+        "history": "波迪尔居民将曾经空置的地块变成社区花园，花坛、香草和座椅由社区逐步布置。",
+        "focus": "在斯帕斯卡街与沃洛斯卡街交会处找花园，进园后沿现有小径走，安静停留。",
+        "arrival": "搭地铁到契约广场站，按本页地图步行或接驳至景点。",
+        "admission": "白天安排步行，按当天现场标示选择可通行的入口。 公共区域免费步行。",
+        "hours": "白天安排步行，按当天现场标示选择可通行的入口。",
+        "price": "公共区域免费步行。"
+      },
+      "en": {
+        "name": "Samosad Community Garden",
+        "history": "Podil residents turned a vacant lot into a community garden, gradually adding flower beds, herbs and seating.",
+        "focus": "Look for the garden at Spaska and Voloska Streets. Stay on the paths and keep the visit quiet.",
+        "arrival": "Take the metro to Kontraktova Ploshcha, then follow the place pin on foot or by surface transit.",
+        "admission": "Plan a daylight visit using the open public approaches. Access to the public area is free.",
+        "hours": "Plan a daylight visit using the open public approaches.",
+        "price": "Access to the public area is free."
+      },
+      "uk": {
+        "name": "Самосад",
+        "history": "Подоляни перетворили порожню ділянку на громадський сад і поступово облаштували клумби, грядки й лавки.",
+        "focus": "Знайдіть сад на розі Спаської та Волоської, ходіть доріжками й зберігайте тишу.",
+        "arrival": "Їдьте метро до станції «Контрактова площа», а далі за позначкою пішки або наземним транспортом.",
+        "admission": "Плануйте прогулянку у світлу пору та користуйтеся відкритими підходами. Прохід громадською територією безкоштовний.",
+        "hours": "Плануйте прогулянку у світлу пору та користуйтеся відкритими підходами.",
+        "price": "Прохід громадською територією безкоштовний."
+      },
+      "ru": {
+        "name": "Самосад",
+        "history": "Жители Подола превратили пустой участок в общественный сад и постепенно устроили клумбы, грядки и скамейки.",
+        "focus": "Найдите сад на углу Спасской и Волошской, ходите по дорожкам и сохраняйте тишину.",
+        "arrival": "Доезжайте до метро «Контрактовая площадь», затем следуйте по отметке пешком или наземным транспортом.",
+        "admission": "Гуляйте днём и пользуйтесь открытыми подходами. Проход по общественной территории бесплатный.",
+        "hours": "Гуляйте днём и пользуйтесь открытыми подходами.",
+        "price": "Проход по общественной территории бесплатный."
+      }
+    }
+  },
+  {
+    "slug": "hostynnyi-dvir",
+    "address": "4 Kontraktova Square, Kyiv",
+    "source": "https://kyivcity.gov.ua/news/vitaliy_klichko_zaklikav_uryad_yaknayshvidshe_peredati_gostiniy_dvir_u_vlasnist_kiyeva_dlya_vikonannya_protiavariynikh_robit/",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Hostynyi_Dvir_Podil.jpg",
+    "photographer": "Wikimedia Commons",
+    "website": "https://kyivcity.gov.ua/news/vitaliy_klichko_zaklikav_uryad_yaknayshvidshe_peredati_gostiniy_dvir_u_vlasnist_kiyeva_dlya_vikonannya_protiavariynikh_robit/",
+    "nearby": "museum-the-house-of-the-kyiv-voyt",
+    "map": "https://www.google.com/maps/search/?api=1&query=%D0%93%D0%BE%D1%81%D1%82%D0%B8%D0%BD%D0%B8%D0%B9%20%D0%B4%D0%B2%D1%96%D1%80%2C%20%D0%9A%D0%B8%D1%97%D0%B2",
+    "manager": {
+      "zh": "基辅圣索菲亚国家保护区（资产保管单位）",
+      "en": "Saint Sophia of Kyiv National Conservation Area (asset custodian)",
+      "uk": "Національний заповідник «Софія Київська» (балансоутримувач)",
+      "ru": "Национальный заповедник «София Киевская» (балансодержатель)"
+    },
+    "managementSource": "https://diaz.kyiv.ua/objects/gostynyj-dvir-ruyina-v-serczi-kyyeva/",
+    "kind": "exterior",
+    "visitType": "exterior",
+    "area": "podil",
+    "text": {
+      "zh": {
+        "name": "基辅商贸庭院",
+        "history": "19 世纪初的商贸院由路易吉·鲁斯卡设计，沿广场围出连续的商业立面。今天作为历史建筑可从广场观赏。",
+        "focus": "从契约广场公共区域拍立面与成排开间。遇围挡就沿广场绕行，避开施工入口。",
+        "arrival": "搭地铁到契约广场站，按本页地图步行或接驳至景点。",
+        "admission": "白天从公共人行道看外立面。 公共区域免费步行。",
+        "hours": "白天从公共人行道看外立面。",
+        "price": "公共区域免费步行。"
+      },
+      "en": {
+        "name": "Hostynnyi Dvir",
+        "history": "Luigi Rusca designed the early-nineteenth-century trading court, whose long perimeter defines part of the square. See the historic exterior from Kontraktova Square.",
+        "focus": "Frame the façade and its repeated bays from public space on Kontraktova Square. Follow the square around any barriers and leave work entrances clear.",
+        "arrival": "Take the metro to Kontraktova Ploshcha, then follow the place pin on foot or by surface transit.",
+        "admission": "See the exterior from public pavement in daylight. Access to the public area is free.",
+        "hours": "See the exterior from public pavement in daylight.",
+        "price": "Access to the public area is free."
+      },
+      "uk": {
+        "name": "Гостиний двір",
+        "history": "Торговельний двір початку XIX століття спроєктував Луїджі Руска. Довгий периметр формує частину площі, звідки й оглядають історичний фасад.",
+        "focus": "З громадської частини площі зніміть фасад і повторювані прогони. Огородження обходьте площею, не перекриваючи будівельні входи.",
+        "arrival": "Їдьте метро до станції «Контрактова площа», а далі за позначкою пішки або наземним транспортом.",
+        "admission": "Оглядайте фасад удень з громадського тротуару. Прохід громадською територією безкоштовний.",
+        "hours": "Оглядайте фасад удень з громадського тротуару.",
+        "price": "Прохід громадською територією безкоштовний."
+      },
+      "ru": {
+        "name": "Гостиный двор",
+        "history": "Торговый двор начала XIX века спроектировал Луиджи Руска. Длинный периметр формирует часть площади, откуда виден исторический фасад.",
+        "focus": "С общественной части площади снимите фасад и повторяющиеся пролёты. Ограждения обходите по площади, оставляя свободным въезд для работ.",
+        "arrival": "Доезжайте до метро «Контрактовая площадь», затем следуйте по отметке пешком или наземным транспортом.",
+        "admission": "Осматривайте фасад днём с общественного тротуара. Проход по общественной территории бесплатный.",
+        "hours": "Осматривайте фасад днём с общественного тротуара.",
+        "price": "Проход по общественной территории бесплатный."
+      }
+    }
+  },
+  {
+    "slug": "podil-synagogue",
+    "address": "29 Shchekavytska Street, Kyiv",
+    "source": "https://podil.kyivcity.gov.ua/news/polikulturnyi-podil-ievrei",
+    "photoSource": "https://kyivpastfuture.com.ua/ru/synagoga-rozenberga-ystoryya/",
+    "photographer": "КВІДО",
+    "website": "https://podil.kyivcity.gov.ua/news/polikulturnyi-podil-ievrei",
+    "nearby": "saints-constantine-and-helen-church",
+    "map": "https://www.google.com/maps/search/?api=1&query=%D0%92%D0%B5%D0%BB%D0%B8%D0%BA%D0%B0%20%D1%85%D0%BE%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%20%D1%81%D0%B8%D0%BD%D0%B0%D0%B3%D0%BE%D0%B3%D0%B0%20%D0%BD%D0%B0%20%D0%9F%D0%BE%D0%B4%D0%BE%D0%BB%D1%96%2C%20%D0%9A%D0%B8%D1%97%D0%B2",
+    "manager": {
+      "zh": "基辅大合唱会堂犹太社群（礼拜使用）",
+      "en": "Kyiv Great Choral Synagogue congregation (worship use)",
+      "uk": "Громада Великої хоральної синагоги (богослужбове користування)",
+      "ru": "Община Большой хоральной синагоги (богослужебное пользование)"
+    },
+    "managementSource": "https://podil.kyivcity.gov.ua/news/polikulturnyi-podil-ievrei",
+    "kind": "worship",
+    "visitType": "worship",
+    "area": "podil",
+    "text": {
+      "zh": {
+        "name": "波迪尔大合唱犹太会堂",
+        "history": "又称罗森贝格会堂，是波迪尔历史悠久的犹太礼拜场所，临街立面仍能读到它在街区中的位置。",
+        "focus": "从谢卡维茨卡街看会堂正面。礼拜、参观和摄影按会堂当日安排，避免挡住门口。",
+        "arrival": "搭地铁到契约广场站，按本页地图步行或接驳至景点。",
+        "admission": "开放按堂区或会堂公布的礼拜与访问安排。 跟随堂区或会堂的访客安排。",
+        "hours": "开放按堂区或会堂公布的礼拜与访问安排。",
+        "price": "跟随堂区或会堂的访客安排。"
+      },
+      "en": {
+        "name": "Podil Great Choral Synagogue",
+        "history": "Also known as the Rosenberg Synagogue, this historic Jewish place of worship stands within Podil’s ordinary residential streetscape.",
+        "focus": "View the façade from Shchekavytska Street. Follow the synagogue’s instructions for services, visits and photography, and keep the entrance clear.",
+        "arrival": "Take the metro to Kontraktova Ploshcha, then follow the place pin on foot or by surface transit.",
+        "admission": "Entry follows the congregation’s service and visitor schedule. Follow the congregation’s visitor arrangements.",
+        "hours": "Entry follows the congregation’s service and visitor schedule.",
+        "price": "Follow the congregation’s visitor arrangements."
+      },
+      "uk": {
+        "name": "Велика хоральна синагога на Подолі",
+        "history": "Відома також як синагога Розенберга, ця історична юдейська святиня розташована серед житлової забудови Подолу.",
+        "focus": "Фасад оглядайте зі Щекавицької. Розклад, відвідування та зйомку узгоджуйте з правилами синагоги, залишайте вхід вільним.",
+        "arrival": "Їдьте метро до станції «Контрактова площа», а далі за позначкою пішки або наземним транспортом.",
+        "admission": "Вхід — за розкладом богослужінь і відвідувань громади. Дотримуйтеся правил відвідування громади.",
+        "hours": "Вхід — за розкладом богослужінь і відвідувань громади.",
+        "price": "Дотримуйтеся правил відвідування громади."
+      },
+      "ru": {
+        "name": "Большая хоральная синагога на Подоле",
+        "history": "Эта историческая иудейская святыня, известная также как синагога Розенберга, стоит среди жилой застройки Подола.",
+        "focus": "Фасад смотрите со Щекавицкой. Расписание, посещение и съёмку сверяйте с правилами синагоги, оставляйте вход свободным.",
+        "arrival": "Доезжайте до метро «Контрактовая площадь», затем следуйте по отметке пешком или наземным транспортом.",
+        "admission": "Вход по расписанию богослужений и посещений общины. Следуйте правилам посещения общины.",
+        "hours": "Вход по расписанию богослужений и посещений общины.",
+        "price": "Следуйте правилам посещения общины."
+      }
+    }
+  },
+  {
+    "slug": "zamkova-hora",
+    "address": "Castle Hill stair approach from Andriivskyi Descent, Kyiv",
+    "source": "https://guide.kyivcity.gov.ua/places/ohlyadovyy-maydanchyk-na-zamkoviy-hori",
+    "photoSource": "https://guide.kyivcity.gov.ua/places/ohlyadovyy-maydanchyk-na-zamkoviy-hori",
+    "photographer": "Kyiv City Guide",
+    "website": "https://guide.kyivcity.gov.ua/places/ohlyadovyy-maydanchyk-na-zamkoviy-hori",
+    "nearby": "cross-exaltation-church",
+    "map": "https://www.google.com/maps/search/?api=1&query=%D0%97%D0%B0%D0%BC%D0%BA%D0%BE%D0%B2%D0%B0%20%D0%B3%D0%BE%D1%80%D0%B0%2C%20%D0%9A%D0%B8%D1%97%D0%B2",
+    "manager": null,
+    "managementSource": null,
+    "kind": "outdoor",
+    "visitType": "outdoor",
+    "area": "podil",
+    "text": {
+      "zh": {
+        "name": "城堡山",
+        "history": "老城堡曾立在这处陡坡山丘上。现在可从山顶辨认安德烈教堂、波迪尔屋顶和另一侧的沃兹德维任卡。",
+        "focus": "从安德烈斜坡寻找通往山脊的阶梯。选择干燥白天走，从稳定的步道上拍屋顶，避开松土坡缘。",
+        "arrival": "搭地铁到契约广场站，按本页地图步行或接驳至景点。",
+        "admission": "白天安排步行，按当天现场标示选择可通行的入口。 公共区域免费步行。",
+        "hours": "白天安排步行，按当天现场标示选择可通行的入口。",
+        "price": "公共区域免费步行。"
+      },
+      "en": {
+        "name": "Zamkova Hora Castle Hill",
+        "history": "Kyiv’s old castle once stood on this steep hill. The summit offers a view of Saint Andrew’s Church, Podil roofs and Vozdvyzhenka on the other side.",
+        "focus": "Look for the stair approach from Andriivskyi Descent. Go in daylight on a dry day and take rooftop photos from a stable path, clear of loose edges.",
+        "arrival": "Take the metro to Kontraktova Ploshcha, then follow the place pin on foot or by surface transit.",
+        "admission": "Plan a daylight visit using the open public approaches. Access to the public area is free.",
+        "hours": "Plan a daylight visit using the open public approaches.",
+        "price": "Access to the public area is free."
+      },
+      "uk": {
+        "name": "Замкова гора",
+        "history": "На крутому пагорбі колись стояв київський замок. Тепер згори видно Андріївську церкву, дахи Подолу й Воздвиженку.",
+        "focus": "З Андріївського узвозу знайдіть сходи на гору. Ідіть удень у суху погоду, знімайте з твердої стежки подалі від осипів.",
+        "arrival": "Їдьте метро до станції «Контрактова площа», а далі за позначкою пішки або наземним транспортом.",
+        "admission": "Плануйте прогулянку у світлу пору та користуйтеся відкритими підходами. Прохід громадською територією безкоштовний.",
+        "hours": "Плануйте прогулянку у світлу пору та користуйтеся відкритими підходами.",
+        "price": "Прохід громадською територією безкоштовний."
+      },
+      "ru": {
+        "name": "Замковая гора",
+        "history": "На крутом холме когда-то стоял киевский замок. Сейчас сверху видны Андреевская церковь, крыши Подола и Воздвиженка.",
+        "focus": "С Андреевского спуска найдите лестницу на гору. Идите днём в сухую погоду, снимайте с устойчивой тропы вдали от осыпей.",
+        "arrival": "Доезжайте до метро «Контрактовая площадь», затем следуйте по отметке пешком или наземным транспортом.",
+        "admission": "Гуляйте днём и пользуйтесь открытыми подходами. Проход по общественной территории бесплатный.",
+        "hours": "Гуляйте днём и пользуйтесь открытыми подходами.",
+        "price": "Проход по общественной территории бесплатный."
+      }
+    }
+  },
+  {
+    "slug": "shchekavytsia",
+    "address": "42 Olehivska Street approach, Kyiv",
+    "source": "https://guide.kyivcity.gov.ua/places/ohlyadovyy-maydanchyk-na-hori-shchekavytsya",
+    "photoSource": "https://guide.kyivcity.gov.ua/places/ohlyadovyy-maydanchyk-na-hori-shchekavytsya",
+    "photographer": "Kyiv City Guide",
+    "website": "https://guide.kyivcity.gov.ua/places/ohlyadovyy-maydanchyk-na-hori-shchekavytsya",
+    "nearby": "zamkova-hora",
+    "map": "https://www.google.com/maps/search/?api=1&query=%D0%93%D0%BE%D1%80%D0%B0%20%D0%A9%D0%B5%D0%BA%D0%B0%D0%B2%D0%B8%D1%86%D1%8F%2C%20%D0%9A%D0%B8%D1%97%D0%B2",
+    "manager": null,
+    "managementSource": null,
+    "kind": "outdoor",
+    "visitType": "outdoor",
+    "area": "podil",
+    "text": {
+      "zh": {
+        "name": "谢卡维察山",
+        "history": "谢卡维察是波迪尔西侧的历史山丘，奥列希夫斯卡街一带的高处可俯瞰街谷与下城。",
+        "focus": "以奥列希夫斯卡街 42 号附近为导航起点，循公共道路上坡。在远离坡缘的位置拍波迪尔屋顶。",
+        "arrival": "搭地铁到契约广场站，按本页地图步行或接驳至景点。",
+        "admission": "白天安排步行，按当天现场标示选择可通行的入口。 公共区域免费步行。",
+        "hours": "白天安排步行，按当天现场标示选择可通行的入口。",
+        "price": "公共区域免费步行。"
+      },
+      "en": {
+        "name": "Shchekavytsia Hill",
+        "history": "Shchekavytsia is a historic hill west of Podil. Higher ground near Olehivska Street looks over the street valleys and Lower Town.",
+        "focus": "Navigate towards 42 Olehivska and climb on public paths. Find a position back from the edge for a photograph over Podil.",
+        "arrival": "Take the metro to Kontraktova Ploshcha, then follow the place pin on foot or by surface transit.",
+        "admission": "Plan a daylight visit using the open public approaches. Access to the public area is free.",
+        "hours": "Plan a daylight visit using the open public approaches.",
+        "price": "Access to the public area is free."
+      },
+      "uk": {
+        "name": "Гора Щекавиця",
+        "history": "Щекавиця — історична гора на захід від Подолу. З височини біля Олегівської видно вуличні долини й нижнє місто.",
+        "focus": "Орієнтуйтеся на Олегівську, 42, і піднімайтеся відкритими шляхами. Знімайте Поділ із місця подалі від краю схилу.",
+        "arrival": "Їдьте метро до станції «Контрактова площа», а далі за позначкою пішки або наземним транспортом.",
+        "admission": "Плануйте прогулянку у світлу пору та користуйтеся відкритими підходами. Прохід громадською територією безкоштовний.",
+        "hours": "Плануйте прогулянку у світлу пору та користуйтеся відкритими підходами.",
+        "price": "Прохід громадською територією безкоштовний."
+      },
+      "ru": {
+        "name": "Гора Щекавица",
+        "history": "Щекавица — историческая гора к западу от Подола. С высоты у Олеговской видны долины улиц и нижний город.",
+        "focus": "Ориентируйтесь на Олеговскую, 42, и поднимайтесь по открытым путям. Снимайте Подол с места вдали от края склона.",
+        "arrival": "Доезжайте до метро «Контрактовая площадь», затем следуйте по отметке пешком или наземным транспортом.",
+        "admission": "Гуляйте днём и пользуйтесь открытыми подходами. Проход по общественной территории бесплатный.",
+        "hours": "Гуляйте днём и пользуйтесь открытыми подходами.",
+        "price": "Проход по общественной территории бесплатный."
+      }
+    }
+  },
+  {
+    "slug": "yordanske-lake",
+    "address": "Yordanske Lake, west of Obolonskyi Avenue, Kyiv",
+    "source": "https://uk.wikipedia.org/wiki/%D0%99%D0%BE%D1%80%D0%B4%D0%B0%D0%BD%D1%81%D1%8C%D0%BA%D0%B5_%D0%BE%D0%B7%D0%B5%D1%80%D0%BE",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:%D0%98%D0%BE%D1%80%D0%B4%D0%B0%D0%BD%D1%81%D0%BA%D0%BE%D0%B5_%D0%BE%D0%B7%D0%B5%D1%80%D0%BE.jpg",
+    "photographer": "Wikimedia Commons",
+    "website": "https://uk.wikipedia.org/wiki/%D0%99%D0%BE%D1%80%D0%B4%D0%B0%D0%BD%D1%81%D1%8C%D0%BA%D0%B5_%D0%BE%D0%B7%D0%B5%D1%80%D0%BE",
+    "nearby": "kyrylivske-lake",
+    "map": "https://www.google.com/maps/search/?api=1&query=%D0%99%D0%BE%D1%80%D0%B4%D0%B0%D0%BD%D1%81%D1%8C%D0%BA%D0%B5%20%D0%BE%D0%B7%D0%B5%D1%80%D0%BE%2C%20%D0%9A%D0%B8%D1%97%D0%B2",
+    "manager": {
+      "zh": "基辅市水域养护企业 Pleso（岸线养护）",
+      "en": "Kyiv municipal enterprise Pleso (shoreline maintenance)",
+      "uk": "КП «Плесо» (утримання прибережної смуги)",
+      "ru": "КП «Плесо» (содержание береговой полосы)"
+    },
+    "managementSource": "https://media-stg.kyivcity.gov.ua/kyivcity/sites/13/%D0%97%D0%B2%D1%96%D1%82%D0%BD%D1%96%D1%81%D1%82%D1%8C/%20%D0%97%D0%92%D0%86%D0%A2%20%D0%B7%D0%B0%202024%20%D1%80%D1%96%D0%BA.pdf#page=17",
+    "kind": "outdoor",
+    "visitType": "outdoor",
+    "area": "north",
+    "text": {
+      "zh": {
+        "name": "约尔丹斯凯湖",
+        "history": "约尔丹斯凯湖也叫奥佩琴一号，是利用波恰伊纳旧河道一带形成的排水湖群之一。",
+        "focus": "按本页地图找约尔丹斯凯湖岸，挑开阔步道拍水面和城市天际线。把这站当作岸边散步。",
+        "arrival": "从奥博隆地铁站出发，按地图走向约尔丹斯凯湖可通行的湖岸。",
+        "admission": "白天安排步行，按当天现场标示选择可通行的入口。 公共区域免费步行。",
+        "hours": "白天安排步行，按当天现场标示选择可通行的入口。",
+        "price": "公共区域免费步行。"
+      },
+      "en": {
+        "name": "Yordanske Lake",
+        "history": "Yordanske, also known as Opechen 1, is one of the drainage lakes in the former Pochaina channel area.",
+        "focus": "Use this lake’s pin to find the bank, then frame the water and city skyline from an open stretch of path. Plan it as a shore walk.",
+        "arrival": "Take the metro to Obolon, then follow the place pin on foot or by surface transit.",
+        "admission": "Plan a daylight visit using the open public approaches. Access to the public area is free.",
+        "hours": "Plan a daylight visit using the open public approaches.",
+        "price": "Access to the public area is free."
+      },
+      "uk": {
+        "name": "Йорданське озеро",
+        "history": "Йорданське, або Опечень-1, належить до системи дренажних водойм у районі колишнього русла Почайни.",
+        "focus": "Знайдіть берег за позначкою озера й зніміть воду та обрій міста з відкритої ділянки стежки. Заплануйте прогулянку берегом.",
+        "arrival": "Їдьте метро до станції «Оболонь», а далі за позначкою пішки або наземним транспортом.",
+        "admission": "Плануйте прогулянку у світлу пору та користуйтеся відкритими підходами. Прохід громадською територією безкоштовний.",
+        "hours": "Плануйте прогулянку у світлу пору та користуйтеся відкритими підходами.",
+        "price": "Прохід громадською територією безкоштовний."
+      },
+      "ru": {
+        "name": "Иорданское озеро",
+        "history": "Иорданское, или Опечень-1, относится к системе дренажных водоёмов в районе прежнего русла Почайны.",
+        "focus": "Найдите берег по отметке озера и снимите воду с городским горизонтом с открытого участка тропы. Запланируйте прогулку по берегу.",
+        "arrival": "Доезжайте до метро «Оболонь», затем следуйте по отметке пешком или наземным транспортом.",
+        "admission": "Гуляйте днём и пользуйтесь открытыми подходами. Проход по общественной территории бесплатный.",
+        "hours": "Гуляйте днём и пользуйтесь открытыми подходами.",
+        "price": "Проход по общественной территории бесплатный."
+      }
+    }
+  },
+  {
+    "slug": "kyrylivske-lake",
+    "address": "Kyrylivske Lake, between Obolonskyi Avenue and Dobrynynska Street, Kyiv",
+    "source": "https://uk.wikipedia.org/wiki/%D0%9A%D0%B8%D1%80%D0%B8%D0%BB%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B5_%D0%BE%D0%B7%D0%B5%D1%80%D0%BE",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B8%D1%80%D0%B8%D0%BB%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B5_%D0%BE%D0%B7%D0%B5%D1%80%D0%BE.JPG",
+    "photographer": "Wikimedia Commons",
+    "website": "https://uk.wikipedia.org/wiki/%D0%9A%D0%B8%D1%80%D0%B8%D0%BB%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B5_%D0%BE%D0%B7%D0%B5%D1%80%D0%BE",
+    "nearby": "yordanske-lake",
+    "map": "https://www.google.com/maps/search/?api=1&query=%D0%9A%D0%B8%D1%80%D0%B8%D0%BB%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B5%20%D0%BE%D0%B7%D0%B5%D1%80%D0%BE%2C%20%D0%9A%D0%B8%D1%97%D0%B2",
+    "manager": {
+      "zh": "基辅市水域养护企业 Pleso（岸线养护）",
+      "en": "Kyiv municipal enterprise Pleso (shoreline maintenance)",
+      "uk": "КП «Плесо» (утримання прибережної смуги)",
+      "ru": "КП «Плесо» (содержание береговой полосы)"
+    },
+    "managementSource": "https://media-stg.kyivcity.gov.ua/kyivcity/sites/13/%D0%97%D0%B2%D1%96%D1%82%D0%BD%D1%96%D1%81%D1%82%D1%8C/%20%D0%97%D0%92%D0%86%D0%A2%20%D0%B7%D0%B0%202024%20%D1%80%D1%96%D0%BA.pdf#page=17",
+    "kind": "outdoor",
+    "visitType": "outdoor",
+    "area": "north",
+    "text": {
+      "zh": {
+        "name": "基里利夫斯凯湖",
+        "history": "湖泊在 20 世纪 70 年代形成于波恰伊纳旧河道地带，与邻近的约尔丹斯凯湖都是奥佩琴湖群的一部分。",
+        "focus": "从波恰伊纳站出发，按专属地图走到可通行的岸边。拍摄时让近处水岸和远处城市建筑一同入镜。",
+        "arrival": "从波恰伊纳地铁站出发，按地图走向基里利夫斯凯湖可通行的湖岸。",
+        "admission": "白天安排步行，按当天现场标示选择可通行的入口。 公共区域免费步行。",
+        "hours": "白天安排步行，按当天现场标示选择可通行的入口。",
+        "price": "公共区域免费步行。"
+      },
+      "en": {
+        "name": "Kyrylivske Lake",
+        "history": "The lake formed in the 1970s along the former Pochaina channel. It belongs to the Opechen chain, as does neighbouring Yordanske Lake.",
+        "focus": "Start at Pochaina and follow the lake pin to an open bank path. Frame the near shore with the city buildings opposite.",
+        "arrival": "Take the metro to Pochaina, then follow the place pin on foot or by surface transit.",
+        "admission": "Plan a daylight visit using the open public approaches. Access to the public area is free.",
+        "hours": "Plan a daylight visit using the open public approaches.",
+        "price": "Access to the public area is free."
+      },
+      "uk": {
+        "name": "Кирилівське озеро",
+        "history": "Озеро сформувалося в 1970-х роках на місці старого русла Почайни. Разом із сусіднім Йорданським воно входить до системи Опечень.",
+        "focus": "Від «Почайни» йдіть за позначкою до відкритого берега. У кадр візьміть ближній берег і забудову навпроти.",
+        "arrival": "Їдьте метро до станції «Почайна», а далі за позначкою пішки або наземним транспортом.",
+        "admission": "Плануйте прогулянку у світлу пору та користуйтеся відкритими підходами. Прохід громадською територією безкоштовний.",
+        "hours": "Плануйте прогулянку у світлу пору та користуйтеся відкритими підходами.",
+        "price": "Прохід громадською територією безкоштовний."
+      },
+      "ru": {
+        "name": "Кирилловское озеро",
+        "history": "Озеро сформировалось в 1970-х годах на месте старого русла Почайны. Вместе с соседним Иорданским входит в систему Опечень.",
+        "focus": "От «Почайны» идите по отметке к открытому берегу. Включите в кадр ближний берег и застройку напротив.",
+        "arrival": "Доезжайте до метро «Почайна», затем следуйте по отметке пешком или наземным транспортом.",
+        "admission": "Гуляйте днём и пользуйтесь открытыми подходами. Проход по общественной территории бесплатный.",
+        "hours": "Гуляйте днём и пользуйтесь открытыми подходами.",
+        "price": "Проход по общественной территории бесплатный."
+      }
+    }
+  },
+  {
+    "slug": "obolonskyi-island",
+    "address": "Obolonskyi Island, access via Azov Wave Bridge, Kyiv",
+    "source": "https://obolon.kyivcity.gov.ua/news/sohodni-vidkryly-novyi-pishokhidnyi-mist-na-obolonskyi-ostriv-shcho-ziednuiu-naberezhnu-ta-park-natalka",
+    "photoSource": "https://obolon.kyivcity.gov.ua/news/sohodni-vidkryly-novyi-pishokhidnyi-mist-na-obolonskyi-ostriv-shcho-ziednuiu-naberezhnu-ta-park-natalka",
+    "photographer": "Kyiv City Guide",
+    "website": "https://obolon.kyivcity.gov.ua/news/sohodni-vidkryly-novyi-pishokhidnyi-mist-na-obolonskyi-ostriv-shcho-ziednuiu-naberezhnu-ta-park-natalka",
+    "nearby": "azov-wave-bridge",
+    "map": "https://www.google.com/maps/search/?api=1&query=%D0%9E%D0%B1%D0%BE%D0%BB%D0%BE%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9%20%D0%BE%D1%81%D1%82%D1%80%D1%96%D0%B2%2C%20%D0%9A%D0%B8%D1%97%D0%B2",
+    "manager": {
+      "zh": "基辅市水域养护企业 Pleso（岸线养护）",
+      "en": "Kyiv municipal enterprise Pleso (shoreline maintenance)",
+      "uk": "КП «Плесо» (утримання прибережної смуги)",
+      "ru": "КП «Плесо» (содержание береговой полосы)"
+    },
+    "managementSource": "https://minio.kyivcity.gov.ua/kyivcity/sites/32/uploaded-files/ilovepdfmerged-4.pdf#page=70",
+    "kind": "outdoor",
+    "visitType": "outdoor",
+    "area": "north",
+    "text": {
+      "zh": {
+        "name": "奥博隆岛",
+        "history": "岛上是第聂伯河的公共休闲空间，步行、跑步与骑行路线各有安排。2024 年开放的新桥把岛与纳塔尔卡公园连接起来。",
+        "focus": "过桥后沿岛上标示的步行路线走，避开快速骑行道。从岛岸回望公园方向拍河湾。",
+        "arrival": "搭地铁到明斯卡站，按本页地图步行或接驳至景点。",
+        "admission": "白天安排步行，按当天现场标示选择可通行的入口。 公共区域免费步行。",
+        "hours": "白天安排步行，按当天现场标示选择可通行的入口。",
+        "price": "公共区域免费步行。"
+      },
+      "en": {
+        "name": "Obolonskyi Island",
+        "history": "The island is a public Dnipro recreation area with routes for walking, running and cycling. A new bridge opened in 2024, connecting it with Natalka Park.",
+        "focus": "After crossing, follow the island’s signed walking route and keep clear of faster cycle traffic. Look back from the shore for a view of the bay and park.",
+        "arrival": "Take the metro to Minska, then follow the place pin on foot or by surface transit.",
+        "admission": "Plan a daylight visit using the open public approaches. Access to the public area is free.",
+        "hours": "Plan a daylight visit using the open public approaches.",
+        "price": "Access to the public area is free."
+      },
+      "uk": {
+        "name": "Оболонський острів",
+        "history": "Острів є громадською зоною відпочинку на Дніпрі з маршрутами для прогулянок, бігу й велосипедів. Новий міст з’єднав його з парком «Наталка» у 2024 році.",
+        "focus": "За мостом ідіть позначеним пішохідним маршрутом і не виходьте на швидку велодоріжку. З берега озирніться на затоку й парк.",
+        "arrival": "Їдьте метро до станції «Мінська», а далі за позначкою пішки або наземним транспортом.",
+        "admission": "Плануйте прогулянку у світлу пору та користуйтеся відкритими підходами. Прохід громадською територією безкоштовний.",
+        "hours": "Плануйте прогулянку у світлу пору та користуйтеся відкритими підходами.",
+        "price": "Прохід громадською територією безкоштовний."
+      },
+      "ru": {
+        "name": "Оболонский остров",
+        "history": "Остров — общественная зона отдыха на Днепре с маршрутами для прогулок, бега и велосипедов. Новый мост связал его с парком «Наталка» в 2024 году.",
+        "focus": "За мостом идите по обозначенному пешеходному маршруту и не выходите на скоростную велодорожку. С берега оглянитесь на залив и парк.",
+        "arrival": "Доезжайте до метро «Минская», затем следуйте по отметке пешком или наземным транспортом.",
+        "admission": "Гуляйте днём и пользуйтесь открытыми подходами. Проход по общественной территории бесплатный.",
+        "hours": "Гуляйте днём и пользуйтесь открытыми подходами.",
+        "price": "Проход по общественной территории бесплатный."
+      }
+    }
+  },
+  {
+    "slug": "verbne-lake",
+    "address": "10A Pryozerna Street, Kyiv",
+    "source": "https://guide.kyivcity.gov.ua/places/ozero-verbne",
+    "photoSource": "https://kiev-foto.info/en/places/waterbodies/3184-verbne-lake-in-obolon",
+    "photographer": "Kiev-Foto",
+    "website": "https://guide.kyivcity.gov.ua/places/ozero-verbne",
+    "nearby": "natalka-park",
+    "map": "https://www.google.com/maps/search/?api=1&query=%D0%9E%D0%B7%D0%B5%D1%80%D0%BE%20%D0%92%D0%B5%D1%80%D0%B1%D0%BD%D0%B5%2C%20%D0%9A%D0%B8%D1%97%D0%B2",
+    "manager": {
+      "zh": "基辅市水域养护企业 Pleso（岸线养护）",
+      "en": "Kyiv municipal enterprise Pleso (shoreline maintenance)",
+      "uk": "КП «Плесо» (утримання прибережної смуги)",
+      "ru": "КП «Плесо» (содержание береговой полосы)"
+    },
+    "managementSource": "https://media-stg.kyivcity.gov.ua/kyivcity/sites/13/%D0%97%D0%B2%D1%96%D1%82%D0%BD%D1%96%D1%81%D1%82%D1%8C/%20%D0%97%D0%92%D0%86%D0%A2%20%D0%B7%D0%B0%202024%20%D1%80%D1%96%D0%BA.pdf#page=17",
+    "kind": "outdoor",
+    "visitType": "outdoor",
+    "area": "north",
+    "text": {
+      "zh": {
+        "name": "韦尔布内湖",
+        "history": "韦尔布内湖在奥博隆河岸腹地，与波恰伊纳旧河道上的两处湖泊各有独立岸线和入口。",
+        "focus": "从普里奥泽尔纳街进入岸边步道，在公共区域拍水面。游泳安排看当日水域公告。",
+        "arrival": "从奥博隆地铁站出发，按地图走向韦尔布内湖可通行的湖岸。",
+        "admission": "白天安排步行，按当天现场标示选择可通行的入口。 公共区域免费步行。",
+        "hours": "白天安排步行，按当天现场标示选择可通行的入口。",
+        "price": "公共区域免费步行。"
+      },
+      "en": {
+        "name": "Verbne Lake",
+        "history": "Verbne is a separate lake inland from the Obolon riverfront, with its own shoreline and access independent of the nearby Opechen lakes.",
+        "focus": "Reach the shore from Pryozerna Street and photograph from public space. Check the current water notices if considering a swim.",
+        "arrival": "Take the metro to Obolon, then follow the place pin on foot or by surface transit.",
+        "admission": "Plan a daylight visit using the open public approaches. Access to the public area is free.",
+        "hours": "Plan a daylight visit using the open public approaches.",
+        "price": "Access to the public area is free."
+      },
+      "uk": {
+        "name": "Озеро Вербне",
+        "history": "Вербне — окрема водойма всередині Оболоні зі своїм берегом і підходом, відмінна від сусідніх озер системи Опечень.",
+        "focus": "Від Приозерної вийдіть на берег і знімайте з відкритої ділянки. Перед купанням перегляньте поточні повідомлення про водойму.",
+        "arrival": "Їдьте метро до станції «Оболонь», а далі за позначкою пішки або наземним транспортом.",
+        "admission": "Плануйте прогулянку у світлу пору та користуйтеся відкритими підходами. Прохід громадською територією безкоштовний.",
+        "hours": "Плануйте прогулянку у світлу пору та користуйтеся відкритими підходами.",
+        "price": "Прохід громадською територією безкоштовний."
+      },
+      "ru": {
+        "name": "Озеро Вербное",
+        "history": "Вербное — отдельный водоём внутри Оболони со своим берегом и подходом, отличный от соседних озёр системы Опечень.",
+        "focus": "От Приозёрной выйдите к берегу и снимайте с открытого участка. Перед купанием проверьте текущие объявления о водоёме.",
+        "arrival": "Доезжайте до метро «Оболонь», затем следуйте по отметке пешком или наземным транспортом.",
+        "admission": "Гуляйте днём и пользуйтесь открытыми подходами. Проход по общественной территории бесплатный.",
+        "hours": "Гуляйте днём и пользуйтесь открытыми подходами.",
+        "price": "Проход по общественной территории бесплатный."
+      }
+    }
+  },
+  {
+    "slug": "mezhyhirska-street",
+    "address": "2–19 Mezhyhirska Street, Kyiv",
+    "source": "https://guide.kyivcity.gov.ua/places/vulytsya-mezhyhirska",
+    "photoSource": "https://tykyiv.com/news/na-podoli-vidnovili-originalnii-vigliad-fasadu-istorichnogo-budinku-foto/",
+    "photographer": "ТиКиїв",
+    "website": "https://guide.kyivcity.gov.ua/places/vulytsya-mezhyhirska",
+    "nearby": "hostynnyi-dvir",
+    "map": "https://www.google.com/maps/search/?api=1&query=%D0%9C%D0%B5%D0%B6%D0%B8%D0%B3%D1%96%D1%80%D1%81%D1%8C%D0%BA%D0%B0%20%D0%B2%D1%83%D0%BB%D0%B8%D1%86%D1%8F%2C%20%D0%9A%D0%B8%D1%97%D0%B2",
+    "manager": null,
+    "managementSource": null,
+    "kind": "outdoor",
+    "visitType": "outdoor",
+    "area": "podil",
+    "text": {
+      "zh": {
+        "name": "梅日希尔斯卡街",
+        "history": "这条波迪尔老街在 1869 年获得现名。契约广场附近的住宅街段仍能看到老商住区的街屋尺度。",
+        "focus": "从契约广场向北步行，看 2 至 19 号之间的临街建筑。拍照时从人行道取景，留意转角楼的窗线和檐口。",
+        "arrival": "搭地铁到契约广场站，按本页地图步行或接驳至景点。",
+        "admission": "白天安排步行，按当天现场标示选择可通行的入口。 公共区域免费步行。",
+        "hours": "白天安排步行，按当天现场标示选择可通行的入口。",
+        "price": "公共区域免费步行。"
+      },
+      "en": {
+        "name": "Mezhyhirska Street",
+        "history": "The historic Podil street received its current name in 1869. Residential buildings near Kontraktova Square preserve the scale of the former merchants’ quarter.",
+        "focus": "Walk north from Kontraktova to see the street fronts between numbers 2 and 19. Frame corner windows and cornices from the pavement.",
+        "arrival": "Take the metro to Kontraktova Ploshcha, then follow the place pin on foot or by surface transit.",
+        "admission": "Plan a daylight visit using the open public approaches. Access to the public area is free.",
+        "hours": "Plan a daylight visit using the open public approaches.",
+        "price": "Access to the public area is free."
+      },
+      "uk": {
+        "name": "Межигірська вулиця",
+        "history": "Історична вулиця отримала нинішню назву 1869 року. Біля Контрактової зберігся масштаб давньої купецької забудови.",
+        "focus": "Від Контрактової йдіть на північ повз будинки № 2–19. З тротуару зніміть лінії вікон і карнизи наріжних будинків.",
+        "arrival": "Їдьте метро до станції «Контрактова площа», а далі за позначкою пішки або наземним транспортом.",
+        "admission": "Плануйте прогулянку у світлу пору та користуйтеся відкритими підходами. Прохід громадською територією безкоштовний.",
+        "hours": "Плануйте прогулянку у світлу пору та користуйтеся відкритими підходами.",
+        "price": "Прохід громадською територією безкоштовний."
+      },
+      "ru": {
+        "name": "Межигорская улица",
+        "history": "Историческая улица получила нынешнее название в 1869 году. У Контрактовой сохранился масштаб старой купеческой застройки.",
+        "focus": "От Контрактовой идите на север вдоль домов № 2–19. С тротуара снимите линии окон и карнизы угловых зданий.",
+        "arrival": "Доезжайте до метро «Контрактовая площадь», затем следуйте по отметке пешком или наземным транспортом.",
+        "admission": "Гуляйте днём и пользуйтесь открытыми подходами. Проход по общественной территории бесплатный.",
+        "hours": "Гуляйте днём и пользуйтесь открытыми подходами.",
+        "price": "Проход по общественной территории бесплатный."
+      }
+    }
+  },
+  {
+    "slug": "havanskyi-bridge",
+    "address": "Havanskyi Bridge over Kyiv Harbour, Kyiv",
+    "source": "https://uk.wikipedia.org/wiki/%D0%93%D0%B0%D0%B2%D0%B0%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BC%D1%96%D1%81%D1%82",
+    "photoSource": "https://www.welesgard.com/objects/gavanskij-mist",
+    "photographer": "Welesgard",
+    "website": "https://uk.wikipedia.org/wiki/%D0%93%D0%B0%D0%B2%D0%B0%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BC%D1%96%D1%81%D1%82",
+    "nearby": "river-station",
+    "map": "https://www.google.com/maps/search/?api=1&query=%D0%93%D0%B0%D0%B2%D0%B0%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9%20%D0%BC%D1%96%D1%81%D1%82%2C%20%D0%9A%D0%B8%D1%97%D0%B2",
+    "manager": null,
+    "managementSource": null,
+    "kind": "outdoor",
+    "visitType": "outdoor",
+    "area": "north",
+    "text": {
+      "zh": {
+        "name": "基辅港湾大桥",
+        "history": "港湾大桥跨过基辅港入口，把波迪尔侧滨河路与北面的道路接起来。桥面上可以分辨港池和第聂伯河主河道。",
+        "focus": "有开放人行通道时沿标线走，拍照选靠岸公共区域。桥上车流大，避免在狭窄处久停。",
+        "arrival": "波迪尔河岸一侧可从邮政广场沿开放道路接近桥头，港区和北侧可按地图搭地面交通。",
+        "admission": "白天安排步行，按当天现场标示选择可通行的入口。 公共区域免费步行。",
+        "hours": "白天安排步行，按当天现场标示选择可通行的入口。",
+        "price": "公共区域免费步行。"
+      },
+      "en": {
+        "name": "Havanskyi Bridge",
+        "history": "The bridge crosses the entrance to Kyiv Harbour, connecting the Podil waterfront road with roads to the north. From the crossing, the harbour basin and the Dnipro are distinct.",
+        "focus": "Use the marked pedestrian route when open and choose public space near the bank for photos. Traffic is heavy, so keep narrow sections clear.",
+        "arrival": "From Podil, approach the bridge on open waterfront streets from Poshtova. For the port and north side, use surface transit and the map.",
+        "admission": "Plan a daylight visit using the open public approaches. Access to the public area is free.",
+        "hours": "Plan a daylight visit using the open public approaches.",
+        "price": "Access to the public area is free."
+      },
+      "uk": {
+        "name": "Гаванський міст",
+        "history": "Міст перетинає вхід до київської гавані й сполучає набережну Подолу з дорогами на північ. Звідси розрізняються гавань і головне русло Дніпра.",
+        "focus": "Якщо пішохідний прохід відкритий, ідіть позначеним шляхом. Для фото обирайте відкриту ділянку біля берега й не затримуйтеся на вузьких місцях.",
+        "arrival": "З Подолу підійдіть до мосту від Поштової відкритими вулицями набережної. До північного боку й порту звірте наземний транспорт за картою.",
+        "admission": "Плануйте прогулянку у світлу пору та користуйтеся відкритими підходами. Прохід громадською територією безкоштовний.",
+        "hours": "Плануйте прогулянку у світлу пору та користуйтеся відкритими підходами.",
+        "price": "Прохід громадською територією безкоштовний."
+      },
+      "ru": {
+        "name": "Гаванский мост",
+        "history": "Мост пересекает вход в киевскую гавань и соединяет подольскую набережную с дорогами на север. Отсюда видны гавань и основное русло Днепра.",
+        "focus": "Если пешеходный проход открыт, идите по обозначенному пути. Для фото выбирайте открытую площадку у берега и не задерживайтесь в узких местах.",
+        "arrival": "Со стороны Подола подойдите от Почтовой по открытым улицам набережной. Для северной стороны и порта сверяйте наземный транспорт по карте.",
+        "admission": "Гуляйте днём и пользуйтесь открытыми подходами. Проход по общественной территории бесплатный.",
+        "hours": "Гуляйте днём и пользуйтесь открытыми подходами.",
+        "price": "Проход по общественной территории бесплатный."
+      }
+    }
+  }
+]

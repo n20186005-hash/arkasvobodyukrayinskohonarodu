@@ -155,7 +155,12 @@
     "website": "https://visitkyiv.com/uk/pamiatky/yaroslaviv-val/",
     "nearby": "golden-gate",
     "map": "https://maps.app.goo.gl/UbNaDp66tLLrsgBC6",
-    "manager": null,
+    "manager": {
+      "zh": "舍甫琴科区市政道路养护局（道路养护）",
+      "en": "Shevchenkivskyi District Municipal Road Maintenance Enterprise (road upkeep)",
+      "uk": "КП ШЕУ Шевченківського району (утримання дороги)",
+      "ru": "КП ШЭУ Шевченковского района (содержание дороги)"
+    },
     "kind": "outdoor",
     "visitType": "outdoor",
     "area": "upper",
@@ -188,7 +193,8 @@
         "arrival": "Доезжайте до станции метро «Золотые ворота» и следуйте к входу по отметке на карте.",
         "admission": "Гуляйте днём по общественным тротуарам и дорожкам. Вход бесплатный."
       }
-    }
+    },
+    "managementSource": "https://shev.kyivcity.gov.ua/news/robota-avtodorivtsiv-shevchenkivskogo-rayonu-6"
   },
   {
     "slug": "the-syrotkin-house",
@@ -199,7 +205,12 @@
     "website": "https://visitkyiv.com/sights-and-landmarks/the-syrotkin-house/",
     "nearby": "golden-gate",
     "map": "https://maps.app.goo.gl/RzWHoGqRDXYDCF286",
-    "manager": null,
+    "manager": {
+      "zh": "ISTIL Real Estate（公开报道列示业主）",
+      "en": "ISTIL Real Estate (reported owner)",
+      "uk": "ISTIL Real Estate (власник за даними публікації)",
+      "ru": "ISTIL Real Estate (собственник по данным публикации)"
+    },
     "kind": "exterior",
     "visitType": "exterior",
     "area": "upper",
@@ -232,7 +243,8 @@
         "arrival": "Доезжайте до станции метро «Золотые ворота» и следуйте к входу по отметке на карте.",
         "admission": "Осматривайте фасад днём с общественного тротуара бесплатно."
       }
-    }
+    },
+    "managementSource": "https://my.ua/articles/article/2025-06-18-komu-nalezhat-naividomishi-budivli-kiieva"
   },
   {
     "slug": "reitarska-street",
@@ -243,7 +255,12 @@
     "website": "https://visitkyiv.com/sights-and-landmarks/reitarska-street/",
     "nearby": "saint-sophia-cathedral",
     "map": "https://maps.app.goo.gl/RSxAYohpjrzH1Xrf9",
-    "manager": null,
+    "manager": {
+      "zh": "舍甫琴科区市政道路养护局（道路养护）",
+      "en": "Shevchenkivskyi District Municipal Road Maintenance Enterprise (road upkeep)",
+      "uk": "КП ШЕУ Шевченківського району (утримання дороги)",
+      "ru": "КП ШЭУ Шевченковского района (содержание дороги)"
+    },
     "kind": "outdoor",
     "visitType": "outdoor",
     "area": "upper",
@@ -276,7 +293,8 @@
         "arrival": "Доезжайте до станции метро «Золотые ворота» и следуйте к входу по отметке на карте.",
         "admission": "Гуляйте днём по общественным тротуарам и дорожкам. Вход бесплатный."
       }
-    }
+    },
+    "managementSource": "https://shev.kyivcity.gov.ua/news/kp-sheu-shevchenkivskogo-rayonu-zvitue"
   },
   {
     "slug": "mykhailivska-square",
@@ -287,7 +305,12 @@
     "website": "https://visitkyiv.com/sights-and-landmarks/mykhailivska-square/",
     "nearby": "st-michaels-monastery",
     "map": "https://maps.app.goo.gl/BbpaTb83p49NbHsd9",
-    "manager": null,
+    "manager": {
+      "zh": "舍甫琴科区市政道路养护局（道路养护）",
+      "en": "Shevchenkivskyi District Municipal Road Maintenance Enterprise (road upkeep)",
+      "uk": "КП ШЕУ Шевченківського району (утримання дороги)",
+      "ru": "КП ШЭУ Шевченковского района (содержание дороги)"
+    },
     "kind": "outdoor",
     "visitType": "outdoor",
     "area": "upper",
@@ -320,7 +343,8 @@
         "arrival": "Доезжайте до станции метро «Майдан Незалежности» и следуйте к входу по отметке на карте.",
         "admission": "Гуляйте днём по общественным тротуарам и дорожкам. Вход бесплатный."
       }
-    }
+    },
+    "managementSource": "https://shev.kyivcity.gov.ua/news/shchodnya-avtodorivtsi-rayonu-pratsyuyut-u-posilenomu-rezhimi-3"
   },
   {
     "slug": "lesia-ukrainka-theater",
@@ -1215,7 +1239,12 @@
     "website": "https://www.facebook.com/tarelkakiev/?locale=ru_RU",
     "nearby": "kyiv-planetarium",
     "map": "https://maps.app.goo.gl/kgmRyiq8wvU6uNL97",
-    "manager": null,
+    "manager": {
+      "zh": "乌克兰科学技术鉴定与信息研究所（修缮委托方）",
+      "en": "Ukrainian Institute of Scientific and Technical Expertise and Information (renovation client)",
+      "uk": "УкрІНТЕІ (замовник капітального ремонту)",
+      "ru": "УкрИНТЭИ (заказчик капитального ремонта)"
+    },
     "kind": "exterior",
     "visitType": "exterior",
     "area": "centre",
@@ -1248,7 +1277,8 @@
         "arrival": "Доезжайте до станции метро «Лыбедская» и следуйте к входу по отметке на карте.",
         "admission": "Осматривайте фасад днём с общественного тротуара бесплатно."
       }
-    }
+    },
+    "managementSource": "https://cs.org.ua/project/15-tarilka"
   },
   {
     "slug": "national-circus-of-ukraine",

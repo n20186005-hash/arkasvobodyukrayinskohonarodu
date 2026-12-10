@@ -34,12 +34,15 @@ export default function ExpandedVisitorGuide({ place, locale, manager, questions
   const schedule = visitorSchedules[place.slug];
   const access = accessByKind[data.kind];
   const cityGuide = cityGuideDetails[place.slug];
+  const cityVisit = cityGuide?.text[locale];
+  const cityHours = cityVisit && 'hours' in cityVisit ? cityVisit.hours : undefined;
+  const cityPrice = cityVisit && 'price' in cityVisit ? cityVisit.price : undefined;
   const accessDescription = cityGuide?.visitType === 'closed' ? admission : undefined;
   const freeAdmission = cityGuide?.visitType === 'gallery' ? admission : undefined;
   const address = locale === 'en' ? details.address : data.addresses[locale];
   const photoTip = expandedNearbyPhoto(place.slug, locale);
   const nearby = (podilWalkLinks[place.slug] ?? []).map(getPlace).filter((stop): stop is Place => Boolean(stop));
-  const operatorSource = nearbyOperators[place.slug]?.source ?? (cityGuide?.manager ? ('managementSource' in cityGuide ? cityGuide.managementSource : cityGuide.website) : undefined);
+  const operatorSource = nearbyOperators[place.slug]?.source ?? (cityGuide?.manager ? ('managementSource' in cityGuide ? cityGuide.managementSource ?? cityGuide.website : cityGuide.website) : undefined);
   const headingClass = 'font-display text-2xl font-semibold mb-4';
   const mapLink = <a className="underline" href={place.map} target="_blank" rel="noopener noreferrer">{mapLabel}</a>;
 
@@ -80,13 +83,13 @@ export default function ExpandedVisitorGuide({ place, locale, manager, questions
 
         <section id="visitor-hours">
           <h2 className={headingClass}>{hoursLabel}</h2>
-          <p>{schedule?.hours?.[locale] ?? accessDescription ?? access.hours[locale]}</p>
+          <p>{schedule?.hours?.[locale] ?? accessDescription ?? cityHours ?? access.hours[locale]}</p>
           <a className="underline inline-block mt-2" href={schedule?.url ?? details.website}>{labels.venueLink}</a>
         </section>
 
         <section>
           <h2 className={headingClass}>{priceLabel}</h2>
-          <p>{schedule?.price?.[locale] ?? accessDescription ?? freeAdmission ?? access.price[locale]}</p>
+          <p>{schedule?.price?.[locale] ?? accessDescription ?? cityPrice ?? freeAdmission ?? access.price[locale]}</p>
           {schedule?.ticketUrl && <a className="underline inline-block mt-2" href={schedule.ticketUrl}>{labels.venueLink}</a>}
         </section>
 
@@ -133,7 +136,7 @@ export default function ExpandedVisitorGuide({ place, locale, manager, questions
         <section id="visitor-reviews">
           <h2 className={headingClass}>{reviewsLabel}</h2>
           <a className="underline" href={rating?.url ?? place.map} target="_blank" rel="noopener noreferrer">
-            {rating ? `Tripadvisor ${rating.score}/5 (${rating.count})` : labels.reviewLink}
+            {rating ? `${rating.platform ?? 'Tripadvisor'} ${rating.score}/5 (${rating.count})` : labels.reviewLink}
           </a>
           {rating?.checked && <p className="mt-2 text-sm">{ui[locale].checked}{' · '}<time dateTime={rating.checked}>{rating.checked}</time></p>}
         </section>

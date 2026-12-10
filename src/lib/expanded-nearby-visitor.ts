@@ -1,5 +1,5 @@
 import type { PlaceLocale } from './places';
-import cityGuides from './kyiv-city-guides.json';
+import { cityGuides } from './kyiv-surroundings';
 import data from './expanded-nearby-visitor-data.json';
 
 type Localized = Record<PlaceLocale, string>;
@@ -118,8 +118,9 @@ export const visitorSchedules: Record<string, Schedule | undefined> = {
   },
 };
 
-export type VisitorRating = { score: string | number; count: number; url: string; checked?: string };
+export type VisitorRating = { score: string | number; count: number; url: string; checked?: string; platform?: 'Google Maps' | 'Tripadvisor' };
 export const expandedVisitorRatings: Record<string, VisitorRating | undefined> = {
+  'the-syrotkin-house': { score: '4.7', count: 101, platform: 'Google Maps', url: 'https://maps.app.goo.gl/RzWHoGqRDXYDCF286', checked: '2026-12-10' },
   'ivan-franko-theater': { score: '4.7', count: 30, url: 'https://www.tripadvisor.com/Attraction_Review-g294474-d3728138-Reviews-Ivan_Franko_National_Academic_Drama_Theatre-Kyiv.html', checked: '2026-12-10' },
   'kyiv-funicular': { score: '4.3', count: 1466, url: 'https://www.tripadvisor.com.sg/Attraction_Review-g294474-d2283869-Reviews-Kiev_Funicular-Kyiv.html', checked: '2026-12-10' },
   'kyiv-planetarium': { score: '4.1', count: 76, url: 'https://www.tripadvisor.com/Attractions-g294474-Activities-c49-t40-Kyiv.html', checked: '2026-12-10' },
