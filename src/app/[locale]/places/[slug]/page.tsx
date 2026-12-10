@@ -11,6 +11,7 @@ import { aboutTitle, nearbyAbout } from '@/lib/nearby-about';
 import { itineraryLabels, nearbyItineraries } from '@/lib/nearby-itineraries';
 import { guideLabels, nearbyGuides, venueReviews } from '@/lib/nearby-guide-details';
 import { nearbyAccess } from '@/lib/nearby-access';
+import { northEditorialLabels, northVisitNote } from '@/lib/kyiv-north-editorial';
 import { cityGuideDetails } from '@/lib/kyiv-surroundings';
 import { legacyVisit } from '@/lib/kyiv-legacy-visit';
 import { visitDetails, visitLabels } from '@/lib/place-visit';
@@ -58,12 +59,15 @@ export default async function PlacePage({params}:{params:Params}) {
  const legacy = legacyVisit(slug, locale);
  const siteOperator = nearbyOperators[slug] ?? legacy?.operator;
  const manager = siteOperator?.names[locale] ?? details?.text[locale][0];
- if (visitorData) {
+ const northNote = northVisitNote(slug, locale);
+ if (northNote) {
+   questions.push([northEditorialLabels[locale].faq, northNote.route]);
+ } else if (visitorData) {
    const labels = visitorSections[locale];
    const content = visitorData.text[locale];
    questions.push([labels.faqAccess, content.highlight], [labels.faqTip, content.tip]);
  }
- const mapLabel = photoTip ? `${expandedLabels.map} ${t.name}` : labels.map;
+ const mapLabel = northNote ? `${northEditorialLabels[locale].map} ${t.name}` : photoTip ? `${expandedLabels.map} ${t.name}` : labels.map;
  const visitSteps = [...new Set([details?.text[locale][1], t.visit].filter((step): step is string => Boolean(step)))];
  const [information, address, operator, arrival, tickets, website] = visitLabels[locale];
  const faq={'@context':'https://schema.org','@type':'FAQPage',mainEntity:questions.map(([q,a])=>({'@type':'Question',name:q,acceptedAnswer:{'@type':'Answer',text:a}}))};

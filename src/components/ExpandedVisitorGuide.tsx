@@ -2,7 +2,8 @@ import type { ReactNode } from 'react';
 import { getPlace, type Place, type PlaceLocale } from '@/lib/places';
 import { expandedNearbyLabels, expandedNearbyPhoto, nearbyOperators } from '@/lib/expanded-nearby';
 import { accessByKind, attractionKinds, expandedVisitors, lodgingAreas, visitorSchedules, visitorSections, type VisitorRating } from '@/lib/expanded-nearby-visitor';
-import { cityGuideDetails } from '@/lib/kyiv-surroundings';
+import { northAdditionalPhoto, northEditorialLabels, northVisitNote } from '@/lib/kyiv-north-editorial';
+import { cityGuideDetails, northOriginalMap } from '@/lib/kyiv-surroundings';
 import { guideLabels } from '@/lib/nearby-guide-details';
 import { itineraryLabels } from '@/lib/nearby-itineraries';
 import { podilWalkLinks } from '@/lib/podil-walk';
@@ -43,28 +44,59 @@ export default function ExpandedVisitorGuide({ place, locale, manager, questions
   const photoTip = expandedNearbyPhoto(place.slug, locale);
   const nearby = (podilWalkLinks[place.slug] ?? []).map(getPlace).filter((stop): stop is Place => Boolean(stop));
   const operatorSource = nearbyOperators[place.slug]?.source ?? (cityGuide?.manager ? ('managementSource' in cityGuide ? cityGuide.managementSource ?? cityGuide.website : cityGuide.website) : undefined);
+  const northNote = northVisitNote(place.slug, locale);
+  const editorial = northEditorialLabels[locale];
+  const originalMap = northNote ? northOriginalMap(place.slug) : undefined;
+  const additionalPhoto = northNote ? northAdditionalPhoto(place.slug) : undefined;
+  const nextStop = northNote && cityGuide ? getPlace(cityGuide.nearby) : undefined;
   const headingClass = 'font-display text-2xl font-semibold mb-4';
   const mapLink = <a className="underline" href={place.map} target="_blank" rel="noopener noreferrer">{mapLabel}</a>;
+
+  const aboutPlace = (
+    <section id="about-place" className="rounded-xl p-6 space-y-3" style={{ background: 'var(--bg-secondary)' }}>
+      <h2 className="font-display text-2xl font-semibold">
+        {expandedNearbyLabels[locale].about} {t.name}
+      </h2>
+      {manager && (
+        <p>
+          <strong>{expandedNearbyLabels[locale].management}</strong>{' · '}
+          {operatorSource ? <a className="underline" href={operatorSource}>{manager}</a> : manager}
+        </p>
+      )}
+      <p className="leading-relaxed">{t.history}</p>
+      {northNote && !manager && (
+        <p className="text-sm">
+          <a className="underline" href={details.website}>{editorial.infoSource}</a>
+        </p>
+      )}
+    </section>
+  );
 
   return (
     <article className="section-padding">
       <div className="max-w-4xl mx-auto space-y-10">
+        {northNote && aboutPlace}
         <section>
           <h2 className={headingClass}>{labels.intro} {t.name}</h2>
-          <p className="leading-relaxed">{t.visit}</p>
-          <h3 className="font-semibold mt-4 mb-2">{labels.suggestion}</h3>
-          <p className="leading-relaxed">{content.tip}</p>
+          {northNote ? (
+            <>
+              <h3 className="font-semibold mb-2">{labels.suggestion}</h3>
+              <p className="leading-relaxed">{northNote.note}</p>
+            </>
+          ) : (
+            <>
+              <p className="leading-relaxed">{t.visit}</p>
+              {content.tip !== t.visit && (
+                <>
+                  <h3 className="font-semibold mt-4 mb-2">{labels.suggestion}</h3>
+                  <p className="leading-relaxed">{content.tip}</p>
+                </>
+              )}
+            </>
+          )}
         </section>
 
-        <section id="about-place" className="rounded-xl p-6 space-y-3" style={{ background: 'var(--bg-secondary)' }}>
-          <h2 className="font-display text-2xl font-semibold">{expandedNearbyLabels[locale].about} {t.name}</h2>
-          {manager && (
-            <p><strong>{expandedNearbyLabels[locale].management}</strong>{' · '}
-              {operatorSource ? <a className="underline" href={operatorSource}>{manager}</a> : manager}
-            </p>
-          )}
-          <p className="leading-relaxed">{t.history}</p>
-        </section>
+        {!northNote && aboutPlace}
 
         <section>
           <h2 className={headingClass}>{information}</h2>
@@ -98,18 +130,22 @@ export default function ExpandedVisitorGuide({ place, locale, manager, questions
           <p className="leading-relaxed">{arrival}</p>
         </section>
 
-        <section>
+        {!northNote && <section>
           <h2 className={headingClass}>{labels.feature}</h2>
           <h3 className="font-semibold mb-2">{labels.merit}</h3>
           <p className="leading-relaxed">{content.highlight}</p>
-        </section>
+        </section>}
 
         <section>
           <h2 className={headingClass}>{routeLabel}</h2>
           <ol className="list-decimal pl-6 space-y-2">
             <li>{arrival}</li>
-            <li>{content.highlight}</li>
-            {nearby.length > 0 && <li>
+            <li>{northNote?.route ?? content.highlight}</li>
+            {nextStop && <li>
+              {({ zh: '接着游览', en: 'Continue to', uk: 'Далі відвідайте', ru: 'Дальше посетите' })[locale]}{' '}
+              <a className="underline" href={`/${locale}/places/${nextStop.slug}`}>{nextStop.text[locale].name}</a>
+            </li>}
+            {!northNote && nearby.length > 0 && <li>
               {({ zh: '接着走到', en: 'Continue to', uk: 'Далі пройдіть до', ru: 'Дальше пройдите к' })[locale]}{' '}
               {nearby.map((stop, index) => <span key={stop.slug}>
                 {index > 0 ? ' · ' : ''}<a className="underline" href={`/${locale}/places/${stop.slug}`}>{stop.text[locale].name}</a>
@@ -125,7 +161,27 @@ export default function ExpandedVisitorGuide({ place, locale, manager, questions
 
         {photoTip && <section>
           <h2 className={headingClass}>{photoLabel}</h2>
-          <p className="leading-relaxed">{photoTip}</p>
+          {northNote ? (
+            <>
+              <p className="mb-4 leading-relaxed">{photoTip}</p>
+              <figure className="space-y-2">
+                <img className="w-full rounded-xl max-h-[38rem] object-contain" src={place.photo} alt={t.name} loading="lazy" decoding="async" />
+                <figcaption className="text-sm">
+                  <a className="underline" href={place.photoSource}>{editorial.photoSource}</a>
+                </figcaption>
+              </figure>
+              {additionalPhoto && (
+                <figure className="mt-6 space-y-2">
+                  <img className="w-full rounded-xl max-h-[38rem] object-contain" src={additionalPhoto.src}
+                    alt={additionalPhoto.caption[locale]} loading="lazy" decoding="async" />
+                  <figcaption className="text-sm">
+                    {additionalPhoto.caption[locale]}{' · '}
+                    <a className="underline" href={additionalPhoto.source}>{editorial.photoSource}</a>
+                  </figcaption>
+                </figure>
+              )}
+            </>
+          ) : <p className="leading-relaxed">{photoTip}</p>}
         </section>}
 
         <section>
@@ -153,6 +209,9 @@ export default function ExpandedVisitorGuide({ place, locale, manager, questions
           <p>{address}</p>
           <div className="flex flex-wrap gap-4 mt-3">
             {mapLink}
+            {originalMap && originalMap !== place.map && (
+              <a className="underline" href={originalMap} target="_blank" rel="noopener noreferrer">{editorial.mapListing}</a>
+            )}
             <a className="underline" href={details.website}>{website}</a>
           </div>
         </section>

@@ -578,8 +578,13 @@
     "website": "https://app.visit.kyiv.ua/en/locations/artists-alley/",
     "nearby": "st-andrews-church",
     "map": "https://maps.app.goo.gl/oeoHRvPahLCrJWgDA",
-    "manager": null,
-    "managementSource": null,
+    "manager": {
+      "zh": "波迪尔区市政绿化养护企业（步道铺面养护）",
+      "en": "Podil District Municipal Green Space Maintenance Enterprise (path surface maintenance)",
+      "uk": "КП УЗН Подільського району (догляд за покриттям алеї)",
+      "ru": "КП УЗН Подольского района (уход за покрытием аллеи)"
+    },
+    "managementSource": "https://vechirniy.kyiv.ua/news/116465/",
     "kind": "outdoor",
     "visitType": "outdoor",
     "area": "podil",
@@ -1027,8 +1032,13 @@
     "website": "https://visitkyiv.com/sights-and-landmarks/verkhnii-val/",
     "nearby": "cross-exaltation-church",
     "map": "https://maps.app.goo.gl/MiMYnMFeH1m7xzAG9",
-    "manager": null,
-    "managementSource": null,
+    "manager": {
+      "zh": "波迪尔区市政道路养护局（科斯蒂安蒂尼夫斯卡街口地下通道维修）",
+      "en": "Podil District Municipal Road Maintenance Enterprise (underpass repairs at Kostiantynivska)",
+      "uk": "КП ШЕУ Подільського району (ремонт переходу на розі Костянтинівської)",
+      "ru": "КП ШЭУ Подольского района (ремонт перехода у Константиновской)"
+    },
+    "managementSource": "https://podil.kyivcity.gov.ua/news/trivae-remont-dorig-ta-vulits-v-podilskomu-rayoni-foto-174",
     "kind": "outdoor",
     "visitType": "outdoor",
     "area": "podil",
@@ -1645,8 +1655,13 @@
     "website": "https://uk.wikipedia.org/wiki/%D0%93%D0%B0%D0%B2%D0%B0%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BC%D1%96%D1%81%D1%82",
     "nearby": "river-station",
     "map": "https://www.google.com/maps/search/?api=1&query=%D0%93%D0%B0%D0%B2%D0%B0%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9%20%D0%BC%D1%96%D1%81%D1%82%2C%20%D0%9A%D0%B8%D1%97%D0%B2",
-    "manager": null,
-    "managementSource": null,
+    "manager": {
+      "zh": "基辅市桥梁养护企业 Kyivaftoshliakhmist（桥头下匝道维修）",
+      "en": "Kyivaftoshliakhmist municipal bridge enterprise (repairs to the exit ramp)",
+      "uk": "КП «Київавтошляхміст» (ремонт з’їзду з мосту)",
+      "ru": "КП «Киевавтошляхмост» (ремонт съезда с моста)"
+    },
+    "managementSource": "https://kyivcity.gov.ua/news/iz_16_veresnya_do_31_grudnya_chastkovo_obmezhuvatimut_rukh_estakadoyu_vzdovzh_vulitsi_naberezhno-khreschatitsko_skhema/",
     "kind": "outdoor",
     "visitType": "outdoor",
     "area": "north",

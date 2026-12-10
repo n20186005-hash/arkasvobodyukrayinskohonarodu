@@ -6,6 +6,7 @@ import northGuides from './kyiv-north-guides.json';
 export const cityGuides = [...centralGuides, ...northGuides];
 
 const entries = [...previousEntries, ...cityGuides];
+const northernEntries = new Map(northGuides.map(guide => [guide.slug, guide]));
 
 const questions: Record<PlaceLocale, [string, string, string, string, string]> = {
   zh: ['导航地址是什么？', '从哪里走过去？', '到场后先看什么？', '开放和门票怎么安排？', '这处景点有什么历史？'],
@@ -18,6 +19,20 @@ function localize<T>(build: (locale: PlaceLocale) => T): Record<PlaceLocale, T> 
   return { zh: build('zh'), en: build('en'), uk: build('uk'), ru: build('ru') };
 }
 
+export function northOriginalMap(slug: string) {
+  return northernEntries.get(slug)?.map;
+}
+
+function guideMap(place: (typeof entries)[number]) {
+  const guide = northernEntries.get(place.slug);
+  if (guide) {
+    const address = guide.slug === 'dream-mall' ? '1B Obolonskyi Avenue, Kyiv' : guide.address;
+    const query = encodeURIComponent(`${guide.text.uk.name}, ${address}`);
+    return `https://www.google.com/maps/search/?api=1&query=${query}`;
+  }
+  return ('map' in place ? place.map : undefined) ?? `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${place.text.en.name}, ${place.address}`)}`;
+}
+
 export const surroundingsPlaces: Place[] = entries.map(place => ({
   slug: place.slug,
   photo: `/places/${place.slug}.jpg`,
@@ -25,7 +40,7 @@ export const surroundingsPlaces: Place[] = entries.map(place => ({
   photographer: place.photographer,
   photoLicense: 'photoLicense' in place ? place.photoLicense : undefined,
   source: place.source,
-  map: ('map' in place ? place.map : undefined) ?? `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${place.text.en.name}, ${place.address}`)}`,
+  map: guideMap(place),
   text: localize<Place['text'][PlaceLocale]>(locale => {
     const content = place.text[locale];
     const answers = [place.address, content.arrival, content.focus, content.admission, content.history];

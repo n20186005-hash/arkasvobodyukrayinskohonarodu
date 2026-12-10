@@ -1,0 +1,422 @@
+{
+  "petro-sahaidachny-street": {
+    "note": {
+      "zh": "在邮政广场一端先看街道如何顺着河港展开，再往北比较店铺门面上方的旧阳台。想少走回头路，可从契约广场搭地铁离开。",
+      "en": "Start at the Poshtova end to see how the street opens towards the port, then compare old balconies above the shopfronts. Use the metro at Kontraktova Square to avoid retracing the walk.",
+      "uk": "Почніть від Поштової, де вулиця виходить до порту, і порівняйте старі балкони над вітринами. Завершіть біля метро «Контрактова площа», щоб не повертатися тим самим шляхом.",
+      "ru": "Начните от Почтовой, где улица выходит к порту, и сравните старые балконы над витринами. Завершите прогулку у метро «Контрактовая площадь», чтобы не идти обратно."
+    },
+    "route": {
+      "zh": "从邮政广场进入萨海达奇内街，沿临街店铺向契约广场走。",
+      "en": "Enter Sahaidachny Street at Poshtova Square and follow the shopfronts towards Kontraktova.",
+      "uk": "Зайдіть на Сагайдачного з Поштової та йдіть повз вітрини до Контрактової.",
+      "ru": "Войдите на Сагайдачного с Почтовой и идите вдоль витрин к Контрактовой."
+    }
+  },
+  "cross-exaltation-church": {
+    "note": {
+      "zh": "先从街面看钟楼相对于石造主殿的位置，再观察坡地如何抬高院门。院内有礼拜活动时，把外观安排进沃兹德维任卡的街区散步。",
+      "en": "From the street, see where the bell tower stands in relation to the stone church and how the slope raises the gate. During services, make the exterior part of a Vozdvyzhenka walk.",
+      "uk": "З вулиці подивіться, як дзвіниця розташована відносно мурованого храму й як схил піднімає браму. Під час служби огляньте фасад у межах прогулянки Воздвиженкою.",
+      "ru": "С улицы посмотрите, как колокольня расположена относительно каменного храма и как склон поднимает ворота. Во время службы включите фасад в прогулку по Воздвиженке."
+    },
+    "route": {
+      "zh": "从上瓦尔街拐入沃兹德维任斯卡街，沿上坡一侧走到教堂门前。",
+      "en": "Turn from Verkhnii Val onto Vozdvyzhenska and follow the uphill side to the church gate.",
+      "uk": "З Верхнього Валу зверніть на Воздвиженську й підніміться до брами церкви.",
+      "ru": "С Верхнего Вала сверните на Воздвиженскую и поднимитесь к воротам церкви."
+    }
+  },
+  "museum-the-house-of-the-kyiv-voyt": {
+    "note": {
+      "zh": "先在街上辨认高基座，再在开放的展厅里看砖拱如何跨过室内空间。雨天可把这里作为契约广场周边的室内一站。",
+      "en": "Pick out the high plinth from the street, then look at how the brick vaults span the rooms on the exhibition route. This is a useful indoor stop near Kontraktova Square on a rainy day.",
+      "uk": "З вулиці роздивіться високий цоколь, а в доступних залах зверніть увагу на цегляні склепіння. У дощ це зручна зупинка в приміщенні біля Контрактової площі.",
+      "ru": "С улицы рассмотрите высокий цоколь, а в доступных залах обратите внимание на кирпичные своды. В дождь это удобная остановка в помещении у Контрактовой площади."
+    },
+    "route": {
+      "zh": "从契约广场沿科斯蒂安蒂尼夫斯卡街走到 6/8 号，先在街边确认博物馆入口。",
+      "en": "Follow Kostiantynivska from Kontraktova Square to No. 6/8 and find the museum entrance from the street.",
+      "uk": "Від Контрактової пройдіть Костянтинівською до № 6/8 і знайдіть музейний вхід з вулиці.",
+      "ru": "От Контрактовой пройдите по Константиновской к № 6/8 и найдите вход в музей с улицы."
+    }
+  },
+  "st-nicholas-pritiska-church": {
+    "note": {
+      "zh": "沿公共人行道换两个角度看同一个穹顶，正面能看到对称关系，拐角能看出各翼向外伸展。参观可与附近的弗洛里夫斯基修道院串联。",
+      "en": "Use two angles from the public pavement: the frontage shows the symmetry and the corner reveals the projecting arms beneath the dome. Pair the stop with the nearby Florivskyi Monastery.",
+      "uk": "З тротуару огляньте храм спереду й із наріжжя: з фасаду видно симетрію, а збоку — виступи рамен під банею. Далі можна піти до Флорівського монастиря.",
+      "ru": "С тротуара осмотрите храм спереди и с угла: с фасада видна симметрия, сбоку — выступы рукавов под куполом. Следующей остановкой может стать Флоровский монастырь."
+    },
+    "route": {
+      "zh": "从契约广场沿老街走到霍里瓦街口，顺着两侧人行道分别看教堂正面和侧翼。",
+      "en": "From Kontraktova, walk to the Khoryva junction and use the pavements to see the church front and side.",
+      "uk": "Від Контрактової дійдіть до перехрестя з Хорива й огляньте фасад і бічну частину з тротуарів.",
+      "ru": "От Контрактовой дойдите до перекрёстка с Хорива и осмотрите фасад и боковую часть с тротуаров."
+    }
+  },
+  "saints-constantine-and-helen-church": {
+    "note": {
+      "zh": "现存建筑最值得看的是临街的低层餐堂部分。先观察窗洞与转角，再沿谢卡维茨卡街步行到大合唱会堂，感受同一街区的不同礼拜建筑。",
+      "en": "The surviving low refectory is the main feature to inspect. Note its windows and corner before following Shchekavytska to the Great Choral Synagogue, another place of worship in the same neighbourhood.",
+      "uk": "Зверніть увагу на збережену низьку трапезну, її вікна й наріжжя. Пройдіть Щекавицькою до Великої хоральної синагоги, іншої святині цього кварталу.",
+      "ru": "Обратите внимание на сохранившуюся низкую трапезную, её окна и угол. Пройдите по Щекавицкой к Большой хоральной синагоге, другому молитвенному зданию в этом квартале."
+    },
+    "route": {
+      "zh": "走到谢卡维茨卡街与基里利夫斯卡街交会处，在公共人行道上绕看餐堂外观。",
+      "en": "Reach the junction of Shchekavytska and Kyrylivska and view the refectory from the public pavements.",
+      "uk": "Дійдіть до рогу Щекавицької та Кирилівської й обійдіть трапезну відкритими тротуарами.",
+      "ru": "Дойдите до угла Щекавицкой и Кирилловской и обойдите трапезную по открытым тротуарам."
+    }
+  },
+  "church-of-the-nativity-of-christ": {
+    "note": {
+      "zh": "从广场先看柱廊和穹顶的古典比例，再转身对照河运客站的横向轮廓。两处适合安排在同一次邮政广场停留里。",
+      "en": "Start with the classical proportions of the portico and dome, then turn towards the long outline of the River Station. Both stops fit into one visit to Poshtova Square.",
+      "uk": "Спочатку оцініть класичні пропорції портика й бані, тоді поверніться до видовженого силуету річкового вокзалу. Обидва об’єкти зручно оглянути за один вихід на Поштову площу.",
+      "ru": "Сначала рассмотрите классические пропорции портика и купола, затем повернитесь к вытянутому силуэту речного вокзала. Оба объекта удобно осмотреть за один выход на Почтовую площадь."
+    },
+    "route": {
+      "zh": "在邮政广场留在广场一侧看教堂正面，再从行人通道走向河岸。",
+      "en": "Stay on the square side for the church frontage, then take the pedestrian approach towards the river.",
+      "uk": "З боку площі огляньте фасад, тоді скористайтеся пішохідним проходом до річки.",
+      "ru": "Со стороны площади осмотрите фасад, затем воспользуйтесь пешеходным проходом к реке."
+    }
+  },
+  "brodsky-mill": {
+    "note": {
+      "zh": "用仓楼的竖向开间辨认旧粮仓，再找隔壁电车发电站较低的拱窗。两座工业建筑靠得很近，适合在河岸散步时连续观察。",
+      "en": "Use the tall bays to identify the old grain elevator, then look for the lower arches of the tram power station nearby. The two industrial buildings make a short paired stop on the waterfront.",
+      "uk": "Впізнайте старий елеватор за високими прогонами, тоді знайдіть нижчі арки сусідньої трамвайної електростанції. Обидві промислові споруди зручно оглянути під час прогулянки набережною.",
+      "ru": "Узнайте старый элеватор по высоким пролётам, затем найдите более низкие арки соседней трамвайной электростанции. Обе промышленные постройки удобно осмотреть во время прогулки по набережной."
+    },
+    "route": {
+      "zh": "在博雷奇夫坡道 13 号找高仓楼，沿公共人行道走向相邻的工业建筑。",
+      "en": "Find the tall grain elevator at 13 Borychiv Descent and use the public pavement to approach the neighbouring industrial buildings.",
+      "uk": "Знайдіть високий елеватор на Боричевому узвозі, 13, і пройдіть громадським тротуаром до сусідніх промислових споруд.",
+      "ru": "Найдите высокий элеватор на Боричевом спуске, 13, и пройдите по общественному тротуару к соседним промышленным зданиям."
+    }
+  },
+  "kyiv-tram-central-power-station": {
+    "note": {
+      "zh": "把砖墙上重复的拱窗和檐口当作观察线索，就能看出这座工业建筑如何面对滨河街景。停留点选公共人行道，给车辆出入口留出空间。",
+      "en": "Follow the repeated arches and cornice to see how this industrial building addresses the waterfront street. Stop on public pavement and keep driveways clear.",
+      "uk": "За повтором арок і лінією карниза простежте, як промислова будівля виходить до набережної. Зупиняйтеся на тротуарі, залишаючи виїзди вільними.",
+      "ru": "По ряду арок и линии карниза проследите, как промышленное здание выходит к набережной. Останавливайтесь на тротуаре, оставляя выезды свободными."
+    },
+    "route": {
+      "zh": "从邮政广场走向滨河公路 2 号，在可通行的街边观察发电站立面。",
+      "en": "Walk from Poshtova Square towards 2 Naberezhne Highway and view the station from the open street side.",
+      "uk": "Від Поштової площі пройдіть до Набережного шосе, 2, і огляньте станцію з відкритої вулиці.",
+      "ru": "От Почтовой площади пройдите к Набережному шоссе, 2, и осмотрите станцию с открытой стороны улицы."
+    }
+  },
+  "river-station": {
+    "note": {
+      "zh": "先从邮政广场高处看船形体量，再下到滨水一侧看客站与河道的关系。专程看室内马赛克时，先查场地的活动和入场安排。",
+      "en": "Start above the station on Poshtova Square to see its ship-like profile, then go down to the embankment. Check the venue programme and entry arrangements if the mosaics are your reason for visiting.",
+      "uk": "Спершу подивіться з Поштової площі на силует вокзалу, схожий на судно, тоді спустіться до води. Якщо їдете заради мозаїк, звірте програму та умови входу.",
+      "ru": "Сначала посмотрите с Почтовой площади на силуэт вокзала, напоминающий судно, затем спуститесь к воде. Если едете ради мозаик, проверьте программу и условия входа."
+    },
+    "route": {
+      "zh": "从邮政广场上层看客站全貌，然后沿人行通道下到临河一侧。",
+      "en": "See the whole station from the upper square, then follow the pedestrian access down to the river side.",
+      "uk": "З верхньої частини площі огляньте весь вокзал, тоді пішохідним проходом спустіться до річки.",
+      "ru": "С верхней части площади осмотрите весь вокзал, затем спуститесь по пешеходному проходу к реке."
+    }
+  },
+  "column-of-magdeburg-rights": {
+    "note": {
+      "zh": "沿河岸到柱前，先从基座仰看柱身、球体和十字架，再退回公共步道拍它与坡林的比例。若从上城下来，陡阶比河岸路线更费力。",
+      "en": "Approach along the water, look up from the base towards the shaft, globe and cross, then step back onto the path to frame it against the wooded slope. The stairs from Upper Town are steeper than the riverside route.",
+      "uk": "Підійдіть набережною, від підніжжя огляньте стовбур, кулю й хрест, а зі стежки зніміть колону на тлі схилу. Сходи з Верхнього міста крутіші за шлях уздовж води.",
+      "ru": "Подойдите по набережной, от основания осмотрите ствол, шар и крест, а с дорожки снимите колонну на фоне склона. Лестница из Верхнего города круче пути вдоль воды."
+    },
+    "route": {
+      "zh": "按滨水步道到弗拉基米尔坡道下方，再从纪念柱基座外侧回望第聂伯河。",
+      "en": "Follow the waterfront path to the foot of Volodymyrskyi Descent, then look back towards the Dnipro from beside the base.",
+      "uk": "Набережною дійдіть до підніжжя Володимирського узвозу й від основи колони погляньте на Дніпро.",
+      "ru": "По набережной дойдите до подножия Владимирского спуска и от основания колонны посмотрите на Днепр."
+    }
+  },
+  "artists-alley": {
+    "note": {
+      "zh": "从圣安德烈教堂一端进入，沿坡地步道交替看画摊与波迪尔屋顶。想拍街景可以选步道较宽一侧，细拍画作前先和摊主打招呼。",
+      "en": "Enter from Saint Andrew’s Church and alternate between art stalls and rooftop views along the hillside path. Use a wider stretch for street photos and ask before photographing individual works.",
+      "uk": "Зайдіть з боку Андріївської церкви й чергуйте огляд яток із краєвидами на дахи Подолу. Для вуличного кадру оберіть ширшу ділянку, а для зйомки картин спочатку запитайте дозволу.",
+      "ru": "Войдите со стороны Андреевской церкви и чередуйте осмотр прилавков с видами на крыши Подола. Для уличного кадра выберите широкий участок, а перед съёмкой картин спросите разрешения."
+    },
+    "route": {
+      "zh": "从圣安德烈教堂旁进入坡地小径，在不挡路的地方停下看画摊与屋顶。",
+      "en": "Join the hillside path beside Saint Andrew’s Church and leave space for others while looking at the stalls and roofs.",
+      "uk": "Зайдіть на стежку біля Андріївської церкви й огляньте ятки та дахи, не перекриваючи прохід.",
+      "ru": "Выйдите на тропу у Андреевской церкви и осмотрите прилавки и крыши, не перекрывая проход."
+    }
+  },
+  "artprychal": {
+    "note": {
+      "zh": "活动结束后可从场地回到公共河岸，顺着水边向河运客站走。想拍室内就先看活动主办方安排，公开步道则适合拍码头和河面。",
+      "en": "After an event, return to the public embankment and follow the river towards the River Station. Check the event’s rules for indoor photography and use the public path for photographs of the berth and river.",
+      "uk": "Після події вийдіть на громадську набережну й пройдіть уздовж води до вокзалу. Для зйомки в залі звірте правила події, а причал і річку знімайте з відкритої доріжки.",
+      "ru": "После мероприятия выйдите на общественную набережную и пройдите вдоль воды к вокзалу. Для съёмки в зале уточните правила мероприятия, а причал и реку снимайте с открытой дорожки."
+    },
+    "route": {
+      "zh": "沿河岸找 1–2 号码头，从活动指定的入口进出，结束后回到公共步道。",
+      "en": "Follow the water to berths 1–2, use the event entrance and return to the public path afterwards.",
+      "uk": "Пройдіть уздовж води до причалів № 1–2, скористайтеся входом події й поверніться на громадську доріжку.",
+      "ru": "Пройдите вдоль воды к причалам № 1–2, воспользуйтесь входом мероприятия и вернитесь на открытую дорожку."
+    }
+  },
+  "pochaina-flea-market": {
+    "note": {
+      "zh": "先沿韦尔博瓦街找到书市后方的旧货摊，再顺着同一排慢慢往里走。若带易碎器皿回去，提前准备能腾出双手的包。",
+      "en": "Find the second-hand stalls behind the book market on Verbova, then work your way down one row at a time. Bring a hands-free bag if you plan to carry fragile purchases home.",
+      "uk": "Знайдіть уживані речі за книжковим ринком на Вербовій і пройдіть один ряд за іншим. Для крихких покупок візьміть сумку, з якою руки залишаться вільними.",
+      "ru": "Найдите подержанные вещи за книжным рынком на Вербовой и пройдите ряд за рядом. Для хрупких покупок возьмите сумку, с которой руки останутся свободными."
+    },
+    "route": {
+      "zh": "走到韦尔博瓦街 19 号附近，先沿摊位外缘识别回地铁的方向，再进去逛。",
+      "en": "Reach the area around 19 Verbova, note the direction back to the metro from the outside edge, then walk between the stalls.",
+      "uk": "Дійдіть до Вербової, 19, визначте напрямок назад до метро з краю ринку й тоді ідіть між ятками.",
+      "ru": "Дойдите до Вербовой, 19, определите с края рынка направление назад к метро и затем пройдите между прилавками."
+    }
+  },
+  "ya-gallery": {
+    "note": {
+      "zh": "到展厅先看入口墙上的展览主题，再沿作品标签追踪媒介和系列。展览换档时重新查看日程，附近社区花园适合接着散步。",
+      "en": "Read the exhibition theme at the entrance, then use the labels to compare media and series. Check the programme when exhibitions change, and follow the visit with a walk to the community garden.",
+      "uk": "Біля входу прочитайте тему виставки, а за етикетками порівняйте матеріали й серії. На зміні експозицій звірте програму, після огляду можна піти до громадського саду.",
+      "ru": "У входа прочитайте тему выставки, а по этикеткам сравните материалы и серии. При смене экспозиций проверьте программу, после осмотра можно прогуляться до общественного сада."
+    },
+    "route": {
+      "zh": "沿霍里瓦街找 49Б 号的画廊入口，按当期展览动线看作品。",
+      "en": "Find the gallery entrance at 49B Khoryva and follow the route for the current exhibition.",
+      "uk": "Знайдіть вхід на Хорива, 49Б, і пройдіть чинною виставкою.",
+      "ru": "Найдите вход на Хорива, 49Б, и пройдите по текущей выставке."
+    }
+  },
+  "obolon-arena": {
+    "note": {
+      "zh": "比赛日从北街走到票面指定的入口，进场前留出排队时间。平日适合看球场外观，想看主看台和场地则按赛事安排来。",
+      "en": "On match day, approach from Pivnichna and allow time to queue at the gate shown on your ticket. Visit the exterior on other days and use a scheduled match to see the stand and pitch.",
+      "uk": "У день матчу йдіть Північною до входу з квитка й залиште час на чергу. В інші дні огляньте фасад, а трибуну й поле плануйте побачити на матчі.",
+      "ru": "В день матча идите по Северной к входу из билета и оставьте время на очередь. В другие дни осмотрите фасад, а трибуну и поле планируйте увидеть на матче."
+    },
+    "route": {
+      "zh": "从第聂伯英雄站沿北街走，到场后按票上的看台编号找门。",
+      "en": "Walk from Heroiv Dnipra via Pivnichna and find the entrance for the stand number on your ticket.",
+      "uk": "Від «Героїв Дніпра» йдіть Північною й знайдіть вхід до сектора з квитка.",
+      "ru": "От «Героев Днепра» идите по Северной и найдите вход в сектор из билета."
+    }
+  },
+  "azov-wave-bridge": {
+    "note": {
+      "zh": "最适合看清波浪形结构的是纳塔尔卡公园岸边。过桥后可接岛上的步行环线，把拍桥和岛上散步安排成一次往返。",
+      "en": "The Natalka Park bank gives the clearest view of the wave profile. Cross to the island and join its walking loop before returning to the same bank.",
+      "uk": "Профіль хвилі найкраще видно з берега парку «Наталка». Перейдіть міст, пройдіть пішохідною петлею острова й поверніться на той самий берег.",
+      "ru": "Профиль волны лучше всего виден с берега парка «Наталка». Перейдите мост, пройдите по пешеходному кольцу острова и вернитесь на тот же берег."
+    },
+    "route": {
+      "zh": "从纳塔尔卡公园上亚速之浪桥，过桥接奥博隆岛的步行环线。",
+      "en": "Enter the Azov Wave Bridge from Natalka Park, cross over and join the island’s walking loop.",
+      "uk": "Вийдіть на міст із парку «Наталка», перейдіть його й продовжте пішохідною петлею острова.",
+      "ru": "Выйдите на мост из парка «Наталка», перейдите его и продолжите по пешеходному кольцу острова."
+    }
+  },
+  "dream-mall": {
+    "note": {
+      "zh": "两栋楼之间要沿奥博隆大道移动。先确认店名所在楼，再从距离该楼较近的地铁站出来，去影院或餐饮区也按商场楼层图找入口。",
+      "en": "The two buildings are separated along Obolonskyi Avenue. Find your store’s building before choosing the metro stop, and use the floor plan to find the cinema or restaurants.",
+      "uk": "Між корпусами треба пройти Оболонським проспектом. Спочатку визначте потрібний корпус і станцію метро, а кінотеатр чи заклади харчування шукайте на схемі поверхів.",
+      "ru": "Между корпусами нужно пройти по Оболонскому проспекту. Сначала определите нужный корпус и станцию метро, а кинотеатр или рестораны ищите на схеме этажей."
+    },
+    "route": {
+      "zh": "到奥博隆大道后先认清所在楼的标牌，进门后用楼层图找目的地。",
+      "en": "On Obolonskyi Avenue, check the building sign before entering and use the directory to find your destination.",
+      "uk": "На Оболонському проспекті звірте вивіску корпусу, а всередині скористайтеся схемою поверхів.",
+      "ru": "На Оболонском проспекте сверьте вывеску корпуса, а внутри воспользуйтесь схемой этажей."
+    }
+  },
+  "blockbuster-mall": {
+    "note": {
+      "zh": "从大道一侧到达后，先找商场主入口和楼层导览。若还要去波恰伊纳旧货市场，可把露天逛摊放在上午，下午再转室内。",
+      "en": "On arrival from the avenue, find the main entrance and floor directory. If you are also visiting the Pochaina flea market, do the outdoor browsing in the morning and move indoors later.",
+      "uk": "З боку проспекту знайдіть головний вхід і схему поверхів. Якщо поєднуєте ТРЦ із барахолкою на Почайній, спершу огляньте відкриті ятки, а згодом переходьте в приміщення.",
+      "ru": "Со стороны проспекта найдите главный вход и схему этажей. Если совмещаете ТРЦ с барахолкой на Почайной, сначала осмотрите открытые прилавки, а затем переходите в помещение."
+    },
+    "route": {
+      "zh": "在班德拉大道按标示过街，进商场后以主入口旁的楼层图辨方向。",
+      "en": "Use the marked crossing on Bandera Avenue and orient yourself with the floor map by the mall entrance.",
+      "uk": "Перейдіть проспект Бандери позначеним переходом і зорієнтуйтеся за схемою біля входу до ТРЦ.",
+      "ru": "Перейдите проспект Бандеры по обозначенному переходу и сориентируйтесь по схеме у входа в ТРЦ."
+    }
+  },
+  "verkhnii-val": {
+    "note": {
+      "zh": "从契约广场向西走，市场附近适合看旧街屋怎样贴着今天的主路。过街时用标示横道，想接坡地建筑可在举扬圣架教堂一带转入侧街。",
+      "en": "Walk west from Kontraktova Square and look at how the old houses meet today’s busy road near the market. Use marked crossings and turn towards the Cross Exaltation Church for the hillside streets.",
+      "uk": "Від Контрактової йдіть на захід і біля ринку подивіться, як старі будинки виходять до сучасної магістралі. Користуйтеся переходами, до схилів звертайте біля Хрестовоздвиженської церкви.",
+      "ru": "Идите от Контрактовой на запад и у рынка посмотрите, как старые дома выходят к современной магистрали. Пользуйтесь переходами, к склонам сверните у Крестовоздвиженской церкви."
+    },
+    "route": {
+      "zh": "从契约广场向市场一侧走，到了举扬圣架教堂附近再转入坡地街区。",
+      "en": "Walk from Kontraktova towards the market, then turn into the hillside streets near the Cross Exaltation Church.",
+      "uk": "Від Контрактової йдіть до ринку, тоді біля Хрестовоздвиженської церкви зверніть до вулиць на схилі.",
+      "ru": "От Контрактовой идите к рынку, затем у Крестовоздвиженской церкви сверните к улицам на склоне."
+    }
+  },
+  "samosad": {
+    "note": {
+      "zh": "先从街角找到花园小径，再沿花坛慢走，观察居民怎样用种植和座椅改变一个小地块。这里适合在画廊或街区步行之间短休。",
+      "en": "Find the path from the street corner and walk beside the beds to see how planting and seating reshape a small lot. It is a short break between a gallery visit and a neighbourhood walk.",
+      "uk": "Знайдіть стежку з наріжжя й пройдіть повз клумби, щоб побачити, як рослини й лавки змінили малу ділянку. Тут зручно перепочити між галереєю та прогулянкою кварталом.",
+      "ru": "Найдите дорожку с угла и пройдите вдоль клумб, чтобы увидеть, как растения и скамейки изменили небольшой участок. Здесь удобно передохнуть между галереей и прогулкой по кварталу."
+    },
+    "route": {
+      "zh": "从斯帕斯卡街与沃洛斯卡街交会处进入，顺社区花园的小径走一圈。",
+      "en": "Enter from the corner of Spaska and Voloska and follow the path around the garden.",
+      "uk": "Зайдіть із рогу Спаської та Волоської й обійдіть сад доріжкою.",
+      "ru": "Войдите с угла Спасской и Волошской и обойдите сад по дорожке."
+    }
+  },
+  "hostynnyi-dvir": {
+    "note": {
+      "zh": "从契约广场两个不同方向看连续开间，一边看建筑沿广场拉开的尺度，一边找转角。把外观停留与基辅市长石屋博物馆分开安排，后者有独立入口。",
+      "en": "View the repeated bays from two sides of Kontraktova Square to see both the long façade and its corner. Pair the exterior with the independently accessed House of the Kyiv Voyt Museum.",
+      "uk": "З двох боків Контрактової роздивіться ряд прогонів і наріжжя двору. Доповніть зовнішній огляд візитом до Музею кам’яниці війта з окремим входом.",
+      "ru": "С двух сторон Контрактовой рассмотрите ряд пролётов и угол двора. Дополните внешний осмотр посещением музея каменицы войта с отдельным входом."
+    },
+    "route": {
+      "zh": "从契约广场沿开放的一侧走，遇围挡从广场绕过，随后去有独立入口的石屋博物馆。",
+      "en": "Follow the open side on Kontraktova Square, go round barriers through the square, then use the museum’s separate entrance.",
+      "uk": "Йдіть відкритим боком Контрактової, обходьте огорожі площею, а до музею прямуйте через його окремий вхід.",
+      "ru": "Идите по открытой стороне Контрактовой, обходите ограждения по площади, а к музею пройдите через его отдельный вход."
+    }
+  },
+  "podil-synagogue": {
+    "note": {
+      "zh": "在谢卡维茨卡街对面找能同时看见拱窗与入口的角度，留意砖色和白色装饰。沿街走到君士坦丁与海伦教堂，可比较两处建筑如何面对街道。",
+      "en": "From across Shchekavytska, find an angle that shows the arched windows and entrance together, and look at the brick and pale trim. Continue to the Saints Constantine and Helen Church to compare how both buildings face the street.",
+      "uk": "З протилежного боку Щекавицької знайдіть ракурс на аркові вікна й вхід, придивіться до цегли та світлого декору. Далі пройдіть до церкви Костянтина та Єлени й порівняйте обидва фасади.",
+      "ru": "С противоположной стороны Щекавицкой найдите ракурс на арочные окна и вход, рассмотрите кирпич и светлый декор. Затем пройдите к церкви Константина и Елены и сравните оба фасада."
+    },
+    "route": {
+      "zh": "沿谢卡维茨卡街到 29 号看会堂外观，再按原街道向君士坦丁与海伦教堂走。",
+      "en": "Walk to No. 29 Shchekavytska for the façade, then follow the same street towards the Saints Constantine and Helen Church.",
+      "uk": "Дійдіть Щекавицькою до № 29, огляньте фасад і тією ж вулицею пройдіть до церкви Костянтина та Єлени.",
+      "ru": "Дойдите по Щекавицкой до № 29, осмотрите фасад и по той же улице пройдите к церкви Константина и Елены."
+    }
+  },
+  "zamkova-hora": {
+    "note": {
+      "zh": "先在安德烈斜坡找到上山阶梯，上到开阔处后以安德烈教堂作方向参照，再找沃兹德维任卡的屋顶。雨后改走下方街区，坡路更容易打滑。",
+      "en": "Find the stairs off Andriivskyi Descent, then use Saint Andrew’s Church to orient yourself on the open ridge before picking out Vozdvyzhenka’s rooftops. After rain, use the streets below because the slope gets slippery.",
+      "uk": "Знайдіть сходи з Андріївського узвозу, а на відкритій ділянці зорієнтуйтеся за Андріївською церквою й відшукайте дахи Воздвиженки. Після дощу краще пройти вулицями внизу: схил стає слизьким.",
+      "ru": "Найдите лестницу с Андреевского спуска, а на открытом месте сориентируйтесь по Андреевской церкви и найдите крыши Воздвиженки. После дождя лучше пройти по улицам внизу: склон становится скользким."
+    },
+    "route": {
+      "zh": "从安德烈斜坡登阶梯，在开放的山脊步道上折返。",
+      "en": "Take the stairway from Andriivskyi Descent and return along the open ridge path.",
+      "uk": "Підніміться сходами з Андріївського узвозу й повертайтеся відкритою стежкою гребеня.",
+      "ru": "Поднимитесь по лестнице с Андреевского спуска и вернитесь по открытой тропе гребня."
+    }
+  },
+  "shchekavytsia": {
+    "note": {
+      "zh": "从奥列希夫斯卡街上坡，把低处的波迪尔路网和山坡前景一起放进画面。先找平整的停留点，天黑前沿原路下山。",
+      "en": "Climb from Olehivska and frame the street grid of Podil with the hillside in the foreground. Find a level place to stop and return down the same approach before dark.",
+      "uk": "Підніміться з Олегівської й візьміть у кадр вулиці Подолу разом зі схилом на передньому плані. Зупиніться на рівному місці й спустіться тим самим шляхом до темряви.",
+      "ru": "Поднимитесь с Олеговской и включите в кадр улицы Подола и склон на переднем плане. Остановитесь на ровном месте и спуститесь тем же путём до темноты."
+    },
+    "route": {
+      "zh": "在奥列希夫斯卡街 42 号附近找上坡道路，沿开放段走到可停留的平整处。",
+      "en": "Find the rising public approach around 42 Olehivska and follow the open section to a level stopping point.",
+      "uk": "Біля Олегівської, 42, знайдіть підйом і відкритою ділянкою дійдіть до рівного місця.",
+      "ru": "У Олеговской, 42, найдите подъём и по открытому участку дойдите до ровного места."
+    }
+  },
+  "yordanske-lake": {
+    "note": {
+      "zh": "沿可通行的湖岸找一段视野开阔的步道，把水面和住宅楼放在同一画面。接着去基里利夫斯凯湖时重新使用该湖的地图入口，两湖各有独立岸线。",
+      "en": "Find an open stretch of the shore path for a photograph combining the water and housing skyline. Use the separate Kyrylivske Lake map link for your next stop, since each lake has its own shoreline.",
+      "uk": "Знайдіть відкриту ділянку берегової стежки й зніміть воду разом із житловими будинками. Для наступної зупинки скористайтеся окремою картою Кирилівського озера: береги двох водойм різні.",
+      "ru": "Найдите открытый участок береговой тропы и снимите воду вместе с жилыми домами. Для следующей остановки воспользуйтесь отдельной картой Кирилловского озера: берега у водоёмов разные."
+    },
+    "route": {
+      "zh": "从奥博隆大道方向进入约尔丹斯凯湖公共岸段，沿原路返回后再去另一座湖。",
+      "en": "Approach Yordanske’s public shoreline from Obolonskyi Avenue and return by the same path before visiting the other lake.",
+      "uk": "Від Оболонського проспекту вийдіть на громадський берег Йорданського й поверніться тією ж стежкою, перш ніж іти до іншого озера.",
+      "ru": "От Оболонского проспекта выйдите к открытому берегу Иорданского и вернитесь той же тропой перед посещением другого озера."
+    }
+  },
+  "kyrylivske-lake": {
+    "note": {
+      "zh": "从奥博隆大道与多布雷宁斯卡街之间的公共通道找湖岸，从步道观察湖面和旧河道地带的城市边界。芦苇和泥岸适合从稳固的道路上取景。",
+      "en": "Look for a public shore approach between Obolonskyi Avenue and Dobrynynska. From the path, see where the former river corridor meets the modern city, and photograph reeds and muddy banks from firm ground.",
+      "uk": "Знайдіть відкритий підхід між Оболонським проспектом і Добрининською. Зі стежки видно, як смуга давнього русла прилягає до міста, а очерет і мулистий берег знімайте з твердого ґрунту.",
+      "ru": "Найдите открытый подход между Оболонским проспектом и Добрынинской. С тропы видно, как полоса старого русла примыкает к городу, а камыш и илистый берег снимайте с твёрдого грунта."
+    },
+    "route": {
+      "zh": "按地图走到多布雷宁斯卡街一侧的开放湖岸，再循稳固步道短走。",
+      "en": "Use the map to reach the open bank on the Dobrynynska side, then take a short walk on firm paths.",
+      "uk": "За картою вийдіть на відкритий берег з боку Добрининської й трохи пройдіть твердою стежкою.",
+      "ru": "По карте выйдите на открытый берег со стороны Добрынинской и немного пройдите по твёрдой тропе."
+    }
+  },
+  "obolonskyi-island": {
+    "note": {
+      "zh": "从亚速之浪桥上岛后按步行标识选择环线。想拍全岛轮廓先在公园一侧取景，上岛后再从岸边回拍桥体和河湾。",
+      "en": "After crossing the Azov Wave Bridge, follow the signed pedestrian loop. Photograph the island’s outline from the park side first, then frame the bridge and bay from the island bank.",
+      "uk": "Після мосту «Хвиля Азову» пройдіть позначеною пішохідною петлею. Спершу зніміть силует острова з боку парку, а з острова — міст і затоку.",
+      "ru": "После моста «Волна Азова» пройдите по обозначенному пешеходному кольцу. Сначала снимите силуэт острова со стороны парка, а с острова — мост и залив."
+    },
+    "route": {
+      "zh": "从亚速之浪桥上岛，沿设有步行标识的主路走，回程用同一座桥。",
+      "en": "Cross the Azov Wave Bridge, follow the signed walking path and return over the same bridge.",
+      "uk": "Перейдіть міст «Хвиля Азову», пройдіть позначеною пішохідною доріжкою й поверніться тим самим мостом.",
+      "ru": "Перейдите мост «Волна Азова», пройдите по обозначенной пешеходной дорожке и вернитесь тем же мостом."
+    }
+  },
+  "verbne-lake": {
+    "note": {
+      "zh": "从普里奥泽尔纳街向湖岸走，先看公共步道和开阔岸边的连接处。若计划游泳，出发前查该湖当天公告，步行和拍照可沿开放岸段安排。",
+      "en": "Approach from Pryozerna and start where the public path meets the open shore. Check notices for this lake if you plan to swim, and keep walking and photography to open stretches of bank.",
+      "uk": "Ідіть від Приозерної до відкритого берега. Для купання звірте оголошення саме цієї водойми, а для прогулянки й зйомки обирайте відкриту берегову ділянку.",
+      "ru": "Идите от Приозёрной к открытому берегу. Для купания проверьте объявления именно этого водоёма, а для прогулки и съёмки выбирайте открытый участок берега."
+    },
+    "route": {
+      "zh": "从普里奥泽尔纳街 10А 一带走向开放岸段，循湖边公共步道折返。",
+      "en": "Approach the open bank around 10A Pryozerna and return along the public lakeside path.",
+      "uk": "Від Приозерної, 10А, йдіть до відкритої ділянки берега й поверніться громадською стежкою біля води.",
+      "ru": "От Приозёрной, 10А, идите к открытому участку берега и вернитесь по общественной дорожке у воды."
+    }
+  },
+  "mezhyhirska-street": {
+    "note": {
+      "zh": "从契约广场北向进入住宅街段，先对照靠广场与北段的窗线和檐高，再停在 19 号外看阳台。拍建筑细节时可以用对侧人行道取正面。",
+      "en": "Head north from Kontraktova into the residential blocks, compare the window lines and cornice heights, then stop outside No. 19 for the balcony. Use the opposite pavement for a straight-on frame.",
+      "uk": "Від Контрактової йдіть на північ, порівняйте лінії вікон і висоту карнизів, тоді огляньте балкон будинку № 19. Для прямого кадру станьте на протилежному тротуарі.",
+      "ru": "От Контрактовой идите на север, сравните линии окон и высоту карнизов, затем осмотрите балкон дома № 19. Для прямого кадра встаньте на противоположном тротуаре."
+    },
+    "route": {
+      "zh": "从契约广场向北，沿 2–19 号的街段走，到住宅楼 19 号外收尾。",
+      "en": "Head north from Kontraktova along the section from Nos. 2 to 19, finishing outside the house at No. 19.",
+      "uk": "Від Контрактової йдіть на північ ділянкою від № 2 до № 19 і завершіть біля будинку № 19.",
+      "ru": "От Контрактовой идите на север по участку от № 2 до № 19 и завершите прогулку у дома № 19."
+    }
+  },
+  "havanskyi-bridge": {
+    "note": {
+      "zh": "桥头路线优先看当天人行标识。想拍桥墩与港池入口，选择岸上公共道路的开阔位置，比在交通繁忙的桥面停下来更方便。",
+      "en": "Follow current pedestrian signs at the bridge approaches. For a photo of the piers and harbour entrance, use an open public spot on the bank, where there is more room than on the busy deck.",
+      "uk": "Біля мосту орієнтуйтеся на чинні пішохідні вказівники. Щоб зняти опори та вхід у гавань, знайдіть відкриту громадську точку на березі, де більше місця.",
+      "ru": "У моста ориентируйтесь на действующие пешеходные указатели. Чтобы снять опоры и вход в гавань, найдите открытую общественную точку на берегу, где больше места."
+    },
+    "route": {
+      "zh": "先从滨河街道到港湾桥头，只沿现场标示开放的人行路段继续走。",
+      "en": "Reach the harbour bridgehead from the waterfront street and continue only on the signed open footway.",
+      "uk": "З набережної вийдіть до початку мосту й ідіть далі лише позначеним відкритим проходом.",
+      "ru": "С набережной выйдите к началу моста и продолжайте только по обозначенному открытому проходу."
+    }
+  }
+}
