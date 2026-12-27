@@ -256,7 +256,7 @@
    },
    {
     "heading": "3. Third-Party Services",
-    "content": "Our website may use third-party services such as Google Maps (for embedded maps and location data), Google Analytics (for traffic analysis), and Unsplash (for images). These services have their own privacy policies."
+    "content": "Our website may use third-party services such as Google Maps (for embedded maps and location data), Google Analytics (for traffic analysis), and Unsplash (for images). These services have their own privacy policies. The forecast link opens the Ukrainian Hydrometeorological Center website. This guide does not automatically request weather data."
    },
    {
     "heading": "4. Your Rights",
@@ -460,8 +460,9 @@
   ]
  },
  "weather": {
-  "title": "Live Weather in Kyiv & 7-Day Outlook",
-  "subtitle": "A general city-wide forecast for the Kyiv area (50.45° N, 30.53° E), turned into practical advice for your visit.",
+  "title": "Weather in Kyiv",
+  "subtitle": "Check the official forecast for Kyiv before visiting.",
+  "officialForecast": "Open the Ukrainian Hydrometeorological Center forecast",
   "now": "Current conditions",
   "feels": "Feels like",
   "humidity": "Humidity",
@@ -609,7 +610,7 @@
  "seasons": {
   "title": "Seasonal Visit Strategy",
   "lead": "Turn “when to go” into a science question: the table below combines seasonal climate, riverside hydrology and urban wildlife patterns with visit and photography advice.",
-  "basis": "Based on Kyiv long-term observational averages for the 1991–2020 climate normal period. Use it for yearly planning — always check the live weather on this page for your travel day.",
+  "basis": "Based on Kyiv long-term observational averages for the 1991–2020 climate normal period. Use it for yearly planning. Check the official forecast for your travel day.",
   "headers": {
    "season": "Season",
    "weather": "Climate conditions",
